@@ -19,7 +19,7 @@ NWORK = int(os.environ.get('NWORK', 9))        # some scripts use up to 8 proces
 SCRIPTS = [      # an entry stands after the ones it depends on; long ones first
     'calc/muH_evp.py', 'calc/muH_recoil5.py', 'calc/muH_recoil.py', 'calc/muH_evp_cross.py', 'calc/muH_evp_recoil5.py', 'calc/formfactor_retardation.py', 'calc/muH_P_levels.py', 'calc/offforward_tpe.py', 'calc/muH_evp_higher.py', 'calc/muH_lbl.py', 'calc/muH_polarizability_chpt.py', 'checks/check_polarizability_chpt.py', 'checks/check_piDelta_gauge_invariance.py', 'checks/check_piDelta_static_limit.py', 'checks/check_polarizability_dispersive.py', 'calc/muH_structure.py', 'calc/muH_lamb_shift.py',
     'calc/nS_hfs_onephoton.py', 'calc/nS_hfs_twophoton.py', 'calc/nS_hfs_selfenergy.py', 'calc/nS_hfs_finite_size.py', 'calc/nS_hfs_D21.py', 'calc/hfs_polarizability_chpt.py', 'calc/nS_hfs.py',
-    'calc/H_hfs_boxes.py', 'calc/H_hfs.py', 'calc/three_photon.py', 'checks/check_hfs_heavy_baryon.py', 'checks/check_dirac_pauli.py', 'calc/nS_hfs_D21_table.py', 'calc/nS_hfs_recoil.py', 'calc/nS_hfs_recoil_blind.py', 'calc/hfs_scaling.py', 'checks/check_published_predictions.py', 'checks/check_constrained_by_hydrogen.py', 'checks/check_2S_hfs_extraction.py', 'calc/make_numbers.py', 'calc/make_notes.py',
+    'calc/H_hfs_boxes.py', 'calc/H_hfs.py', 'checks/check_radiative_factors.py', 'calc/three_photon.py', 'checks/check_hfs_heavy_baryon.py', 'checks/check_dirac_pauli.py', 'calc/nS_hfs_D21_table.py', 'calc/nS_hfs_recoil.py', 'calc/nS_hfs_recoil_blind.py', 'calc/hfs_scaling.py', 'checks/check_published_predictions.py', 'checks/check_constrained_by_hydrogen.py', 'checks/check_zemach_radius_slope.py', 'checks/check_2S_hfs_extraction.py', 'calc/make_numbers.py', 'calc/make_notes.py',
 ]
 AFTER = {        # results/*.json read by the script
     'calc/muH_evp_cross.py': ['calc/muH_evp.py', 'calc/muH_recoil.py'],
@@ -32,9 +32,11 @@ AFTER = {        # results/*.json read by the script
     'calc/muH_lamb_shift.py': ['calc/offforward_tpe.py', 'calc/muH_P_levels.py', 'calc/muH_recoil.py', 'calc/muH_evp_recoil5.py', 'calc/muH_evp_higher.py', 'calc/muH_lbl.py', 'calc/muH_structure.py'],
     'calc/nS_hfs.py': ['calc/hfs_polarizability_chpt.py', 'calc/nS_hfs_onephoton.py', 'calc/nS_hfs_twophoton.py', 'calc/nS_hfs_selfenergy.py', 'calc/nS_hfs_finite_size.py', 'calc/nS_hfs_D21.py'],
     'calc/H_hfs.py': ['calc/nS_hfs.py', 'calc/nS_hfs_onephoton.py', 'calc/H_hfs_boxes.py', 'calc/hfs_polarizability_chpt.py'],
+    'checks/check_radiative_factors.py': ['calc/H_hfs.py', 'calc/nS_hfs_onephoton.py'],
     'checks/check_published_predictions.py': ['calc/hfs_scaling.py'],
     'checks/check_constrained_by_hydrogen.py': ['calc/hfs_scaling.py'],
-    'calc/make_numbers.py': ['checks/check_2S_hfs_extraction.py', 'checks/check_published_predictions.py', 'checks/check_constrained_by_hydrogen.py', 'calc/hfs_scaling.py', 'calc/muH_lamb_shift.py', 'checks/check_hfs_heavy_baryon.py', 'checks/check_dirac_pauli.py', 'calc/nS_hfs_D21_table.py'],
+    'checks/check_zemach_radius_slope.py': ['calc/hfs_scaling.py'],
+    'calc/make_numbers.py': ['checks/check_radiative_factors.py', 'checks/check_2S_hfs_extraction.py', 'checks/check_published_predictions.py', 'checks/check_constrained_by_hydrogen.py', 'calc/hfs_scaling.py', 'calc/muH_lamb_shift.py', 'checks/check_hfs_heavy_baryon.py', 'checks/check_dirac_pauli.py', 'calc/nS_hfs_D21_table.py'],
     'calc/nS_hfs_D21_table.py': ['calc/nS_hfs_D21.py'],
     'checks/check_2S_hfs_extraction.py': ['calc/offforward_tpe.py', 'calc/muH_P_levels.py', 'calc/hfs_scaling.py'],
     'calc/make_notes.py': ['checks/check_2S_hfs_extraction.py', 'checks/check_piDelta_static_limit.py', 'checks/check_polarizability_dispersive.py', 'calc/make_numbers.py'],

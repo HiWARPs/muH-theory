@@ -1,0 +1,73 @@
+{
+ "all_passed": true,
+ "checks": {
+  "C_1(1S)": {
+   "passed": true,
+   "closed": 1.7311523489430007,
+   "numerical": 1.7311523033603593
+  },
+  "C_1(2S)": {
+   "passed": true,
+   "closed": 1.4042464009836924,
+   "numerical": 1.4042427190168507
+  },
+  "wave_function_H": {
+   "passed": true,
+   "integral": 2.0350794688458153e-05,
+   "closed": 1.9958388240100897e-05
+  },
+  "eVP_in_the_loop": {
+   "passed": true,
+   "closed": 0.01818005803521673,
+   "numerical": 0.018187553984230942
+  },
+  "lepton_line": {
+   "passed": true
+  },
+  "lepton_line_large_k": {
+   "passed": true
+  },
+  "self_energy_linear_term": {
+   "passed": true,
+   "numerical": -31.184447293809498,
+   "closed": -31.184447293809495
+  },
+  "self_energy_expansion": {
+   "passed": true,
+   "integral": {
+    "H": -0.0028969836831375757,
+    "muH": -0.0019646790935695987
+   },
+   "closed": {
+    "H": -0.0028969836743470328,
+    "muH": -0.001914922283664231
+   },
+   "remainder_over_x3": {
+    "H": -15.585185246581348,
+    "muH": -9.979230054349278
+   }
+  },
+  "self_energy_stored_values": {
+   "passed": true,
+   "stored": {
+    "H": -0.0028969215984897085,
+    "muH": -0.0019646890504452846
+   }
+  },
+  "brackets_of_2205.10076_are_second_order": {
+   "passed": true,
+   "product": {
+    "1": -6.127150851735305e-05,
+    "2": -4.962992189905598e-05
+   }
+  },
+  "brackets_are_the_self_energy": {
+   "passed": true,
+   "difference": 0.0009322325480444239,
+   "brackets": {
+    "1": 0.0008573459061913535,
+    "2": 0.0008689199011868709
+   }
+  }
+ }
+}

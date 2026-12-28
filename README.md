@@ -8,7 +8,7 @@ Status: public, with the paper in preparation for submission.
 
 | quantity | value |
 |---|---|
-| 1S hyperfine splitting of μH | 182.6224(37) meV |
+| 1S hyperfine splitting of μH | 182.6224(36) meV |
 | 2S hyperfine splitting of μH | 22.8123(5) meV |
 | 8 E(2S-hfs) − E(1S-hfs) | −124.2(1) μeV |
 | Lamb shift, point nucleus | 206.0342 meV, coefficient of r_p² −5.2259 meV/fm² |
@@ -49,6 +49,8 @@ All tables, line by line and with the origin of each entry: [notes/lamb_shift_an
 | `checks/check_dirac_pauli.py`, `checks/check_hfs_heavy_baryon.py` | numerical Dirac equation for the limit of a heavy lepton; heavy-nucleon limit of the pion–nucleon loops |
 | `checks/check_2S_hfs_extraction.py` | what enters the measured 2S hyperfine splitting; off-forward exchange in the 2P levels |
 | `checks/check_constrained_by_hydrogen.py` | form factors adjusted so that every chiral evaluation of the polarizability reproduces hydrogen: the choice of the ratio then drops out |
+| `checks/check_zemach_radius_slope.py` | dependence of the non-scaling elastic part on the Zemach radius, from the forward amplitude with explicit Dirac matrices |
+| `checks/check_radiative_factors.py` | closed forms of the radiative factors: wave function with eVP, eVP and self-energy in the loop |
 | `checks/check_published_predictions.py` | how the published predictions use the measured splitting of hydrogen, tested by reproducing their numbers |
 
 ## Rebuild

@@ -113,14 +113,14 @@ The measured 2S hyperfine splitting is hν_s − hν_t − C_HFS. The Lamb shift
 | quantity | value |
 |---|---|
 | E_F(μH), meV | 182.443328 |
-| 1S hfs, meV | **182.6224(37)** |
+| 1S hfs, meV | **182.6224(36)** |
 | 2S hfs, meV | **22.8123(5)** |
 | 8 E(2S) − E(1S), μeV | -124.2 |
 | hydrogen: Zemach term + polarizability, ppm | -38.694 |
 | scale factor (reduced masses) | 185.942 |
 | non-scaling polarizability, ppm | 15.4 ± 8.0 |
 | neutral-pion exchange, ppm | -4.9 ± 1.3 |
-| uncertainty, ppm | polarizability 8.0, mismatch with hydrogen 13.5, (Zal)^2 recoil 3.5, elastic part 7.6, theory of H 3.7, (Zal)^3 finite size 2.0, pion exchange 1.3, inelastic three-photon exchange 3.6; total 20.0 |
+| uncertainty, ppm | polarizability 8.0, Zemach radius 17.2, (Zal)^2 recoil 1.5, shape of the form factors 1.4, theory of H 3.7, (Zal)^3 finite size 2.0, pion exchange 1.3, inelastic three-photon exchange 3.6; total 19.9 |
 
 The budget line by line is Table I of the paper (`paper/table_budget.tex`).
 

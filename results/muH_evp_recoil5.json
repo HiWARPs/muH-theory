@@ -76,7 +76,7 @@
   "printed_equation_numbers": "LaTeX labels deltaVPE5, 58 = printed Eqs. (67), (68); E5recVP, LambShift = Tables II, III"
  },
  "u_over_pi_meV": 0.056901997461130026,
- "runtime_s": 383.9,
+ "runtime_s": 285.8,
  "passed": true,
  "group1": {
   "2S": {

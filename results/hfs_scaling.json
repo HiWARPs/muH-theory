@@ -30,6 +30,16 @@
    "r_Z": "[1.0108206029147475, 1.0108206029149474, 1.0108531272432923, 1.0112875446757372]",
    "HLP_2023": "1.010(9) fm"
   },
+  "linear_in_r_Z": {
+   "passed": true,
+   "ppm_per_fm": "[-324.4812490095505, -322.5025305723, -322.42537425957494]",
+   "half_range_at_fixed_radius": "1.3751005265180538"
+  },
+  "slope_reproduces_the_tied_form_factors": {
+   "passed": true,
+   "reduced": "(13.912485347314034, 13.53315570108498)",
+   "lepton": "(-19.278877591224955, -19.480237261074763)"
+  },
   "log_from_D21": {
    "passed": true,
    "muH": "(np.float64(0.3185585133734688), 0.3185585133734684)"
@@ -45,10 +55,6 @@
   "static_finite_size": {
    "passed": true,
    "here": "-50.867378766595365"
-  },
-  "same_sets_in_both_parts": {
-   "passed": true,
-   "cross_term": "(np.float64(52.72203167294303), np.float64(-96.29855939216316))"
   },
   "recoil_logarithm": {
    "passed": true,
@@ -68,7 +74,7 @@
   "three_photon_exchange_significant": {
    "passed": true,
    "ppm": "(2.94, 3.64)",
-   "uncertainty_without": "19.712814776826672"
+   "uncertainty_without": "19.606334639415213"
   },
   "scan": {
    "passed": true,
@@ -181,12 +187,12 @@
    ]
   },
   "unc_two_photon": {
-   "reduced_mass": 17.443836272829156,
-   "lepton_mass": 26.810653350128646
+   "reduced_mass": 16.10092312837521,
+   "lepton_mass": 22.82759203432745
   },
   "unc_total": {
-   "reduced_mass": 20.04606361422302,
-   "lepton_mass": 25.896317416643196
+   "reduced_mass": 19.941362992351674,
+   "lepton_mass": 21.03136869967274
   }
  },
  "scan": {
@@ -865,9 +871,9 @@
   }
  },
  "U_by_multiplier_microeV": {
-  "reduced_mass": 3.6572705588908625,
-  "best": 2.2156923897990133,
-  "lepton_mass": 4.724610332194309
+  "reduced_mass": 3.6381686289939887,
+  "best": 2.382285584596438,
+  "lepton_mass": 3.8370328977664334
  },
  "elastic": {
   "multiplier": 193.25188727506193,
@@ -877,6 +883,22 @@
    "lepton_mass": 27.664487996208663,
    "best": 1.6344322281411223
   }
+ },
+ "single_radius": {
+  "r_Z_form_factors": 1.054,
+  "r_Z_from_H": 1.010945469437181,
+  "value_at_r_Z_form_factors": -142.12864284419004,
+  "slope_ppm_per_fm": {
+   "reduced_mass": -323.1363846138085,
+   "lepton_mass": 447.7781394711994
+  },
+  "slope_Zal2_ppm_per_fm": -77.13934390978682,
+  "half_range_at_fixed_radius": {
+   "reduced_mass": 1.3751005265180538,
+   "lepton_mass": 1.1930304347956735
+  },
+  "unc_two_photon": 13.912485347314034,
+  "unc": 17.233683587273752
  },
  "N_elastic": {
   "Lin et al. (Antognini, Lin, Meissner)": -142.12864284419004,
@@ -900,7 +922,7 @@
   },
   "reduced_mass": 11.589848864471339,
   "lepton_mass": 12.17021196898314,
-  "U_ppm": 21.734251483273443
+  "U_ppm": 21.637721208700114
  },
  "N_pol_parts": {
   "sigma_LT, 30%": {
@@ -997,16 +1019,16 @@
  "D21_H_shift_Hz": -3.60022234495094,
  "uncertainty_ppm": {
   "polarizability": 7.98696285133403,
-  "mismatch with hydrogen": 13.53315570108498,
-  "(Zal)^2 recoil": 3.4910483705165545,
-  "elastic part": 7.572948243245605,
+  "Zemach radius": 17.233683587273752,
+  "(Zal)^2 recoil": 1.525725678447054,
+  "shape of the form factors": 1.3751005265180538,
   "theory of H": 3.7188409293763147,
   "(Zal)^3 finite size": 2.0,
   "pion exchange": 1.2523634679943423,
   "inelastic three-photon exchange": 3.64
  },
- "U_ppm": 20.04606361422302,
- "U_microeV": 3.6572705588908865,
+ "U_ppm": 19.941362992351674,
+ "U_microeV": 3.638168628993989,
  "N_pol_used": [
   15.4053258365695,
   7.98696285133403
@@ -1021,8 +1043,8 @@
  ],
  "E1_meV": 182.62238676002747,
  "E2_meV": 22.812267842774784,
- "E2_unc_microeV": 0.4571588198613608,
+ "E2_unc_microeV": 0.45477107862424865,
  "E1_GHz": 44157.89665496176,
- "U_GHz": 0.8843240866792059,
+ "U_GHz": 0.8797052605798301,
  "D21_microeV": -124.24401782919858
 }

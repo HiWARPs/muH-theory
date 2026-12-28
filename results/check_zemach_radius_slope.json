@@ -1,0 +1,15 @@
+{
+ "all_passed": true,
+ "checks": {
+  "slope": {
+   "passed": true,
+   "here": "{'dipole, r_Z = 1.054': np.float64(-324.5693732434241), 'Bradford et al. 2006': np.float64(-322.5928116871932), 'Arrington et al. 2007': np.float64(-322.5153642737162)}",
+   "hfs_scaling": "-323.1363846138085"
+  },
+  "value_at_the_radius_of_the_form_factors": {
+   "passed": true,
+   "here": "[np.float64(-143.86730920238188), np.float64(-141.64532886473717), np.float64(-141.1250972148573)]",
+   "from_2208_04025": "-142.12864284419004"
+  }
+ }
+}

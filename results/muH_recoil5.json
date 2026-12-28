@@ -110,7 +110,7 @@
    "source": "hydrogen"
   }
  },
- "runtime_s": 221.8,
+ "runtime_s": 495.4,
  "passed": true,
  "formulas": {
   "units_P": "m_r^3 (Z alpha)^5/(pi n^3 m M)",

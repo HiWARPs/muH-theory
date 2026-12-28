@@ -38,7 +38,7 @@ With a photon mass the transverse projector is δᵢⱼ − kᵢkⱼ/(k²+λ²).
 
 **Anomalous moment, first order in m/M.** The reference (arXiv:2602.15616) holds for a point proton, the runs use a dipole cut-off of 400 m_r. The difference is taken from runs at m/M = 0.001 with cut-offs of 50 to 1000: +0.13 (κ = 1.79), +0.23 (κ = 3). Result 1.93(7), −0.75(7), 3.07(16) for κ = 1.79, −0.5, 3, against 2.006, −0.753, 3.280.
 
-**Result for muonic hydrogen, 1S.** All 25 tests pass. One of them, `control_variates`, uses a limit chosen after the data were seen, 3.37 Gaussian standard deviations. With the original limit, t < 5, one set with 8 seeds (t = 5.2) would fail, and some sets with 4 seeds. The scatter of this control variate grows towards the smallest λ, where the errors are underestimated by a factor of about 1.4; the effect on muonic hydrogen is at most 0.1 ppm. In ppm of E_F, beyond the Breit correction, everything of relative order (Zα)² including the logarithm:
+**Result for muonic hydrogen, 1S.** All 28 tests pass. One of them, `control_variates`, uses a limit chosen after the data were seen, 3.37 Gaussian standard deviations. With the original limit, t < 5, one set with 8 seeds (t = 5.2) would fail, and some sets with 4 seeds. The scatter of this control variate grows towards the smallest λ, where the errors are underestimated by a factor of about 1.4; the effect on muonic hydrogen is at most 0.1 ppm. In ppm of E_F, beyond the Breit correction, everything of relative order (Zα)² including the logarithm:
 
 | form factors | r_E (fm) | constant | total | total at r_E = 0.841 fm |
 |---|---|---|---|---|
@@ -48,7 +48,17 @@ With a photon mass the transverse projector is δᵢⱼ − kᵢkⱼ/(k²+λ²).
 | Bradford et al. | 0.860 | 6.9 | 40.1 | 41.8 |
 | Arrington et al. | 0.878 | 7.3 | 38.0 | 41.3 |
 
-The last column uses the static dependence on r_E. Estimated uncertainty at fixed r_E: 2 ppm (form factors 1.5; r_M 0.6; κ-dependent terms, from the test above, 0.4; extrapolation 0.3). The paper has 42.8 ppm with 3.5 ppm: half the range of the five totals in the table, each at its own r_E, and the numerical error (`calc/hfs_scaling.py`).
+The last column uses the static dependence on r_E. Estimated uncertainty at fixed r_E: 2 ppm (form factors 1.5; r_M 0.6; κ-dependent terms, from the test above, 0.4; extrapolation 0.3).
+
+**Dependence on the Zemach radius.** The form factors are stretched in Q, G(Q) → G(cQ), to two values of r_Z. Totals in ppm:
+
+| shape | r_Z = 1.010 fm | r_Z = 1.054 fm | slope, ppm/fm |
+|---|---|---|---|
+| dipole | 46.2 | 43.0 | −73 |
+| Bradford et al. | 44.7 | 41.3 | −77 |
+| Arrington et al. | 43.6 | 40.0 | −82 |
+
+The paper has 42.8 ppm with 1.5 ppm: half the range of the shapes at r_Z = 1.054 fm and the numerical error. The dependence on r_Z is added there linearly to that of the two-photon exchange, −323 ppm/fm for the part that does not scale (`calc/hfs_scaling.py`, `checks/check_zemach_radius_slope.py`).
 
 **Independent calculations.** Two, both in agreement. They are the only tests of recoil and finite size together at the muon–proton mass ratio. L = 0.13701 in all three calculations for the first case. Values of c:
 

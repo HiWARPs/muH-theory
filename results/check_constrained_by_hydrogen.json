@@ -8,7 +8,7 @@
   "uncertainty_of_the_paper_covers_the_range": {
    "passed": true,
    "half_range": "2.8330773435054653",
-   "paper": "17.443836272829156"
+   "paper": "16.10092312837521"
   },
   "value_of_the_paper_within_its_uncertainty": {
    "passed": true,
@@ -26,7 +26,7 @@
    2.240180705009097,
    3.730408709339247
   ],
-  "outside_the_uncertainty": "6 of 12"
+  "outside_the_uncertainty": "8 of 12"
  },
  "two_photon_ppm": {
   "dipole, r_Z = 1.054": {
@@ -106,5 +106,5 @@
   "reduced_mass": -6233.304763144277,
   "lepton_mass": -6200.291370182117
  },
- "unc_paper": 17.443836272829156
+ "unc_paper": 16.10092312837521
 }

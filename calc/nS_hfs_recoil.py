@@ -11,7 +11,7 @@ import json, math, os, subprocess, sys, tempfile
 import numpy as np, mpmath as mp
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); sys.path[:0] = [ROOT + '/calc', ROOT + '/checks']
-from nS_hfs_recoil_twophoton import values, radii
+from nS_hfs_recoil_twophoton import values, radii, ff
 import nS_hfs_recoil_soft as soft
 from nS_hfs_recoil_soft import S, Lp
 RES, OK = {}, [True]
@@ -23,10 +23,17 @@ mr, rmu, kp, P, La, ln2 = m*M/(m + M), m/M, inp['mu_p'] - 1, 1e6, math.log(inp['
 d12 = math.sqrt(12); LZ = 35/8/(inp['r_Z_fm']*fm); PT = (0, 0., 1., 1.)
 BR = (3, kp, 1., 1., (-.0578, 0, 0, 11.1, 13.6, 33.0, 0, 0, .15, 0, 0, 11.1, 19.6, 7.54, 0, 0)); AR = (3, kp, 1., 1., (3.439, -1.602, .068, 15.055, 48.061, 99.304, .012, 8.65, -1.465, 1.26, .262, 9.627, 0, 0, 11.179, 13.245))      # as in H_hfs_lib.py
 MU = {'point': PT, 'dipole, r_Z = 1.054': (1, kp, LZ, LZ), 'dipole 0.71 GeV^2': (1, kp, math.sqrt(.71e6)/mr, math.sqrt(.71e6)/mr), 'dipoles, r_E and r_M': (1, kp, d12/(inp['r_p_fm']*fm), d12/(inp['r_M_p_fm']*fm)), 'Bradford et al. 2006': BR, 'Arrington et al. 2007': AR, 'dipole, kappa = 0': (1, 0., LZ, LZ)}
+# the same three shapes with two Zemach radii: G(Q c), c = r_Z(new)/r_Z(old), so that the coefficient of (Q^2/4M^2)^k gets c^2k
+import H_hfs_lib as HL
+RZ2 = (1.01, inp['r_Z_fm'])          # fm
+def stretched(q, rz0, rz): c2 = (rz/rz0)**2; return q[:4] + (tuple(a*c2**(i % 8 + 1 if i % 8 < 3 else i % 8 - 2) for i, a in enumerate(q[4])),)
+SH = {(k, rz): (1, kp, LZ*inp['r_Z_fm']/rz, LZ*inp['r_Z_fm']/rz) if q is None else stretched(q, HL.rZ(HL.FFS[k]), rz) for k, q in (('dipole, r_Z = 1.054', None), ('Bradford et al. 2006', BR), ('Arrington et al. 2007', AR)) for rz in RZ2}
+def r_Z(mod): F1, F2 = ff(mod, (HL.Q/mr)**2, (1 + rmu)/rmu); t = HL.Q**2/(4*M*M); return -4/math.pi*float((HL.w/HL.Q**2*((F1 - t*F2)*(F1 + F2)/(1 + kp) - 1)).sum())*hbarc
 K4 = (0., kp, -.5, 3.)
 LC = (50., 100., 200., 400., 1000.)
 CONF = {      # m/M, form-factor sets, (factor of the photon masses, seeds)
     'muH': (rmu, list(MU.values()), ((.25, range(1, 11)), (.0625, range(11, 21)))),
+    'muH_two_radii': (rmu, [PT] + list(SH.values()), ((.25, range(601, 611)), (.0625, range(611, 621)))),
     'equal_masses': (1., [PT], ((.25, range(1, 11)), (.0625, range(11, 21)), (.04, range(401, 431)))), 'mass_ratio_0.3': (.3, [PT], ((.04, range(431, 461)),)),
     'static_proton': (.001, [PT, (1, kp, LZ, LZ), (1, 0., LZ, LZ)], ((.25, range(1, 11)), (.0625, range(501, 511)))),
     **{f'light_lepton_{r}': (r, [PT] + [(2, k, 400., 400.) for k in K4], ((.25, range(1, 11)),) + (((.0625, range(301, 309)), (.015625, range(311, 319))) if r == .01 else ((.0625, range(511, 521) if r == .003 else range(521, 531)),))) for r in (.01, .003, .001)},
@@ -132,4 +139,10 @@ if __name__ == '__main__':
         ds, L, D2, _ = CV['muH', i]; v, e, f = limit([(l, x - x0) for (l, x), (_, x0) in zip(ds, CV['muH', 0][0])]); c = c_point(rmu) + v; direct = limit(ds)[0]; r1, rM = radii(mod, (1 + rmu)/rmu); rE = math.sqrt(r1 + 1.5*mod[1]*y*y)/fm
         out[n] = dict(c=c, c_direct=direct, stat=e, extrapolation=f, L=L, two_photon=D2, r_E_fm=rE, r_M_fm=math.sqrt(rM)/fm, constant_ppm=(c - 1.5)*al*al*P, total_ppm=(c - 1.5 + L*La)*al*al*P, unc_ppm=math.sqrt(e*e + f*f + (direct - c)**2)*al*al*P)
         print(f"{n:24s} r_E = {rE:.3f} fm  c = {c:.4f}({math.hypot(e, f):.4f}), directly {direct:.4f}  L = {L:.4f}  beyond the Breit correction: constant {out[n]['constant_ppm']:.2f}, with the logarithm {out[n]['total_ppm']:.2f} ppm")
-    json.dump(dict(all_passed=OK[0], checks=RES, muH=out, limits=tab, c_point_muH=c_point(rmu)), open(ROOT + '/results/nS_hfs_recoil.json', 'w'), indent=1); print('ALL PASS' if OK[0] else 'FAILURES'); sys.exit(0 if OK[0] else 1)
+    # ---- dependence on the Zemach radius at fixed shape
+    record('two_radii', all(abs(r_Z(q) - rz) < 2e-4 for (k, rz), q in SH.items()), r_Z=[round(r_Z(q), 4) for q in SH.values()]); rad = {k: {} for k, rz in SH}
+    for i, ((k, rz), mod) in enumerate(SH.items(), 1):
+        ds, L, D2, _ = CV['muH_two_radii', i]; v, e, f = limit([(l, x - x0) for (l, x), (_, x0) in zip(ds, CV['muH_two_radii', 0][0])]); rad[k][f'{rz}'] = dict(total_ppm=(c_point(rmu) + v - 1.5 + L*La)*al*al*P, unc_ppm=math.hypot(e, f)*al*al*P, L=L)
+    lo, hi = map(str, RZ2); slope = {k: (z[hi]['total_ppm'] - z[lo]['total_ppm'])/(RZ2[1] - RZ2[0]) for k, z in rad.items()}; ms = sum(slope.values())/3; a, b = rad['dipole, r_Z = 1.054'][hi], out['dipole, r_Z = 1.054']
+    record('two_radii_same_dipole', abs(a['total_ppm'] - b['total_ppm']) < 2.5*math.hypot(a['unc_ppm'], b['unc_ppm']), here=a, there=b['total_ppm']); record('slope_in_r_Z_common_to_all_shapes', max(abs(z/ms - 1) for z in slope.values()) < .2, ppm_per_fm=slope); print('at two Zemach radii:', rad, slope)
+    json.dump(dict(all_passed=OK[0], checks=RES, two_radii=dict(r_Z_fm=RZ2, sets=rad, slope_ppm_per_fm=slope, slope=ms), muH=out, limits=tab, c_point_muH=c_point(rmu)), open(ROOT + '/results/nS_hfs_recoil.json', 'w'), indent=1); print('ALL PASS' if OK[0] else 'FAILURES'); sys.exit(0 if OK[0] else 1)
