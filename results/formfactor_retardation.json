@@ -1,0 +1,107 @@
+{
+ "all_passed": true,
+ "checks": {
+  "S0_dipole_moments": {
+   "passed": true,
+   "rE_fm": "0.728111"
+  },
+  "S1_operator": {
+   "passed": true
+  },
+  "S2_large_t_limits": {
+   "passed": true,
+   "limits": "{'2S': 1/4, '2P': 1/24}"
+  },
+  "S3_gauge_identity_for_every_t": {
+   "passed": true
+  },
+  "S2_next_order_symbolic": {
+   "passed": true
+  },
+  "S2_levels": {
+   "passed": true,
+   "retardation_ueV": "{'2S': '7.6272', '2P': '0.0014783'}",
+   "two_terms": "{'2S': '7.6273', '2P': '0.0014783'}",
+   "leading": "{'2S': '7.83', '2P': '0.0014831'}"
+  },
+  "S2_nS_scaling": {
+   "passed": true,
+   "ratios": "['0.99994951', '0.99994924', '0.99994919']"
+  },
+  "S4_kernel_closed_form": {
+   "passed": true,
+   "deviation": "2.5e-15"
+  },
+  "S4_recoil_of_the_box": {
+   "passed": true,
+   "first_order": "-2.3763",
+   "second_order": "0.37472",
+   "sum_ueV": "-2.0016"
+  },
+  "S5_small_t_opposite_to_the_retardation": {
+   "passed": true,
+   "ratio": "0.995244"
+  },
+  "S5_coefficient": {
+   "passed": true
+  },
+  "S6_static_limit": {
+   "passed": true,
+   "ratio": "1.59e-6"
+  },
+  "S7_integrand_against_2607_07658": {
+   "passed": true,
+   "ratios": "['1.0', '1.0', '1.0', '1.0']"
+  },
+  "S8_two_published_kernels": {
+   "passed": true,
+   "elastic_ueV": "['-22.5515', '-20.564']"
+  },
+  "S8_box_at_mu_1": {
+   "passed": true,
+   "deviation": "2.75e-8"
+  },
+  "S9_large_b_series": {
+   "passed": true,
+   "series": "3*L*x/16 - 15*x/32"
+  },
+  "S9_log_average_of_the_squared_dipole": {
+   "passed": true,
+   "moment_ratio": "1.0"
+  },
+  "S9_asymptotic_formula": {
+   "passed": true,
+   "ratios": "['0.99997489', '0.99999753']"
+  },
+  "S10_coupling_vanishes_with_m": {
+   "passed": true,
+   "in_units_of_the_linear_term": "['-0.01488', '-0.002206', '-0.0002927']"
+  },
+  "S10_hydrogen_two_ways": {
+   "passed": true,
+   "kHz_1S": "{'linear': 2.6198560917870006, 'friar': -0.0332539972341416, 'recoil': -0.022713855721852774, 'recoil_mu_p': -0.009507421918096979, 'asymptotic': -0.02341190309236091, 'radius': 1105.4417920981512}"
+  }
+ },
+ "micro_eV": {
+  "retardation_2S": 7.627242973324676,
+  "retardation_2P": 0.0014783451084295909,
+  "box_static_2S": -20.54990969508152,
+  "box_recoil_2S": -2.001605001577691,
+  "box_recoil_first_order_2S": -2.376329290036643,
+  "box_recoil_second_order_2S": 0.3747242884589519,
+  "box_recoil_mu_p_2S": -0.014108651801757842,
+  "box_recoil_mu_p_rM_minus5pct_2S": 0.038920618510279316,
+  "box_recoil_mu_p_rM_plus5pct_2S": -0.06440274633024214
+ },
+ "hydrogen_1S_kHz": {
+  "linear": 2.6198560917870006,
+  "friar": -0.0332539972341416,
+  "recoil": -0.022713855721852774,
+  "recoil_mu_p": -0.009507421918096979,
+  "asymptotic": -0.02341190309236091,
+  "radius": 1105.4417920981512
+ },
+ "rE_fm": 0.7281108582317668,
+ "model": "dipole",
+ "r_p_fm": 0.84075
+}

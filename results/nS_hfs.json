@@ -1,0 +1,94 @@
+{
+ "all_passed": true,
+ "checks": {
+  "D21_closed_form": {
+   "passed": true,
+   "difference": "3.885780586188048e-16"
+  },
+  "Maron_et_al_products": {
+   "passed": true,
+   "ours": "[-1.702, 1.17, -0.7]",
+   "theirs": "(-1.7, 1.17, -0.7)"
+  }
+ },
+ "E_F_meV": 182.4433279906381,
+ "terms_ppm": {
+  "1": {
+   "a_mu": 1165.92062,
+   "eVP, one photon, to all orders": 6147.5320367754575,
+   "Breit": 79.87703167223164,
+   "al(Zal): SE + muVP": -96.2173599236495,
+   "al(Zal)^2, al^2(Zal)": -7.0987659163432095,
+   "eVP x (Zal)^2": 1.0870795275765235,
+   "muVP x eVP, SE x eVP": -1.232450775060687,
+   "Zemach": -8236.702776740834,
+   "recoil, two photons": 1671.253834333814,
+   "polarizability": 37.39203213326316,
+   "eVP density x two photons": -26.505885046824908,
+   "eVP in the box: Zemach": -149.81219963665654,
+   "eVP in the box: recoil": 25.471500766362535,
+   "muVP in the box: Zemach + recoil": -26.27951201221127,
+   "SE in the box: Zemach": 16.181937833299514,
+   "SE in the box: recoil": 16.962206160364296,
+   "(Zal)^2 finite size": -50.867378766595365,
+   "(Zal)^3 finite size": -1.8469619507432355,
+   "(Zal)^2 recoil": 118.86455619460082,
+   "hVP": 11.8,
+   "weak": 11.992560397091097
+  },
+  "2": {
+   "a_mu": 1165.92062,
+   "eVP, one photon, to all orders": 5440.312707758625,
+   "Breit": 113.15912820232815,
+   "al(Zal): SE + muVP": -96.2173599236495,
+   "al(Zal)^2, al^2(Zal)": -6.227882206210907,
+   "eVP x (Zal)^2": 1.2622075394909367,
+   "muVP x eVP, SE x eVP": -1.232450775060687,
+   "Zemach": -8236.702776740834,
+   "recoil, two photons": 1671.253834333814,
+   "polarizability": 37.39203213326316,
+   "eVP density x two photons": -21.48892423105116,
+   "eVP in the box: Zemach": -149.81219963665654,
+   "eVP in the box: recoil": 25.471500766362535,
+   "muVP in the box: Zemach + recoil": -26.27951201221127,
+   "SE in the box: Zemach": 16.181937833299514,
+   "SE in the box: recoil": 16.962206160364296,
+   "(Zal)^2 finite size": -45.29974252268896,
+   "(Zal)^3 finite size": -2.3686913910898806,
+   "(Zal)^2 recoil": 100.90741555575656,
+   "hVP": 11.8,
+   "weak": 11.992560397091097
+  }
+ },
+ "delta_ppm": {
+  "1": 707.7721050251431,
+  "2": 26.98661124094331
+ },
+ "levels": {
+  "1": {
+   "E_meV": 182.57245628893781,
+   "E_H_meV": 182.59672125156055,
+   "unc_H_meV": 0.005473299839719142
+  },
+  "2": {
+   "E_meV": 22.806031439725512,
+   "E_H_meV": 22.809064560053354,
+   "unc_H_meV": 0.0006841624799648928
+  }
+ },
+ "D21_microeV": -124.20477113373927,
+ "D21_unc_microeV": 0.10511267344377263,
+ "compilation_2023": {
+  "E1": 182.61200777625095,
+  "E2": 22.810391045328373,
+  "D21_microeV": -128.87941362396305
+ },
+ "point_Dirac_recoil2_ppm": -9.111597821602201,
+ "D21_coefficient": {
+  "exact": 0.2864007237533756,
+  "first_order": 0.16922944489626246,
+  "older": 0.179082005931134,
+  "point_Dirac": 0.4327200107044278
+ },
+ "fs21_ppm": 5.567636243906406
+}

@@ -1,0 +1,148 @@
+{
+ "all_passed": true,
+ "checks": {
+  "Born_box_equals_traces": {
+   "passed": true,
+   "largest_relative_difference": "1.1342712324946547e-09"
+  },
+  "recoil_kappa_term": {
+   "passed": true,
+   "ours_per_GeV3": "-2.8502353890197267",
+   "Karshenboim_et_al_1501_06539": "-2.85023"
+  },
+  "Friar_moment_dipole": {
+   "passed": true,
+   "ours": "2.251693695435285",
+   "exact": "2.2516937223027815"
+  },
+  "Friar_term": {
+   "passed": true,
+   "ours": "-0.021082038096900922",
+   "table_82": "-0.0211"
+  },
+  "recoil": {
+   "passed": true,
+   "ours": "-5.6061039116834274e-05",
+   "half_spread": "4.1220151707419036e-05",
+   "Karshenboim_et_al_2015": "-0.00003(5) for 2S"
+  },
+  "two_photon_exchange_2S": {
+   "passed": true,
+   "ours_with_polarizability_of_the_review": "-0.029238099136017756",
+   "table_86": "-0.0292(25)",
+   "ours": "-0.03186627760119081"
+  },
+  "eVP_at_the_origin": {
+   "passed": true,
+   "ours_al_over_pi": "1.404246345335154",
+   "Karshenboim_et_al_2021": "1.4043"
+  },
+  "eVP_Born_part_within_the_total": {
+   "passed": true,
+   "Born_fm3": "0.038629542888518546"
+  },
+  "eVP_total": {
+   "passed": true,
+   "ours_with_polarizability_of_the_review": "-0.0006335388646015696",
+   "table_B5": "-0.0006(1)",
+   "ours": "-0.0006421114853550267"
+  },
+  "self_energy_point_nucleus": {
+   "passed": true,
+   "ours": "9.6182598",
+   "exact": "9.6183701"
+  },
+  "self_energy_small_nucleus": {
+   "passed": true,
+   "ours": "-2.2275218",
+   "exact": "-2.2274113"
+  },
+  "self_energy_and_muVP": {
+   "passed": true,
+   "ours": "-0.00040630419152159694",
+   "table_E12": "-0.0004"
+  },
+  "three_photons_formula": {
+   "passed": true,
+   "Dirac_over_formula": "{0.25: (0.998618, 0.999472), 0.5: (0.997244, 0.998994), 1.0: (0.994531, 0.99817)}",
+   "precision": "8.2728021946469e-15"
+  },
+  "three_photon_exchange": {
+   "passed": true,
+   "ours_Dirac": "-0.0012925465835746564",
+   "formula": "-0.0012992568114021307",
+   "table": "-0.0013(3)"
+  }
+ },
+ "terms_meV": {
+  "two-photon exchange": 0.03186627760119081,
+  "three-photon exchange": -0.0012925465835746564,
+  "two-photon exchange with eVP": 0.0006421114853550267,
+  "two-photon exchange with muon SE, VP": 0.00040630419152159694
+ },
+ "terms_with_polarizability_of_the_review_meV": {
+  "two-photon exchange": 0.029238099136017756,
+  "three-photon exchange": -0.0012925465835746564,
+  "two-photon exchange with eVP": 0.0006335388646015696,
+  "two-photon exchange with muon SE, VP": 0.00040630419152159694
+ },
+ "table_meV": {
+  "two-photon exchange": 0.0292,
+  "three-photon exchange": -0.0013,
+  "two-photon exchange with eVP": 0.0006,
+  "two-photon exchange with muon SE, VP": 0.0004
+ },
+ "sum_meV": 0.03162214669449278,
+ "two_photon_2S": {
+  "Friar": -0.021082038096900922,
+  "recoil": -5.6061039116834274e-05,
+  "recoil_half_spread": 4.1220151707419036e-05,
+  "polarizability": -0.010728178465173056,
+  "polarizability_unc": 0.0033097024821941564,
+  "polarizability_of_the_review": -0.0081,
+  "eVP_Born_photons": -0.00039225000435165605,
+  "eVP_photons_published": -0.0005381697187210762,
+  "eVP_wave_function": -0.00010394176663395048
+ },
+ "form_factors": {
+  "dipole, r_p": {
+   "r_E_fm": 0.84075,
+   "r_F3_fm3": 2.251693695435285,
+   "E_rec_meV": -1.4108188564511876e-05,
+   "eVP_Friar_meV": -0.00038738033712460297,
+   "eVP_rec_meV": -4.86966722705309e-06
+  },
+  "dipole, r_p, r_M = 0.85 fm": {
+   "r_E_fm": 0.84075,
+   "r_F3_fm3": 2.251693695435285,
+   "E_rec_meV": -2.540246825866459e-05,
+   "eVP_Friar_meV": -0.00038738033712460297,
+   "eVP_rec_meV": -5.065589630387103e-06
+  },
+  "Bradford et al. 2006": {
+   "r_E_fm": 0.8603845208648843,
+   "r_F3_fm3": 2.5083834254241455,
+   "E_rec_meV": -4.835436080416874e-05,
+   "eVP_Friar_meV": -0.000426243444550408,
+   "eVP_rec_meV": -5.214765399710945e-06
+  },
+  "Venkat et al. 2011": {
+   "r_E_fm": 0.8776105845774507,
+   "r_F3_fm3": 2.69978212224031,
+   "E_rec_meV": -9.589168597747619e-05,
+   "eVP_Friar_meV": -0.0004558100785599796,
+   "eVP_rec_meV": -5.832824187883617e-06
+  },
+  "Arrington et al. 2007": {
+   "r_E_fm": 0.877872821745024,
+   "r_F3_fm3": 2.6941222235170006,
+   "E_rec_meV": -9.654849197934994e-05,
+   "eVP_Friar_meV": -0.0004551311298584397,
+   "eVP_rec_meV": -5.841761392526959e-06
+  }
+ },
+ "three_photons": {
+  "Dirac": -0.0012925465835746564,
+  "formula": -0.0012992568114021307
+ }
+}

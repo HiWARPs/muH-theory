@@ -1,0 +1,13 @@
+# third-party sources and data, not redistributed
+lit/
+# build products and logs
+paper/build/
+notes/build/
+results/rerun_*/
+results/*.log
+__pycache__/
+*.pyc
+.DS_Store
+*.npy
+*.npz
+*.dylib

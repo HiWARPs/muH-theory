@@ -1,0 +1,26 @@
+{
+ "all_passed": true,
+ "checks": {
+  "printed_amplitudes_1312_1219": {
+   "passed": true,
+   "largest_relative_difference": "9.529490553006337e-05",
+   "points": "25"
+  },
+  "dispersion_relations_piN": {
+   "passed": true,
+   "dispersive": "[-1.2302 -3.9312]",
+   "loops": "[-1.23   -3.9311]"
+  },
+  "heavy_baryon_limit": {
+   "passed": true,
+   "ours": "-18.516022162571705",
+   "Nevado_Pineda": "-18.45175",
+   "Peset_Pineda_1403_3408": "-18.51",
+   "ours_equal_masses": "-16.596424853299943",
+   "Nevado_Pineda_equal_masses": "-16.542375",
+   "ratio_ours": "1.1156633025630263",
+   "ratio": "1.115423269028782"
+  }
+ },
+ "heavy_baryon_microeV": -18.516022162571705
+}

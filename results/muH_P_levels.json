@@ -1,0 +1,199 @@
+{
+ "all_passed": true,
+ "E6_F0_correction_ueV": -0.015633635536027642,
+ "E6_FS_in_powers_of_mu_p_ueV": [
+  0.2848641785988445,
+  -0.003378668578327652,
+  0.007581323779981442
+ ],
+ "E6_a_mu_part_ueV": {
+  "FS": 0.0012891307381276177,
+  "hfs12": 0.0016479126722949346,
+  "hfs32": -0.00021902402132051811
+ },
+ "E6_published_ueV": {
+  "FS": 0.284,
+  "hfs12": 1.092,
+  "hfs32": 0.065
+ },
+ "Martynenko": {
+  "entries_sum": {
+   "FS": 8352.082,
+   "hfs12": 7964.433999999999,
+   "hfs32": 3392.58774
+  },
+  "eVP_second_order": {
+   "FS": 0.045,
+   "hfs12": 0.047,
+   "hfs32": 0.01674
+  },
+  "printed_total": {
+   "FS": 8352.082,
+   "hfs12": 7964.364,
+   "hfs32": 3392.588
+  },
+  "mixing": 144.56
+ },
+ "checks": {
+  "basis_Coulomb": {
+   "passed": true,
+   "E": "-0.1249999999999982"
+  },
+  "Uehling_2P_first_order": {
+   "passed": true,
+   "meV": "-14.576585"
+  },
+  "two_loop_slope_41_27": {
+   "passed": true
+  },
+  "two_loop_2P_2S_first_order": {
+   "passed": true,
+   "meV": "1.50795"
+  },
+  "E6_Dirac_limit": {
+   "passed": true,
+   "E": "[np.float64(-0.02050780677083456), np.float64(-0.000976558333334603)]",
+   "Dirac": "[-0.0205078125, -0.0009765625]"
+  },
+  "E6_hyperfine_Dirac_47_24_and_7_24": {
+   "passed": true,
+   "times24": "[np.float64(46.99998765000254), np.float64(6.999996375001777)]"
+  },
+  "E6_symmetric_in_the_particles": {
+   "passed": true
+  },
+  "E6_fine_structure_first_order_recoil_minus_1_64": {
+   "passed": true,
+   "times64": "-0.9999727344833786"
+  },
+  "E6_positronium_2P_published_totals": {
+   "passed": true,
+   "MHz": "{'S=0 J=1': np.float64(0.0633), 'S=1 J=2': np.float64(0.0818), 'S=1 J=1': np.float64(0.025), 'S=1 J=0': np.float64(-0.5782)}"
+  },
+  "E6_positronium_2_1P1_closed_form": {
+   "passed": true,
+   "formula": "0.003391972294560185",
+   "ours": "0.0033919722945601875"
+  },
+  "E6_direct_equals_published_for_Dirac_particles": {
+   "passed": true
+  },
+  "E6_direct_minus_published_closed_form_F0_only": {
+   "passed": true,
+   "muH_ueV": "-0.01563"
+  },
+  "E6_direct_equals_published_for_l_2_with_anomalous_moments": {
+   "passed": true,
+   "max_dev": "6.505213034913027e-19"
+  },
+  "E6_quadratic_in_heavy_moment_second_order_sum": {
+   "passed": true,
+   "direct": "['4e-06', '4e-06', '3e-06']",
+   "published": "['0.25', '0.41', '0.09']"
+  },
+  "E6_fine_structure_quadratic_in_mu_p": {
+   "passed": true,
+   "coefficients_ueV": "[np.float64(0.28486), np.float64(-0.00338), np.float64(0.00758)]",
+   "first_order_in_m_over_M": "0.2835",
+   "total": "0.3346"
+  },
+  "E6_linear_in_heavy_moment_and_fine_structure_Dirac_Pauli_equation": {
+   "passed": true,
+   "k1=0.0": "[[1.957, 0.291, 0.623], [1.958, 0.292, 0.625], [1.958, 0.292, 0.625]]",
+   "k1=1.0": "[[4.324, -0.528, 1.596], [4.326, -0.528, 1.597], [4.889, -0.528, 1.597]]",
+   "k1=-0.6": "[[0.78, 0.896, 2.844], [0.78, 0.896, 2.842], [0.057, 0.896, 2.842]]"
+  },
+  "FS_leading": {
+   "passed": true,
+   "ueV": "8329.15"
+  },
+  "radial_basis_converged": {
+   "passed": true
+  },
+  "eVP_in_FS_against_muH_evp_cross": {
+   "passed": true,
+   "ueV": "4.9638",
+   "first": "3.0395",
+   "second": "1.9242"
+  },
+  "finite_size_2P12_1_64_and_2P32_0": {
+   "passed": true,
+   "ueV": "[np.float64(0.02457), np.float64(-1e-05)]",
+   "leading": "0.03051"
+  }
+ },
+ "contributions_ueV": {
+  "Breit (Zal)^4, a_mu = 0": [
+   8329.150072917344,
+   7953.195676428404,
+   3392.1124766659423
+  ],
+  "a_mu": [
+   17.63716177567735,
+   4.431550793449736,
+   -0.8863101586898843
+  ],
+  "eVP one loop, operators": [
+   3.0459780068503104,
+   3.829558871552158,
+   0.4970769874179256
+  ],
+  "eVP one loop, wave function": [
+   1.928307140252935,
+   1.8384018868892875,
+   0.7834542138450751
+  ],
+  "eVP one loop squared": [
+   0.002315554441535942,
+   0.002596963757883628,
+   0.0006292937346211601
+  ],
+  "eVP two loops": [
+   0.04112483348839672,
+   0.0460218850725495,
+   0.011257095484842862
+  ],
+  "(Zal)^6": [
+   0.3345623703917057,
+   0.9857333258763548,
+   0.05532441677700169
+  ],
+  "al (Zal)^6": [
+   -0.006697654691892675,
+   1.0408340855860843e-17,
+   1.734723475976807e-18
+  ],
+  "finite size": [
+   -0.030182748498628106,
+   -0.051161489402258814,
+   -0.0015828503515107133
+  ],
+  "spin-independent": [
+   0.0,
+   -3.637978807091713e-12,
+   -3.637978807091713e-12
+  ]
+ },
+ "spin_independent_ueV": {
+  "eVP, nonrelativistic (one loop, iterated)": -14578.852459423022,
+  "eVP, nonrelativistic (two loops)": -145.86324456280002,
+  "eVP, relativistic, centroid": -2.344564025946355,
+  "Bethe logarithm": 3.1293183577088564,
+  "Salpeter, -7/3 term": -2.766069321027154,
+  "eVP with recoil (Zal)^5": -0.006900989892358566,
+  "proton polarizability": -0.00502135816489822
+ },
+ "levels_ueV": {
+  "2P1/2,F=0": -31368.387542414734,
+  "2P1/2,F=1": -23548.66355623278,
+  "2P3/2,F=1": -19018.879427276737,
+  "2P3/2,F=2": -15770.861494096218
+ },
+ "FS": 8352.102642195254,
+ "hfs12": 7964.278378665593,
+ "hfs32": 3392.5723256641595,
+ "mixing": 144.55439248364564,
+ "E12_no_proton_spin": -25395.17875841554,
+ "C_L_meV": 8.81231278102419,
+ "C_HFS_meV": -3.2480179331805195
+}

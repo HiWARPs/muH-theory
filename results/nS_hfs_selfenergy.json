@@ -1,0 +1,30 @@
+{
+ "all_passed": true,
+ "checks": {
+  "tree_level_equals_box": {
+   "passed": true,
+   "ratio": "0.9999999999999958"
+  },
+  "low_momentum_a_mu": {
+   "passed": true,
+   "ratio": "0.9986941293661948"
+  },
+  "lower_limit_stable": {
+   "passed": true
+  },
+  "nonrecoil_point_ln2_13_4": {
+   "passed": true,
+   "ppm": "-136.1557982209404",
+   "exact": "-136.15587575976534"
+  },
+  "muonium_electron_line_radiative_recoil": {
+   "passed": true,
+   "difference_from_Eides_et_al": "[-0.5448677398354675, -0.06543808310914301, -0.013388810281199426]"
+  }
+ },
+ "relative": {
+  "se_point": -0.00013615511836465627,
+  "se_fns": 1.6181937833299514e-05,
+  "se_rec": 1.6962206160364294e-05
+ }
+}

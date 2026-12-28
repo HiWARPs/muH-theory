@@ -1,0 +1,190 @@
+{
+ "checks": {
+  "(1a) exact spinor: U^dag U = 1, H U = E U, U U^dag = Lambda_+(k) = (E + H)/2E": true,
+  "(1b) S(p) gamma0 = Lambda_+(p)/(p0 - E) + Lambda_-(p)/(p0 + E)  (so G_ET has only ++ and -- terms)": true,
+  "(1c) G_ET(P;k), k != 0: numerical k0 integral = -i[L+ x L+/(W-E1-E2) - L- x L-/(W+E1+E2)](g0 x g0) (3 cases, < 1e-10)": true,
+  "(2a) <Pi_+|alpha|Pi_+> = 0: U_up^dag alpha^i U_up = 0, i.e. <Pi_+|K_R|Pi_+> = 0 (covariantly T^{mu nu} u_mu u_nu = 0)": true,
+  "(2b) K_C, Pi_+ block of G_R (normalization): -(k^2+k'^2)(1/8m^2 + 1/8M^2)": true,
+  "(2b) K_C, off-diagonal G_R (K_C G_R K_C G_R K_C): (k.k' + i s1.(k x k'))/4m^2 + (k.k' + i s2.(k x k'))/4M^2": true,
+  "(2b) sum = 1 - q^2/8 (1/m^2 + 1/M^2) + i s1.(k x k')/4m^2 + i s2.(k x k')/4M^2  (Darwin x2, self spin-orbit x2)": true,
+  "(2c) K_R between the spinors: (1/4mM) T_ij [(k+k') + i s1 x q]^i [(k+k') + i s2 x q]^j  (Breit)": true,
+  "(2c) = orbit-orbit (k+k').T.(k+k')/4mM + cross spin-orbit i(s1+s2).(k x k')/2mM + spin-spin -(s1 x q).(s2 x q)/4mM": true,
+  "(2c) orbit-orbit: half from the Pi_+ <-> Pi_- (double-flip) blocks, half from one flip on each side": true,
+  "(2c) transversality: (k+k').T.(k+k') = 4 k.T.k' (so the orbit-orbit kernel is p_i f_ij(r) p_j)": true,
+  "(2d) proton-spin average: spin-spin and proton spin-orbit drop out (traceless in proton spin)": true,
+  "(2d) proton-spin averaged kernel / V = 1 - q^2(1/8m^2+1/8M^2) + i s.(k x k')(1/4m^2+1/2mM) + (k+k').T.(k+k')/4mM": true,
+  "(3a) frozen: phat^2/(2 mC) = W - M_t exactly, so g_C^{-1} = W - M_t - k^2/(2 mC(W))": true,
+  "(3b) g_C^{-1} - g_ET^{-1} = E1 + E2 - M_t - k^2/2mC = k^2 (1/2m_r - 1/2mC(W)) - k^4 (1/m^3 + 1/M^3)/8 + O(k^6)": true,
+  "(4a) d_i d_j r = (delta_ij - rhat_i rhat_j)/r and Laplacian r = 2/r, so FT[4pi q_i q_j/q^4] = (delta - rhat rhat)/2r": true,
+  "(5a) <p^2> = 1/n^2, <p^4> = 8/(n^3(2l+1)) - 3/n^4, <1/r^3> = 1/(n^3 l(l+1/2)(l+1)), <delta> = 1/(pi n^3) d_l0 (textbook closed forms, n <= 3)": true,
+  "(6a) zeroth order E2, E4 agree with results/zeroth_order_spinor.json (Eq. (Ehalf))": true,
+  "(6b) l-independent first-order term <p^2>(1/2m_r - 1/2mC) cancels the zeroth-order (Z alpha)^4 term exactly": true,
+  "(6c) complete (Z alpha)^4 spectrum, all states n <= 3: E4 = Barker-Glover Eq. (37) of Eides et al. exactly (proton Darwin-Foldy term kept)": true,
+  "(6c) l- and j-structure alone (l-independent pieces dropped): E4(n,l,j) - E4(n,0,1/2) = BG difference, n <= 3": true,
+  "(6d) convention: without the proton Darwin-Foldy term one gets BG with the (1 - delta_l0) factor removed": true,
+  "(6d) control: dropping DF does NOT give Eq. (37) for S states (the check discriminates)": true,
+  "(6d) control: flipping the sign of the orbit-orbit term breaks the agreement": true,
+  "(6e) Lamb shift: E(2P1/2) - E(2S1/2) = (Z alpha)^4 m_r^3/(48 M^2)": true,
+  "(6e) proton Darwin-Foldy part of it: -(Z alpha)^4 m_r^3/(16 M^2); without it: (Z alpha)^4 m_r^3/(12 M^2)": true,
+  "(6f) M -> oo: Lamb shift -> 0 (Dirac degeneracy of 2S1/2, 2P1/2 restored)": true,
+  "(6f) M -> oo: E4(n,l,j) -> Dirac -(m/2n^3)(1/(j+1/2) - 3/4n), all states n <= 3": true,
+  "(6g) Int R'^2 r dr = 1/(n^3 (l+1/2)) - 1/n^4, all states n <= 5 (radial equation + Kramers)": true,
+  "(6g) closed forms of <p^2>, <p^4>, <delta^3>, <1/r^3>, <p(1 + rhat rhat)p/r> = radial integrals, all states n <= 5": true,
+  "(6g) complete (Z alpha)^4 spectrum = Barker-Glover for ALL n, l, j (symbolic in n, l, m, M; S states, j = l + 1/2, j = l - 1/2)": true,
+  "(6g) control: with the orbit-orbit term halved the all-n identity fails in every case": true,
+  "(6g) the symbolic formula reproduces the state-by-state totals for n <= 3": true,
+  "(7) muH: (Z alpha)^4 m_r^3/(48 M^2) = 0.057471 meV agrees with Antognini et al. Table 1 #17 (0.05747) and Eides Table XI (0.0575) to the quoted digits": true
+ },
+ "GET_numerical_rel_dev": 3.00482447053513e-14,
+ "zeroth_order_E4": "M*m*(M**2 - M*m + m**2)/(8*(M + m)**3)",
+ "first_order_p2_frozen_E4": "-M*m*(M**2 - M*m + m**2)/(8*(M + m)**3)",
+ "script": "calc/muH_recoil.py",
+ "passed": true,
+ "conventions": "m = muon, M = proton, m_r = mM/(m+M), M_t = m+M, Z alpha; Bjorken-Drell; rest frame of P; V(q) = -4 pi Z alpha/q^2; energies at the hyperfine centroid (proton spin averaged)",
+ "K_R": "V(q_perp) T^{mu nu} gamma_mu x gamma_nu, T = g - u u - q_perp q_perp/q_perp^2, at u.q = 0; rest frame: -V(q)(delta_ij - qhat_i qhat_j) alpha^i x alpha^j between the spinors",
+ "G_ET": "-i [L+(k) x L+(-k)/(W - E1 - E2) - L-(k) x L-(-k)/(W + E1 + E2)] (g0 x g0), L+-(k) = (E +- alpha.k +- beta m)/2E",
+ "perturbation": "dU = [g_C^{-1} - g_ET^{-1}] + [U^dag K_C U - V] + U^dag K_R U, U = u_mu(k) x u_p(-k); Delta W = <dU> (1 + O((Z alpha)^2))",
+ "operators": {
+  "p4": {
+   "op": "-(1/8)(1/m^3 + 1/M^3) p^4",
+   "origin": "G_R, Pi_+ block (energy denominator W - E1 - E2 vs frozen 1/g_C)"
+  },
+  "p2_frozen": {
+   "op": "[1/(2 m_r) - 1/(2 mC(W))] p^2  (l-independent, cancels the (Z alpha)^4 term of the zeroth order)",
+   "origin": "G_R, Pi_+ block (energy dependence of mC)"
+  },
+  "darwin_mu": {
+   "op": "(pi Z alpha/2m^2) delta^3(r)",
+   "origin": "G_R: Pi_+ block (normalization, -(k^2+k'^2)/8m^2) + off-diagonal blocks (k.k'/4m^2)"
+  },
+  "darwin_p": {
+   "op": "(pi Z alpha/2M^2) delta^3(r)  [proton Darwin-Foldy term]",
+   "origin": "G_R: Pi_+ block (normalization) + off-diagonal blocks of the proton line"
+  },
+  "so_self_mu": {
+   "op": "(Z alpha/4m^2) s_mu.L/r^3",
+   "origin": "G_R, off-diagonal blocks (K_C G_R K_C G_R K_C)"
+  },
+  "so_self_p": {
+   "op": "(Z alpha/4M^2) s_p.L/r^3",
+   "origin": "G_R, off-diagonal blocks; traceless in proton spin"
+  },
+  "so_cross": {
+   "op": "(Z alpha/2mM) (s_mu + s_p).L/r^3",
+   "origin": "K_R with the off-diagonal blocks of G_R"
+  },
+  "orbit_orbit": {
+   "op": "-(Z alpha/2mM) p_i (delta_ij + rhat_i rhat_j)/r p_j",
+   "origin": "K_R with the off-diagonal blocks of G_R (K_R G_R K_C + h.c. + K_C G_R K_R G_R K_C)"
+  },
+  "spin_spin": {
+   "op": "(Z alpha/4mM)[(8pi/3) s_mu.s_p delta^3(r) + (3 s_mu.rhat s_p.rhat - s_mu.s_p)/r^3]",
+   "origin": "K_R with the off-diagonal blocks of G_R; traceless in proton spin"
+  }
+ },
+ "momentum_kernel_proton_spin_averaged": "V(q){1 - q^2 (1/8m^2 + 1/8M^2) + i s.(k x k')(1/4m^2 + 1/2mM) + (k+k').(1 - qhat qhat).(k+k')/4mM}",
+ "expectation_values_units_ZalphaMr": {
+  "1S": {
+   "p2": "1",
+   "p4": "5",
+   "delta": "1/pi",
+   "r3": "oo",
+   "oo": "2"
+  },
+  "2S": {
+   "p2": "1/4",
+   "p4": "13/16",
+   "delta": "1/(8*pi)",
+   "r3": "oo",
+   "oo": "3/8"
+  },
+  "2P": {
+   "p2": "1/4",
+   "p4": "7/48",
+   "delta": "0",
+   "r3": "1/24",
+   "oo": "1/8"
+  },
+  "3S": {
+   "p2": "1/9",
+   "p4": "7/27",
+   "delta": "1/(27*pi)",
+   "r3": "oo",
+   "oo": "10/81"
+  },
+  "3P": {
+   "p2": "1/9",
+   "p4": "5/81",
+   "delta": "0",
+   "r3": "1/81",
+   "oo": "4/81"
+  },
+  "3D": {
+   "p2": "1/9",
+   "p4": "1/45",
+   "delta": "0",
+   "r3": "1/405",
+   "oo": "8/405"
+  }
+ },
+ "E4_contributions_2S1half": {
+  "zeroth": "M*m*(M**2 - M*m + m**2)/(128*(M + m)**3)",
+  "p2_frozen": "-M*m*(M**2 - M*m + m**2)/(128*(M + m)**3)",
+  "p4": "-13*M*m*(M**2 - M*m + m**2)/(128*(M + m)**3)",
+  "darwin_mu": "M**3*m/(16*(M + m)**3)",
+  "darwin_p": "M*m**3/(16*(M + m)**3)",
+  "so_self_mu": "0",
+  "so_cross": "0",
+  "orbit_orbit": "-3*M**2*m**2/(16*(M + m)**3)"
+ },
+ "E4_contributions_2P1half": {
+  "zeroth": "M*m*(M**2 - M*m + m**2)/(128*(M + m)**3)",
+  "p2_frozen": "-M*m*(M**2 - M*m + m**2)/(128*(M + m)**3)",
+  "p4": "-7*M*m*(M**2 - M*m + m**2)/(384*(M + m)**3)",
+  "darwin_mu": "0",
+  "darwin_p": "0",
+  "so_self_mu": "-M**3*m/(48*(M + m)**3)",
+  "so_cross": "-M**2*m**2/(24*(M + m)**3)",
+  "orbit_orbit": "-M**2*m**2/(16*(M + m)**3)"
+ },
+ "LambShift_contributions": {
+  "zeroth": "0",
+  "p2_frozen": "0",
+  "p4": "M*m*(M**2 - M*m + m**2)/(12*(M + m)**3)",
+  "darwin_mu": "-M**3*m/(16*(M + m)**3)",
+  "darwin_p": "-M*m**3/(16*(M + m)**3)",
+  "so_self_mu": "-M**3*m/(48*(M + m)**3)",
+  "so_cross": "-M**2*m**2/(24*(M + m)**3)",
+  "orbit_orbit": "M**2*m**2/(8*(M + m)**3)"
+ },
+ "E4_total_formula": "(Z alpha)^4 coefficient = -(m_r/2n^3)[1/(j+1/2) - 3/4n + m_r/(4n(m+M))] + (m_r^3/2n^3 M^2)[1/(j+1/2) - 1/(l+1/2)](1 - delta_l0)  [= Barker-Glover, Eides et al. Eq. (37)]",
+ "E4_all_n": "Barker-Glover reproduced symbolically in n, l (S states, j = l +- 1/2), m, M with the closed forms <p^4> = 8/(n^3(2l+1)) - 3/n^4, <delta^3> = delta_l0/(pi n^3), <1/r^3> = 1/(n^3 l(l+1/2)(l+1)), <p_i(delta_ij + rhat_i rhat_j)/r p_j> = (3 - delta_l0)/(n^3(l+1/2)) - 2/n^4 (tested against radial integrals, n <= 5)",
+ "LambShift_formula": "E(2P1/2) - E(2S1/2) = (Z alpha)^4 m_r^3/(48 M^2)",
+ "LambShift_meV": 0.057470628874543246,
+ "DarwinFoldy": {
+  "operator": "(pi Z alpha/2M^2) delta^3(r): proton Darwin term from G_R (proton spinor structure in G_ET)",
+  "level_shift": "(Z alpha)^4 m_r^3/(2 n^3 M^2) delta_l0",
+  "LambShift_part_formula": "-(Z alpha)^4 m_r^3/(16 M^2)",
+  "LambShift_part_meV": -0.17241188662362975,
+  "convention_used": "kept in the recoil term: it is the delta_l0 piece of Barker-Glover Eq. (37); radius = Sachs r_E (Eides et al. Eqs. (163)-(166), Antognini et al. r_E from G_E)",
+  "alternative": "DF moved into the radius (r^2 -> r_E^2 + 3/4M^2, Friar-Martorell-Sprung): recoil remainder = (Z alpha)^4 m_r^3/(12 M^2)",
+  "alternative_meV": 0.22988251549817298
+ },
+ "benchmarks": {
+  "Antognini2013_Table1_item17": {
+   "Pachucki": 0.0575,
+   "Nature2010": 0.0575,
+   "Borie_v6": 0.0575,
+   "Indelicato_Eq88": 0.05747,
+   "our_choice": 0.05747
+  },
+  "Eides2001_TableXI_BarkerGlover": 0.0575
+ },
+ "inputs": {
+  "alpha_inv": 137.035999177,
+  "m_mu_MeV": 105.6583755,
+  "m_p_MeV": 938.27208943,
+  "Z": 1,
+  "source": "calc/inputs.json"
+ }
+}

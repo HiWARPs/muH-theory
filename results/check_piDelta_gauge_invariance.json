@@ -1,0 +1,33 @@
+{
+ "all_passed": true,
+ "checks": {
+  "photon_momentum_contraction": {
+   "passed": true,
+   "largest_sum_over_sum_of_absolute_values_of_the_classes": "9e-08",
+   "median": "1.1e-10",
+   "contractions": "81",
+   "Q_MeV": "50, 300, 1000",
+   "nu": "0.8iQ, 0.3iQ, 100 MeV",
+   "eps": "0.3, -0.35, 0.02"
+  },
+  "same_graphs_as_production": {
+   "passed": true,
+   "largest_relative_difference": "9.681801937967572e-16"
+  },
+  "broken_versions_fail": {
+   "passed": true,
+   "true isospin factors of the reducible graphs, no photon on the Delta": "1.0",
+   "no contact terms on the loop": "0.73",
+   "no mass counterterm": "1.0"
+  },
+  "spin_3_2_line": {
+   "passed": true,
+   "equals_vertex_propagator_vertex": "[False, True]",
+   "transverse_to_P_left": "[True, True]",
+   "transverse_to_P_right": "[True, True]",
+   "gamma_traceless_left": "[True, True]",
+   "gamma_traceless_right": "[True, True]",
+   "control": "[False, False]"
+  }
+ }
+}

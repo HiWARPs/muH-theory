@@ -1,0 +1,101 @@
+{
+ "all_passed": true,
+ "checks": {
+  "forward_nu0_1312_1219_Q100": {
+   "passed": true,
+   "T1": "0.9999941171827461",
+   "T2_minus_T1": "0.9999990727514168"
+  },
+  "forward_nu0_1312_1219_Q300": {
+   "passed": true,
+   "T1": "0.9999997257040933",
+   "T2_minus_T1": "0.9999999353777115"
+  },
+  "forward_nu0_1312_1219_Q1000": {
+   "passed": true,
+   "T1": "0.9999983946227669",
+   "T2_minus_T1": "0.9999992892813785"
+  },
+  "dispersion_relations_in_nu": {
+   "passed": true,
+   "T1": "[1.00000138 1.00000391 1.00000681]",
+   "T2": "[0.99998814 0.99998417 1.00019511]"
+  },
+  "gauge_invariance_off_forward": {
+   "passed": true,
+   "residual": "[np.float64(2.1164264627614485e-05), np.float64(1.2388963862629199e-05)]"
+  },
+  "static_limit_off_forward": {
+   "passed": true,
+   "deviation_for_M_times_3_10_30": "[np.float64(0.35781683812528214), np.float64(0.19134922720612155), np.float64(0.09336281052759804)]"
+  },
+  "alpha_E1_static_nucleon": {
+   "passed": true,
+   "alpha_1e_4fm3": "12.634284793211677"
+  },
+  "forward_hfs_against_2305_09633": {
+   "passed": true,
+   "here": "37.789229182267725",
+   "calc_hfs_polarizability_chpt": "37.39203213326316"
+  },
+  "forward_2S_shift_loops_against_cross_sections": {
+   "passed": true,
+   "loops": "-9.505553276712108",
+   "cross_sections": "-9.508333195458576",
+   "printed_in_1312_1219": "-8.16"
+  },
+  "gamma_M1E2_of_the_loops": {
+   "passed": true,
+   "here": "0.9260703919152994",
+   "table_of_1510_02794_piN_loops": "0.9"
+  },
+  "q3_term_is_gamma_M1E2": {
+   "passed": true,
+   "ratio": "0.9631882161235152"
+  },
+  "pion_loop_direct_against_Feynman_parameters": {
+   "passed": true,
+   "deviation": "0.0003759527263541988"
+  },
+  "forward_2S_shift_with_form_factor": {
+   "passed": true,
+   "here": "-6.759733014279377",
+   "muH_polarizability_chpt": "-6.736671627609525"
+  }
+ },
+ "terms_ppm": {
+  "point": {
+   "magnetic_outside": 3.3459302770394,
+   "magnetic_between": 0.20747588456620525,
+   "Coulomb_outside": 0.3255061689265478,
+   "Coulomb_between": 0.05898145253084117,
+   "forward_2S_microeV": -9.505553276712108,
+   "forward_hfs_ppm": 37.789229182267725,
+   "on_the_pion": 0.9102855084078705,
+   "on_the_pion_err": 0.13107733308188102,
+   "sum": 4.848179291470864
+  },
+  "pion form factor": {
+   "magnetic_outside": 1.5553642982555627,
+   "magnetic_between": 0.10721509637987743,
+   "Coulomb_outside": 0.36897769329240915,
+   "Coulomb_between": 0.02345362120259461,
+   "forward_2S_microeV": -6.759733014279377,
+   "forward_hfs_ppm": -10.096451962586746,
+   "on_the_pion": 0.2527920375626676,
+   "on_the_pion_err": 0.07004025615442457,
+   "sum": 2.3078027466931115
+  }
+ },
+ "ppm": 3.2928881699578962,
+ "unc_ppm": 1.8392310927692126,
+ "unc_parts_ppm": {
+  "form_factor": 1.2701882723888764,
+  "Delta": 0.9850854232647848,
+  "polarizability": 0.8938677050693986
+ },
+ "E1_microeV": 0.6007654764281205,
+ "unc_microeV": 0.33555544150867317,
+ "E2_microeV": 0.07509568455351506,
+ "forward_2S_from_cross_sections_microeV": -9.508333195458576
+}

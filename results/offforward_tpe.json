@@ -1,0 +1,112 @@
+{
+ "all_passed": true,
+ "checks": {
+  "logarithm_1S": {
+   "passed": true,
+   "coefficient_over_formula": "0.9993681073348578"
+  },
+  "logarithm_2S": {
+   "passed": true,
+   "coefficient_over_formula": "0.9994341094748065"
+  },
+  "nuclei_of_1710_00874": {
+   "passed": true,
+   "meV": "{'muD': (-0.5414, np.float64(-0.4035)), 'mu3H': (-0.1277, np.float64(-0.0951)), 'mu3He': (-1.9502, np.float64(-1.4028)), 'mu4He': (-0.9252, np.float64(-0.6651))}"
+  },
+  "nuclei_with_beta_M1": {
+   "passed": true,
+   "meV": "{'muD': -0.398, 'mu3He': -1.3954}",
+   "thesis": "(-0.398, -1.395)"
+  },
+  "estimates_within_uncertainty": {
+   "passed": true,
+   "dipole": "{300: np.float64(-0.454), 500: np.float64(-0.482), 840: np.float64(-0.504)}",
+   "Coulomb_distortion": "{200: -0.586, 300: -0.61, 450: -0.635}",
+   "uncertainty": "0.2142194161153126"
+  },
+  "three_photon_line_of_2212_13782_is_elastic": {
+   "passed": true,
+   "reduced_mass": "-0.0012992568114021305",
+   "muon_mass": "-0.001745975715654399",
+   "table": "-0.0013"
+  },
+  "formula_of_1512_03765": {
+   "passed": true,
+   "integral": "3.463403533959589",
+   "value_2S_with_its_input": "0.019634892983459315",
+   "minus_formula_over_here": "0.9996926598779368"
+  },
+  "sign_from_gamma_pi": {
+   "passed": true,
+   "gamma_pi_pole": "-46.03604266638503",
+   "printed_there": "-46.04",
+   "tail_over_classical": "0.9990893537358931"
+  },
+  "S_state_tail_is_gamma_M1E2": {
+   "passed": true,
+   "M1E2": "-1.9999999999998797",
+   "E1M2": "2.6655067042469227e-13"
+  },
+  "pion_against_literature": {
+   "passed": true,
+   "here_2S": "-0.1094517615287079",
+   "Huong_et_al": "-0.09(6)",
+   "constant_vertex_1S": "-1.7022099489552405",
+   "Dorokhov_et_al": "-1.7, the constant vertex alone"
+  }
+ },
+ "Lamb_microeV": -0.5586575320743186,
+ "Lamb_unc_microeV": 0.2180051335969017,
+ "Lamb_log_microeV": -0.7728769481896312,
+ "Lamb_alphaE_microeV": -0.5774083242747418,
+ "shift_nS_microeV": {
+  "1": 4.369995808195428,
+  "2": 0.5538670923887871
+ },
+ "log_nS_microeV": {
+  "1": 5.514751856637523,
+  "2": 0.7728769481896312
+ },
+ "printed_formula_with_m_r_microeV": 0.246014373412317,
+ "dipole": {
+  "300": -0.4538088227730467,
+  "500": -0.481627638173114,
+  "840": -0.5038450721181378
+ },
+ "Coulomb_distortion": {
+  "200": -0.5860219029972839,
+  "300": -0.6104537293714472,
+  "450": -0.6348855557456103
+ },
+ "pion": {
+  "A_mu_0": -5.814905006486512,
+  "E1_microeV": -0.8756140922296632,
+  "unc_microeV": 0.2284853589547848,
+  "unc_cutoff_microeV": 0.18704191708804896,
+  "unc_recoil_microeV": 0.13122835253375803,
+  "unc_ppm": 1.2523634679943423,
+  "E2_microeV": -0.1094517615287079,
+  "ppm": -4.7993757945184745,
+  "H_ppm": 0.0006270071749285386,
+  "scaled_change_ppm": -4.915962791775318,
+  "cutoffs": {
+   "None": -0.6885721751416143,
+   "1300": -0.8756140922296632,
+   "700": -0.8819684715398061
+  },
+  "gamma_pi_pole": -46.03604266638503,
+  "nonpole": {
+   "chpt": {
+    "tail_over_pole": -0.0955772856473788
+   },
+   "DR": {
+    "tail_over_pole": -0.1737768829952342
+   },
+   "fit": {
+    "tail_over_pole": -0.14237540023799536
+   }
+  }
+ },
+ "Lamb_PDG_microeV": -0.5721923254741459,
+ "Lamb_unc_polarizabilities_microeV": 0.04045095837946879
+}

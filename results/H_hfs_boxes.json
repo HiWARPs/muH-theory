@@ -1,0 +1,84 @@
+{
+ "all_passed": true,
+ "checks": {
+  "r_Z_dipole": {
+   "passed": true
+  },
+  "SE_upper_limit": {
+   "passed": true,
+   "two": "([-0.00013615587042496152, 1.1540010196887004e-07, 1.0918800702356052e-07], [-0.00013615584852020186, 1.1538455477661098e-07, 1.091880026273439e-07])"
+  },
+  "Maron_et_al_H_eVP_fns": {
+   "passed": true,
+   "ours": "-0.7245",
+   "theirs": "-0.725"
+  },
+  "Maron_et_al_H_eVP_rec": {
+   "passed": true,
+   "ours": "-0.032",
+   "theirs": "-0.032"
+  },
+  "Maron_et_al_H_muVP_point": {
+   "passed": true,
+   "ours": "0.1931",
+   "theirs": "0.193"
+  },
+  "Maron_et_al_H_muVP_fns": {
+   "passed": true,
+   "ours": "-0.1214",
+   "theirs": "-0.121"
+  },
+  "Maron_et_al_H_muVP_rec": {
+   "passed": true,
+   "ours": "-0.001",
+   "theirs": "-0.001"
+  },
+  "Maron_et_al_H_SE_fns": {
+   "passed": true,
+   "ours": "0.1154",
+   "theirs": "0.115"
+  },
+  "Maron_et_al_H_SE_rec_printed_sign": {
+   "passed": true,
+   "ours": "0.1031",
+   "theirs": "0.104"
+  }
+ },
+ "form_factors": {
+  "dipole, r_Z = 1.054": {
+   "r_Z_fm": 1.053974860982642,
+   "recoil_H_ppm": 5.255761622164901,
+   "recoil_muH_ppm": 833.4141676955182,
+   "difference_ppm": -143.85290408208607
+  },
+  "dipole 0.71 GeV^2": {
+   "r_Z_fm": 1.0245300417181746,
+   "recoil_H_ppm": 5.23368912538133,
+   "recoil_muH_ppm": 838.8254172467801,
+   "difference_ppm": -134.3374493082107
+  },
+  "Bradford et al. 2006": {
+   "r_Z_fm": 1.0695243551375824,
+   "recoil_H_ppm": 5.268417918141976,
+   "recoil_muH_ppm": 833.0689623292246,
+   "difference_ppm": -146.55144702307211
+  },
+  "Arrington et al. 2007": {
+   "r_Z_fm": 1.0805065726575354,
+   "recoil_H_ppm": 5.292545099982861,
+   "recoil_muH_ppm": 834.6233211246124,
+   "difference_ppm": -149.48334579470372
+  }
+ },
+ "scale": 185.94204646881573,
+ "H_relative": {
+  "eVP_fns": -7.24491693901763e-07,
+  "eVP_rec": -3.2043668142783165e-08,
+  "muVP_fns": -1.2136697398122828e-07,
+  "muVP_rec": -1.0108624732037708e-09,
+  "muVP_point": 1.9305077141102162e-07,
+  "SE_fns": 1.1540010196887004e-07,
+  "SE_rec": 1.0918800702356052e-07,
+  "SE_rec_printed_sign": 1.0309295794625814e-07
+ }
+}

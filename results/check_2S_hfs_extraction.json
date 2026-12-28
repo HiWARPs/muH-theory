@@ -1,0 +1,59 @@
+{
+ "all_passed": true,
+ "checks": {
+  "matrix_elements_of_1511_06255": {
+   "passed": true,
+   "ratios": "{'Y_S': np.float64(0.9999999979596255), 'Y_P': np.float64(0.9999999999999997), 'T_P': np.float64(1.0)}"
+  },
+  "table_of_1511_06255": {
+   "passed": true,
+   "here": "{'hfs_2S': np.float64(-0.19536844190142363), 'P32_F1': np.float64(2.1333875552734743e-07), 'P32_F2': np.float64(-1.2800325331640845e-07), 'P12_F0': np.float64(-0.0002814028301726517), 'P12_F1': np.float64(9.38009433908839e-05)}",
+   "table": "{'P32_F1': 2.1e-07, 'P32_F2': -1.3e-07, 'P12_F0': -0.00028, 'P12_F1': 9e-05}"
+  },
+  "off_forward_exchange_negligible_in_the_extraction": {
+   "passed": true,
+   "C_HFS_change_microeV": "7.755442843686838e-07"
+  },
+  "new_2P_levels_within_the_error_of_C_HFS": {
+   "passed": true,
+   "here": "-3.2480179331805195",
+   "CREMA": "-3.248"
+  },
+  "E_L_and_hfs_give_back_nu_s": {
+   "passed": true,
+   "nu_s_GHz": "54611.15455407982",
+   "unc": "1.0450987552855941",
+   "CREMA": "(54611.16, 1.05)"
+  },
+  "Lamb_shift_unchanged": {
+   "passed": true
+  }
+ },
+ "from_1S_microeV": {
+  "hfs_2S": 22812.272748611715,
+  "unc": 0.026339018781679394,
+  "unc_from_1S": 0.022827798345003432,
+  "unc_from_D21": 0.01313908418047158,
+  "exp_unc_over_unc": 193.629080956782,
+  "best_weight_nu_s": 0.28176662821991527,
+  "E_L_shift": -0.10714085122752788,
+  "E_L_unc": 2.2942869967450226,
+  "E_L_unc_exp": 2.3,
+  "P32_distance": 3251.3678427747836,
+  "P32_unc": 5.120448631377629,
+  "P32_theory": 3248.0,
+  "P32_theory_unc": 0.2
+ },
+ "pion_microeV": {
+  "hfs_2S": -0.10984373305517518,
+  "P32_F1": 4.847151777304274e-07,
+  "P32_F2": -2.9082910663825643e-07,
+  "P12_F0": -0.0003047742524740033,
+  "P12_F1": 0.00010159141749133443
+ },
+ "C_HFS_change_pion_microeV": 7.755442843686838e-07,
+ "shift_microeV": 0.017932404974951834,
+ "hfs_2S_exp_meV": 22.808917932404977,
+ "unc_meV": 0.0051,
+ "theory_minus_exp_microeV": 3.349910369807352
+}

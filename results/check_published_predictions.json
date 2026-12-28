@@ -1,0 +1,65 @@
+{
+ "all_passed": true,
+ "checks": {
+  "Peset_Pineda_contact_term": {
+   "passed": true,
+   "H_kHz": "-46.937932290858235",
+   "muH_meV": "-1.160930080014312"
+  },
+  "Maron_reproduced": {
+   "passed": true,
+   "ours_meV": "182.62658279223862",
+   "difference_microeV": "0.4465869539274081"
+  },
+  "Maron_to_ours": {
+   "passed": true,
+   "polarizability": "6.9223977085882895",
+   "mass_dependence": "-4.603575497850803",
+   "pion": "-0.8968846120096372",
+   "three_photon": "0.536383384292476",
+   "multiplier": "-6.154353194176565"
+  },
+  "HLP_r_Z_from_H": {
+   "passed": true,
+   "E_meV": "182.63971055667344",
+   "unc_meV": "0.017783396147019966",
+   "r_Z_unc_from_pol_fm": "0.009123535398322303",
+   "pol_unc_if_correlated_ppm": "3.079716264085505"
+  },
+  "Ruth_r_Z_from_H": {
+   "passed": true,
+   "E_meV": "182.63552531625092",
+   "unc_meV": "0.01582339370028214",
+   "r_Z_unc_from_pol_fm": "0.00808084563851404",
+   "pol_unc_if_correlated_ppm": "5.2420344053328805"
+  },
+  "Tomalak_uncertainty": {
+   "passed": true,
+   "allowance_H": "8.05035552264784",
+   "allowance_muH": "8.228494751540113",
+   "rest": "3.6",
+   "total": "12.061357714500874",
+   "share_of_the_allowances": "0.9109133545941945"
+  }
+ },
+ "Tomalak_allowances_microeV": [
+  8.05035552264784,
+  8.228494751540113
+ ],
+ "PP_remainder_ppm": [
+  516.990386828492,
+  101.15029307513973
+ ],
+ "Maron_remainder_ppm": [
+  553,
+  25.019992006393608
+ ],
+ "Maron_difference_microeV": 0.4465869539274081,
+ "Maron_to_ours_microeV": {
+  "polarizability": 6.9223977085882895,
+  "mass_dependence": -4.603575497850803,
+  "pion": -0.8968846120096372,
+  "three_photon": 0.536383384292476,
+  "multiplier": -6.154353194176565
+ }
+}

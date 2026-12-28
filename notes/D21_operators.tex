@@ -1,0 +1,44 @@
+% The derivation behind Eq. (B1) of ../paper/main.tex. Table: ../calc/nS_hfs_D21_table.py
+\documentclass[11pt,aps,prd,onecolumn,nofootinbib,longbibliography]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm,booktabs}
+\usepackage[colorlinks,linktoc=all,linkcolor=cyan,citecolor=blue,urlcolor=blue]{hyperref}
+\def\beq{\begin{equation}}\def\eeq{\end{equation}}\def\bea{\begin{eqnarray}}\def\eea{\end{eqnarray}}\def\nn{\nonumber}\def\eqlab#1{\label{eq:#1}}
+\begin{document}
+\title{Operators behind the difference of the $2S$ and $1S$ hyperfine splittings}
+\begin{abstract}
+We give the derivation and the contributions of the single operators to $\delta_2-\delta_1$ at relative order $(Z\alpha)^2$, for a Dirac lepton and a proton with an anomalous magnetic moment. The notation is that of the paper ``Scaling the hyperfine splitting of hydrogen to muonic hydrogen: a ground-state prediction''.
+\end{abstract}
+\maketitle
+The result is, with $y=m/(m+M)$,
+\bea
+\frac{\delta_2-\delta_1}{(Z\alpha)^2}&=&\frac58
++y\left[\frac{1}{\mu_p}\left(\frac74\ln2-\frac{73}{64}\right)-\frac{3}{32}-\frac32\ln2+\mu_p\left(\frac74\ln2-\frac{145}{64}\right)\right]\nn\\
+&&+\,y^2\left[\frac{1}{\mu_p}\left(\frac{7}{64}-\frac14\ln2\right)-\frac{15}{8}+2\ln2+\mu_p\left(\frac{337}{64}-\frac{15}{4}\ln2\right)\right].
+\eqlab{D21}
+\eea
+We start from two particles with Dirac and Pauli couplings to the electromagnetic field in Coulomb gauge, and expand in the velocities by the Foldy--Wouthuysen transformation. The hyperfine splitting at relative order $(Z\alpha)^2$ is
+\beq
+E^{(6)}=\left<H^{(6)}\right>+\left<H^{(4)}\frac{1}{(E-H)'}H^{(4)}\right>,
+\eeq
+where $H$ is here the nonrelativistic Hamiltonian with the Coulomb potential, $E$ its eigenvalue, and the prime excludes the state itself. $H^{(4)}$ is the Breit Hamiltonian, and $H^{(6)}$ contains the spin-dependent operators of the next order. Up to contact terms, they are given explicitly for arbitrary masses and magnetic moments by Zatorski, Patk\'o\v{s}, and Pachucki~\cite{Zatorski:2022sze}, whose general formula holds for $l>1$. Our derivation, applied to $l=2$, reproduces this formula. The operators are the Coulomb exchange between the charge densities of order $1/m^2$, the exchange of a transverse photon with one of the currents at order $1/m^3$, the coupling of the spin--orbit density to the transverse electric field, the corresponding seagull term, and the retardation of the transverse photon. In second order the spin--spin interaction is combined with the kinetic energy at order $p^4$, the exchange of a transverse photon between the convection currents, the Darwin terms, and with itself, through $S$ and $D$ intermediate states.
+
+The expectation values in an $S$ state are divergent at short distances. The divergences, and all other contact terms, are multiplied by $|\phi_{nS}(0)|^2$ and have the same coefficient for all $n$. With the wave functions normalized to $\phi_{nS}(0)=1$, they cancel in $\delta_2-\delta_1$. We have kept a cut-off at small distances in every operator, and find that it drops out. The four matrix elements of second order are those of Ref.~\cite{Hevler:2026}, which we confirmed numerically with smeared operators. The contributions to Eq.~(\ref{eq:D21}) are listed in Table~\ref{tab:operators}. The terms of $H^{(6)}$ which involve the spin of one of the particles only vanish in an $S$ state.
+
+The dependence on the masses can be found without calculation. Relative to $E_{\rm F}$, the operators with the spins of the two particles are proportional to $m_r^2$ times $1/m^2$, $1/(mM)$, or $1/M^2$, that is, to $(1-y)^2$, $y(1-y)$, or $y^2$. The seagull term is an exception. It is proportional to $m_r/m=1-y$ or $m_r/M=y$. The kinetic energy of order $p^4$ in second order gives $m_r^3(1/m^3+1/M^3)=1-3y+3y^2$. Hence $(\delta_2-\delta_1)/(Z\alpha)^2$ is a quadratic polynomial in $y$ for any $\mu_p$, and three conditions determine it: the limit of a heavy proton, the term linear in $m/M$, and the limit $y\to1$. The first is the Breit correction, the second was calculated in Ref.~\cite{Hevler:2026}, and the third is the Dirac--Pauli particle in an external field, for which we solved the Dirac equation. The same holds for $L$ in Appendix E of the paper.
+
+\begin{table}[h]
+\caption{Contributions to $(\delta_2-\delta_1)/(Z\alpha)^2$ as coefficients of the powers of $y$, in the order in which the operators are described in the text. Their sum is Eq.~(\ref{eq:D21}).}
+\label{tab:operators}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+ & $1$ & $y$ & $y^2$\\
+\midrule
+\input{table_operators}\unskip\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\bibliography{../../paper/refs} % relative to build/
+\end{document}

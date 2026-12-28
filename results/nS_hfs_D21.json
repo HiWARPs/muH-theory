@@ -1,0 +1,52 @@
+{
+ "all_passed": true,
+ "checks": {
+  "second_order_elements": {
+   "passed": true,
+   "numerical": "[ 0.80668089 -1.04613734 -0.52308272  0.12365264]",
+   "closed": "[ 0.80685282 -1.04517744 -0.52258872  0.1236604 ]"
+  },
+  "cut_off_cancels": {
+   "passed": true
+  },
+  "static_5_8": {
+   "passed": true,
+   "value": "[6.24999966e-01 1.74999995e-08]"
+  },
+  "point_Dirac_exact_masses_1.0": {
+   "passed": true
+  },
+  "point_Dirac_exact_masses_2.5": {
+   "passed": true
+  },
+  "point_Dirac_exact_masses_8.88": {
+   "passed": true
+  },
+  "point_Dirac_exact_masses_300.0": {
+   "passed": true
+  },
+  "first_order_recoil_kappa_0.0": {
+   "passed": true,
+   "ours": "[-3.49993  1.99996]",
+   "Hevler": "[-3.5  2. ]"
+  },
+  "first_order_recoil_kappa_1.79284734463": {
+   "passed": true,
+   "ours": "[-6.82950677  4.01395693]",
+   "Hevler": "[-6.82970413  4.01408352]"
+  },
+  "first_order_recoil_kappa_-0.5": {
+   "passed": true,
+   "ours": "[-3.50776822  2.87496879]",
+   "Hevler": "[-3.5078125  2.875    ]"
+  },
+  "first_order_recoil_kappa_5.0": {
+   "passed": true,
+   "ours": "[-13.87716756   9.29136727]",
+   "Hevler": "[-13.87760417   9.29166667]"
+  },
+  "exchange_symmetry": {
+   "passed": true
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "passed": true,
+ "c": 1.130712847572251,
+ "stat": 0.005215343257912483,
+ "extrapolation": 0.0020922673519998547,
+ "reference": 1.128966550255046,
+ "largest_pull_control_variates": 3.4666249090125247
+}

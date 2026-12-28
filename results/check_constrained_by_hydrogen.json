@@ -1,0 +1,110 @@
+{
+ "all_passed": true,
+ "checks": {
+  "independent_of_the_ratio": {
+   "passed": true,
+   "largest_difference_ppm": "2.950400812551379e-09"
+  },
+  "uncertainty_of_the_paper_covers_the_range": {
+   "passed": true,
+   "half_range": "2.8330773435054653",
+   "paper": "17.443836272829156"
+  },
+  "value_of_the_paper_within_its_uncertainty": {
+   "passed": true,
+   "central": "(-6221.025987429749, -6218.517227456635)",
+   "paper": "-6233.304763144277",
+   "shift_microeV": "[2.240180705009097, 2.697887223633744]"
+  }
+ },
+ "joint": {
+  "shift_ppm": [
+   12.27877571452791,
+   20.446945089330256
+  ],
+  "shift_microeV": [
+   2.240180705009097,
+   3.730408709339247
+  ],
+  "outside_the_uncertainty": "6 of 12"
+ },
+ "two_photon_ppm": {
+  "dipole, r_Z = 1.054": {
+   "values": {
+    "chiral loops": [
+     -6221.02598742831,
+     1.0108206029147475
+    ],
+    "chiral loops + Delta": [
+     -6215.359832743189,
+     1.0076883985265357
+    ],
+    "Hagelstein 2018": [
+     -6217.20283315298,
+     1.0032990209946229
+    ]
+   },
+   "central": -6221.02598742831,
+   "half_range": 2.8330773425605003
+  },
+  "dipole 0.71 GeV^2": {
+   "values": {
+    "chiral loops": [
+     -6221.025987429749,
+     1.0108206029149474
+    ],
+    "chiral loops + Delta": [
+     -6215.359832742738,
+     1.0076883985264733
+    ],
+    "Hagelstein 2018": [
+     -6217.202833152264,
+     1.0032990209945238
+    ]
+   },
+   "central": -6221.025987429749,
+   "half_range": 2.8330773435054653
+  },
+  "Bradford et al. 2006": {
+   "values": {
+    "chiral loops": [
+     -6218.892179201335,
+     1.0108531272432923
+    ],
+    "chiral loops + Delta": [
+     -6213.232286818978,
+     1.0077207554040244
+    ],
+    "Hagelstein 2018": [
+     -6215.084079688829,
+     1.0033311439274604
+    ]
+   },
+   "central": -6218.892179201335,
+   "half_range": 2.8299461911788057
+  },
+  "Arrington et al. 2007": {
+   "values": {
+    "chiral loops": [
+     -6218.517227456635,
+     1.0112875446757372
+    ],
+    "chiral loops + Delta": [
+     -6212.857818054947,
+     1.0081550153865262
+    ],
+    "Hagelstein 2018": [
+     -6214.710297205109,
+     1.0037651837510004
+    ]
+   },
+   "central": -6218.517227456635,
+   "half_range": 2.829704700844104
+  }
+ },
+ "paper": {
+  "reduced_mass": -6233.304763144277,
+  "lepton_mass": -6200.291370182117
+ },
+ "unc_paper": 17.443836272829156
+}

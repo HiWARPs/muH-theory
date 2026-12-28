@@ -1,0 +1,381 @@
+{
+ "_note": "Physical inputs of the functional/ sub-project (single source; scripts read from here). CODATA 2022 throughout, as in ../calc/inputs.json. Energies in MeV.",
+ "alpha_inv": {
+  "value": 137.035999177,
+  "source": "CODATA 2022 (also ../calc/inputs.json)"
+ },
+ "m_e_MeV": {
+  "value": 0.51099895069,
+  "source": "CODATA 2022 (also ../calc/inputs.json)"
+ },
+ "m_mu_MeV": {
+  "value": 105.6583755,
+  "source": "CODATA 2022 (also ../calc/inputs.json)"
+ },
+ "m_p_MeV": {
+  "value": 938.27208943,
+  "source": "CODATA 2022, NIST SP 961 (https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf)"
+ },
+ "r_p_fm": {
+  "value": 0.84075,
+  "unc": 0.00064,
+  "source": "CODATA 2022, proton rms charge radius (NIST)"
+ },
+ "r_M_p_fm": {
+  "value": 0.851,
+  "unc": 0.026,
+  "source": "PDG 2018, proton rms magnetic radius, as quoted in arXiv:2003.13640; used in nS_hfs_recoil.py and nS_hfs.py"
+ },
+ "mu_p": {
+  "value": 2.79284734463,
+  "unc": 8.2e-10,
+  "source": "CODATA 2022, proton magnetic moment to nuclear magneton ratio (NIST)"
+ },
+ "mu_n": {
+  "value": -1.91304276,
+  "unc": 4.5e-7,
+  "source": "CODATA 2022, neutron magnetic moment to nuclear magneton ratio (NIST)"
+ },
+ "alpha_E_p_fm3": {
+  "value": 0.00112,
+  "unc": 4e-05,
+  "source": "PDG 2024, proton electric polarizability"
+ },
+ "beta_M_p_fm3": {
+  "value": 0.00025,
+  "unc": 4e-05,
+  "source": "PDG, proton magnetic polarizability, as quoted in Hagelstein, 1710.00874, Eq. (PDG2016)"
+ },
+ "E_L_pol_forward_meV": {
+  "value": 0.0085,
+  "unc": 0.0011,
+  "source": "polarizability part of the forward two-photon exchange in the muH Lamb shift (2S level shift with opposite sign), Birse and McGovern 2012, as quoted in the table of dispersive results of Hagelstein, 1710.00874, LambShift.tex"
+ },
+ "m_pi0_MeV": {
+  "value": 134.9766,
+  "source": "as used in Huong, Kou, Moussallam, 1511.06255"
+ },
+ "F_pi_MeV": {
+  "value": 92.21,
+  "unc": 0.14,
+  "source": "as used in Huong, Kou, Moussallam, 1511.06255"
+ },
+ "g_A": {
+  "value": 1.2723,
+  "unc": 0.0023,
+  "source": "as used in Huong, Kou, Moussallam, 1511.06255"
+ },
+ "gamma_M1E2_fit_fm4": {"value": 0.00016386, "unc": 3.877e-05, "source": "ComptonBChPT project, main fit of the proton Compton data up to 360 MeV (work/fits/results/combined_fit.json, key combined, with the neutron mass in the pi+ n loops), without the pi0 pole; not published"},
+ "gamma_pi_fit_fm4": {"value": 0.00089974, "unc": 0.0001286, "source": "ComptonBChPT project, main fit of the proton Compton data up to 360 MeV (work/fits/results/combined_fit.json, key combined, with the neutron mass in the pi+ n loops), without the pi0 pole; not published"},
+ "alpha_E_p_fit_fm3": {"value": 0.0011004, "unc": 7e-05, "source": "ComptonBChPT project, main fit of the proton Compton data up to 360 MeV (work/fits/results/combined_fit.json, key combined, with the neutron mass in the pi+ n loops); not published"},
+ "beta_M_p_fit_fm3": {"value": 0.00030242, "unc": 6e-05, "source": "ComptonBChPT project, main fit of the proton Compton data up to 360 MeV (work/fits/results/combined_fit.json, key combined, with the neutron mass in the pi+ n loops); not published"},
+ "gamma_M1E2_chpt_fm4": {"value": 0.00011, "unc": 3e-05, "source": "Lensky, McGovern, Pascalutsa, 1510.02794, chiral perturbation theory, without the pi0 pole"},
+ "gamma_M1E2_DR_fm4": {"value": 0.0002, "unc": 8e-05, "source": "Mornacchi et al., 2204.13491, dispersion relations fitted to Compton data, without the pi0 pole"},
+ "ReA_pi0_ee": {
+  "value": 10.11,
+  "unc": 0.1,
+  "source": "Hoferichter, Hoid, Kubis, Luedtke, 2105.04563: real part of the reduced amplitude of pi0 -> e+ e- at q^2 = m_pi0^2, standard model"
+ },
+ "a_mu": {
+  "value": 0.00116592062,
+  "unc": 4.1e-10,
+  "source": "CODATA 2022, muon magnetic moment anomaly (NIST)"
+ },
+ "Z_muH": {
+  "value": 1,
+  "source": "hydrogen"
+ },
+ "h_Js": {
+  "value": 6.62607015e-34,
+  "source": "SI defining constant (exact)"
+ },
+ "e_C": {
+  "value": 1.602176634e-19,
+  "source": "SI defining constant (exact)"
+ },
+ "c_m_s": {
+  "value": 299792458,
+  "source": "SI defining constant (exact)"
+ },
+ "r_Z_fm": {
+  "value": 1.054,
+  "unc": 0.003,
+  "source": "proton Zemach radius, Antognini, Lin, Meissner, 2208.04025 (dispersive analysis of Lin, Hammer, Meissner)"
+ },
+ "hfs_recoil_2gamma_ppm": {
+  "value": 837.6,
+  "unc": 2.8,
+  "source": "2208.04025: two-photon recoil part of the muH hfs in units of E_F, Zemach term scaled with m_r (+2.8 -1.0)"
+ },
+ "hfs_pol_2gamma_ppm": {
+  "value": 200.6,
+  "unc": 52.4,
+  "source": "proton polarizability part of the muH hfs, as used in 2604.06930, Eq. (95)"
+ },
+ "hfs_hvp_ppm": {
+  "value": 11.8,
+  "unc": 0.08,
+  "source": "hadronic vacuum polarization in the muH hfs, 2604.06930, Table I; 2607.07658"
+ },
+ "hfs_weak_per_mass_ratio": {
+  "value": 5.8e-08,
+  "source": "weak correction to the hfs = 58e-9 m_mu/m_e, 2604.06930, Eq. (102)"
+ },
+ "hfs_H_constraint_ppm": {
+  "value": 133,
+  "unc": 30,
+  "source": "(m_mu/m_e)[delta_exp(H) - delta_theory(H)], 2604.06930, Eq. (109); unc = total uncertainty of their corrected muH value"
+ },
+ "hfs_2S_muH_exp_meV": {
+  "value": 22.8089,
+  "unc": 0.0051,
+  "source": "CREMA 2S hfs, as quoted in Hagelstein, Lensky, Pascalutsa, 2305.09633"
+ },
+ "nu_s_muH_exp_GHz": {
+  "value": 54611.16,
+  "unc": 1.05,
+  "source": "CREMA, 2S(F=0) - 2P3/2(F=1), Antognini et al., Science 339 (2013) 417, abstract"
+ },
+ "a_e": {
+  "value": 0.00115965218046,
+  "unc": 1.8e-13,
+  "source": "CODATA 2022, electron magnetic moment anomaly (NIST)"
+ },
+ "hfs_H_exp_kHz": {
+  "value": 1420405.751768,
+  "unc": 1e-06,
+  "source": "hydrogen 1S hfs, as quoted in Antognini, Hagelstein, Pascalutsa, 2205.10076, Eq. (expHHFS)"
+ },
+ "hfs_H_recoil_2gamma_ppm": {
+  "value": 5.269,
+  "unc": 0.017,
+  "source": "2208.04025: two-photon recoil part of the H hfs in units of E_F, Zemach term scaled with m_r (+0.017 -0.004)"
+ },
+ "hfs_3photon_inelastic_ppm": {
+  "value": 2.94,
+  "unc": 3.64,
+  "source": "inelastic three-photon exchange in the 1S hfs of muH, companion paper (chpt_muH/results/summary.json: pi N and pi Delta loops, Delta exchange, contact term); pi N loops also in calc/three_photon.py, 3.3(1.8)"
+ },
+ "hfs_H_hvp_ppm": {
+  "value": 0.061,
+  "source": "hadronic vacuum polarization in the H hfs, 2602.15616, Table I (Hagelstein, Lensky, Malaescu, Pascalutsa)"
+ },
+ "hfs_Mu_exp_Hz": {
+  "value": 4463302776.0,
+  "unc": 51.0,
+  "source": "Eides, Phys. Lett. B 795 (2019) 113, arXiv:1812.10881 (Eides:2018rph), Eq. (exphfslap): LAMPF experiments"
+ },
+ "hfs_Mu_th_Hz": {
+  "value": 4463302873.0,
+  "unc": 515.0,
+  "source": "Eides, Mod. Phys. Lett. A 41 (2026) 2650074, arXiv:2510.07281 (Eides:2025veo), Eq. (theprhfsper): 511 from the mass ratio, 70 uncalculated terms, 2 from alpha; 1 Hz above Eides:2018rph"
+ },
+ "m_mu_over_m_e_indep": {
+  "value": 206.768277,
+  "unc": 2.4e-05,
+  "source": "Eides, Phys. Lett. B 795 (2019) 113, arXiv:1812.10881 (Eides:2018rph), Eq. (massratioexp): muon-electron mass ratio without the muonium splitting"
+ },
+ "r_p_H_fm": {
+  "value": 0.8406,
+  "unc": 0.0015,
+  "source": "Maisenbacher et al., Nature 650 (2026) 845, arXiv:2602.14980, Eq. (9): 2S-6P and 1S-2S of hydrogen; 0.0005 from QED, 0.0014 from experiment"
+ },
+ "r_p_H_unc_QED_fm": {
+  "value": 0.0005,
+  "source": "same"
+ },
+ "r_p_H_unc_exp_fm": {
+  "value": 0.0014,
+  "source": "same"
+ },
+ "E_L_muH_exp_meV": {
+  "value": 202.3706,
+  "unc": 0.0023,
+  "source": "CREMA, as quoted in Pachucki et al., Rev. Mod. Phys. 96 (2024) 015001, arXiv:2212.13782, Table I"
+ },
+ "E_L_QED_PLHKPAH_meV": {
+  "value": 206.0344,
+  "unc": 0.0003,
+  "source": "Pachucki et al., 2212.13782, Table I, point nucleus"
+ },
+ "E_L_r2_PLHKPAH_meV_fm2": {
+  "value": -5.2259,
+  "source": "Pachucki et al., 2212.13782, Table I, coefficient of r_p^2"
+ },
+ "E_L_NS_PLHKPAH_meV": {
+  "value": 0.0289,
+  "unc": 0.0025,
+  "source": "Pachucki et al., 2212.13782, Table I, nuclear structure"
+ },
+ "D21_H_exp_Hz": {
+  "value": 48959.2,
+  "unc": 6.8,
+  "source": "Bullis et al., Phys. Rev. Lett. 130 (2023) 203001, abstract"
+ },
+ "D21_H_th_Hz": {
+  "value": 48954.1,
+  "unc": 2.3,
+  "source": "same, theory quoted there"
+ },
+ "lit_hfs_1S_review_meV": {
+  "value": 182.636,
+  "unc": 0.008,
+  "source": "Antognini, Hagelstein, Pascalutsa, 2205.10076, Eq. (HFSempPrediction)"
+ },
+ "lit_hfs_2S_review_meV": {
+  "value": 22.8134,
+  "unc": 0.0009,
+  "source": "same"
+ },
+ "lit_hfs_1S_PP_meV": {
+  "value": 182.623,
+  "unc": 0.027,
+  "source": "Peset, Pineda, JHEP 04 (2017) 060, 1612.05206, Eq. (HFfinal)"
+ },
+ "lit_hfs_2S_PP_meV": {
+  "value": 22.8123,
+  "unc": 0.0033,
+  "source": "same"
+ },
+ "lit_hfs_1S_Tomalak_meV": {
+  "value": 182.625,
+  "unc": 0.012,
+  "source": "Tomalak, Eur. Phys. J. A 55 (2019) 64, 1808.09204, last equation; update of 182.601(13), Eur. Phys. J. A 54 (2018) 3, 1709.06544"
+ },
+ "lit_hfs_2S_Tomalak_meV": {
+  "value": 22.8132,
+  "unc": 0.0015,
+  "source": "same"
+ },
+ "lit_Tomalak_TPE_H_kHz": {
+  "value": -46.14,
+  "unc": 0.01,
+  "source": "1808.09204, Table results_HFS: two-photon exchange in H from the measured splitting; second error, 0.34, is al times the value"
+ },
+ "lit_Tomalak_TPE_muH_microeV": {
+  "value": -1127.6,
+  "unc": 3.6,
+  "source": "same, two-photon exchange in muH from the 1S splitting of H; second error 9.0"
+ },
+ "lit_Tomalak_pol_remainder_ppm": {
+  "value": 9.4,
+  "unc": 19.1,
+  "source": "1709.06544, Eq. (polar)"
+ },
+ "lit_hfs_1S_Maron_meV": {
+  "value": 182.626,
+  "unc": 0.005,
+  "source": "Maron, Pantak, Pachucki, Phys. Rev. A 113 (2026) 062810, 2604.06930, abstract"
+ },
+ "lit_hfs_1S_HLP_meV": {
+  "value": 182.64,
+  "unc": 0.018,
+  "source": "Hagelstein, Lensky, Pascalutsa, Eur. Phys. J. C 83 (2023) 762, arXiv:2305.09633: recommended 1S hfs of muonic hydrogen"
+ },
+ "lit_hfs_1S_Ruth_meV": {
+  "value": 182.636,
+  "unc": 0.016,
+  "source": "Ruth et al., Phys. Lett. B 859 (2024) 139116, 2406.18738: theory prediction with r_Z from the hydrogen 1S hfs"
+ },
+ "lit_c4pol_PP": {
+  "value": 0.25,
+  "unc": 0.1,
+  "source": "Peset, Pineda, JHEP 04 (2017) 060, arXiv:1612.05206, Eq. (pol): c_4,pol(mu) - c_4,pol(e), pion-nucleon and pion-Delta loops in heavy-baryon chiral perturbation theory"
+ },
+ "lit_Maron_SE_recoil_ppm": {
+  "value": 16.48,
+  "source": "2604.06930: self-energy insertion, recoil part, muonic hydrogen"
+ },
+ "lit_Maron_eVP_recoil_ppm": {
+  "value": 25.24,
+  "source": "2604.06930: eVP insertion, recoil part, muonic hydrogen"
+ },
+ "lit_PP_c4_H": {
+  "value": -48.69,
+  "unc": 0.03,
+  "source": "Peset, Pineda, 1612.05206, Eq. (c4peHF): contact coefficient of hydrogen from the measured 1S hfs"
+ },
+ "lit_PP_c4_difference": {
+  "value": 3.68,
+  "unc": 0.72,
+  "source": "same, Eq. (TPEdifference): c_4(mu p) - c_4(e p) from heavy-baryon chiral perturbation theory, elastic + recoil + polarizability"
+ },
+ "lit_PP_TPE_1S_meV": {
+  "value": -1.161,
+  "unc": 0.02,
+  "source": "same, Eq. (TPEpepmu)"
+ },
+ "lit_Maron_recoil_difference_ppm": {
+  "value": 578,
+  "unc": 1,
+  "source": "Maron, Pantak, Pachucki, 2604.06930, Sec. muH vs H: delta_rec(muH) - (m_mu/m_e) delta_rec(H), Zemach term with the lepton mass"
+ },
+ "lit_Maron_pol_difference_ppm": {
+  "value": -25,
+  "unc": 25,
+  "source": "same: delta_pol(muH) - (m_mu/m_e) delta_pol(H)"
+ },
+ "lit_HLP_r_Z_fm": {
+  "value": 1.01,
+  "unc": 0.009,
+  "source": "Hagelstein, Lensky, Pascalutsa, 2305.09633, Eq. (RZneweH): Zemach radius from the H 1S hfs with their polarizability"
+ },
+ "lit_HLP_pol_H_ppm": {
+  "value": 0.13,
+  "unc": 0.35,
+  "source": "same, after Eq. (eVPnumbersmuH), with eVP"
+ },
+ "lit_HLP_pol_muH_ppm": {
+  "value": 38,
+  "unc": 62,
+  "source": "same"
+ },
+ "lit_Ruth_r_Z_fm": {
+  "value": 1.036,
+  "unc": 0.008,
+  "source": "Ruth et al., 2406.18738, Eq. (RZprecise): Zemach radius from the H 1S hfs with their polarizability"
+ },
+ "lit_Ruth_pol_H_ppm": {
+  "value": 1.09,
+  "unc": 0.31,
+  "source": "same"
+ },
+ "lit_Ruth_pol_muH_ppm": {
+  "value": 200.6,
+  "unc": 52.4,
+  "source": "same"
+ },
+ "r_F3_fm3": {
+  "value": 2.310,
+  "unc": 0.026,
+  "source": "Lin, Hammer, Meissner, New insights into the nucleon's electromagnetic structure, 2109.12961, third Zemach moment, errors combined"
+ },
+ "E_2S_sub_meV": {
+  "value": 0.0046,
+  "unc": 0.0024,
+  "source": "Lensky, Hagelstein, Pascalutsa, Vanderhaeghen 2018, subtraction part of the 2S two-photon exchange, as quoted in Pachucki et al., 2212.13782, Eq. (84)"
+ },
+ "E_2S_inel_meV": {
+  "value": -0.0127,
+  "unc": 0.0005,
+  "source": "Carlson, Vanderhaeghen 2011, inelastic part of the 2S two-photon exchange, as quoted in Pachucki et al., 2212.13782, Eq. (85)"
+ },
+ "delta_R_F3_eVP_fm3": {
+  "value": 0.053,
+  "unc": 0.010,
+  "source": "Pachucki et al., 2212.13782, Eq. (B2): eVP in the two-photon exchange, Born part plus chiral loops and Delta(1232)"
+ },
+ "chpt_g_A": {"value": 1.27, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_f_pi_MeV": {"value": 92.21, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_m_pi_MeV": {"value": 139.57, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_h_A": {"value": 2.85, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_M_Delta_MeV": {"value": 1232.0, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_g_M": {"value": 2.97, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_g_E": {"value": -1.0, "source": "V. Lensky, J. A. McGovern, V. Pascalutsa 2015 (1510.02794), as in the ComptonBChPT project"},
+ "chpt_g_C": {"value": -2.6, "source": "Alarcon, Hagelstein, Lensky, Pascalutsa 2020 (2005.09518), Table I; not in real Compton scattering, used for the uncertainty only"},
+ "dipole_Lambda2_GeV2": {"value": 0.71, "source": "dipole mass of the magnetic gamma N Delta coupling, Lensky, Hagelstein, Pascalutsa, Vanderhaeghen 2018 (1712.03886)"},
+ "axial_mass_MeV": {"value": 1026.0, "unc": 21.0, "source": "dipole mass of the axial form factor, neutrino scattering, V. Bernard, L. Elouadrhiri, U.-G. Meissner, J. Phys. G 28 (2002) R1 (hep-ph/0107088); used in checks/check_polarizability_dispersive.py only"},
+ "pion_FF_Lambda2_GeV2": {"value": 0.462, "source": "monopole pion form factor, as in F. Hagelstein, thesis (1710.00874)"},
+ "m_rho_MeV": {"value": 775.26, "unc": 0.23, "source": "PDG 2024, rho(770)"},
+ "E_2S_Delta_exchange_unc_meV": {"value": 0.00095, "source": "Lensky, Hagelstein, Pascalutsa, Vanderhaeghen 2018 (1712.03886), Delta(1232) exchange 0.95(95) micro-eV in 2S"}
+}

@@ -1,0 +1,44 @@
+% Report layout on top of REVTeX 4.2, with the fonts of the document unchanged. For the journal version remove \usepackage{report} from main.tex: the text compiles without it.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{report}[2026/12/26 report layout for REVTeX]
+\RequirePackage[a4paper,left=27mm,right=27mm,top=28mm,bottom=23.6mm,headheight=14pt,headsep=8mm,footskip=11mm]{geometry}
+\RequirePackage{microtype}
+\RequirePackage{fancyhdr}
+\definecolor{heading}{HTML}{1F3A5F}
+\definecolor{link}{HTML}{1A5A96}
+\AtBeginDocument{\hypersetup{linkcolor=link,citecolor=link,urlcolor=link}}
+% line spacing
+\AtBeginDocument{\linespread{1.06}\selectfont\parskip\z@\parindent1.4em}
+% headings: arabic numbers, flush left
+\renewcommand\thesection{\arabic{section}}
+\def\p@section{}
+\def\@hangfrom@section#1#2#3{\@hangfrom{#1#2}#3}
+\def\@sectioncntformat#1{\csname the#1\endcsname\quad}
+% a section heading needs room for five more lines, or goes to the next page (it was left alone above a subsection); if the page is already full, TeX breaks it itself
+\def\report@room{\par\ifdim\pagegoal<\maxdimen\dimen@\pagegoal\advance\dimen@-\pagetotal\ifdim\dimen@>\z@\ifdim\dimen@<6\baselineskip\newpage\fi\fi\fi}
+\def\section{\report@room\@startsection{section}{1}{\z@}{3.2ex\@plus.8ex\@minus.2ex}{1.3ex\@plus.2ex}{\normalfont\large\bfseries\boldmath\color{heading}\raggedright}}
+\def\@hangfroms@section#1#2{#1#2}               % no capitals in unnumbered headings
+\AtBeginDocument{\def\bibsection{\section*{\refname}}}
+\def\l@f@section{\addpenalty{\@secpenalty}\addvspace{.2em\@plus.1em}}   % contents list
+% title page
+\def\frontmatter@title@format{\Large\bfseries\color{heading}\centering\parskip\z@skip}
+\def\frontmatter@title@below{\addvspace{1.2ex}}
+\renewcommand\thesubsection{\thesection.\arabic{subsection}}
+\def\p@subsection{}
+\def\@hangfrom@subsection#1#2#3{\@hangfrom{#1#2}#3}
+\def\@subsectioncntformat#1{\csname the#1\endcsname\quad}
+\def\subsection{\@startsection{subsection}{2}{\z@}{2.2ex\@plus.6ex\@minus.2ex}{.9ex\@plus.2ex}{\normalfont\normalsize\bfseries\boldmath\color{heading}\raggedright}}
+\newcommand\runin[1]{\par\addvspace{1.2ex}\noindent\textbf{\color{heading}#1}\quad\ignorespaces}
+% captions: small, with a bold label
+\long\def\@makecaption#1#2{\par\vskip\abovecaptionskip\begingroup\small\linespread{1.05}\selectfont\leftskip\z@skip\rightskip\z@skip\parfillskip\@flushglue\noindent\textbf{\color{heading}#1.}\ #2\par\endgroup\vskip\belowcaptionskip}
+\def\figurename{Figure}\def\tablename{Table}
+\renewcommand\thetable{\arabic{table}}
+% running head
+\fancyhf{}
+\renewcommand\headrulewidth{.4pt}
+\fancyhead[L]{\unboldmath\small\itshape\color{heading}\report@head}   % \unboldmath: a page may end inside a heading
+\fancyhead[R]{\small\color{heading}\thepage}
+\def\report@head{}
+\newcommand\shorttitle[1]{\gdef\report@head{#1}}
+\AtBeginDocument{\pagestyle{fancy}\raggedbottom}
+\endinput

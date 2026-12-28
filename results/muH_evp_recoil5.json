@@ -1,0 +1,164 @@
+{
+ "script": "calc/muH_evp_recoil5.py",
+ "checks": {
+  "(1a) F(Coulomb, 2S) = Eides Eq. (totrecza5lamb) coefficient / n^3 (numerical wave function; tolerance 2e-6)": true,
+  "(1b) first-order <lap u> with Coulomb wave functions = muH_evp_cross values (2S 0.4551298543, 2P -0.008726341974; 1e-5 rel)": true,
+  "(1c) 2S: group 1 - delta_VP(2611.06480) = (4/3) K_U + [(2/3)(ln2 - gamma) - 5/6 - (1/2)ln Z alpha + (1/2)ln(m/m_r)] <lap V_U> + exact-mass log x d<pi delta> (analytic)": true,
+  "(1c) 2P: group 1 - delta_VP(2611.06480) = (4/3) K_U + [(2/3)(ln2 - gamma) - 5/6 - (1/2)ln Z alpha + (1/2)ln(m/m_r)] <lap V_U> + exact-mass log x d<pi delta> (analytic)": true,
+  "(1d) 2S: linear response of group 1, five- vs three-point derivative (1e-5 rel); within 1 % of the finite change": true,
+  "(1d) 2P: linear response of group 1, five- vs three-point derivative (1e-5 rel); within 1 % of the finite change": true,
+  "(2a) T_lam -> Eides transtrans integrand as lam -> 0 (lam/m = 1e-9; q/m = 0.01, 1, 30)": true,
+  "(2b) H(0) = -1/3, so CC_lam -> -(8/3) P = 2 x Eides totcul (two assignments of the massive photon)": true,
+  "(2c) scattering limit: [CT_L hard - NR pinch]/P -> 4/3 as lam -> 0 (= R(0)^2/3 of the middle L operator, -2 k R^2 j1 term); deviation linear in lam": true,
+  "(2d) finite m/M: hard CC + TT + CT_L = skeleton of Eides et al., exact in m/M (m/M of muH and 1/3; lam/m = 0.0097, 0.3, 2, 20; 1e-9 rel)": true,
+  "(2e) that skeleton gives their polarization radiative-recoil term 2 pi^2/9 - 70/27 (m_e = m, first order in m/M; 1e-6)": true,
+  "(3a) seagull x seagull potential, massless limit: Phi(0) = -1/pi (= 2 C/r^3, C = -(Z alpha)^2/(2 pi m M))": true,
+  "(3b) Chebyshev table of Phi reproduces direct quadrature (x = 0.37, 3.3, 41; 1e-9)": true,
+  "(3c) closed-form radial integrals A_T, B1, B2 (Mathematica) = quadrature (2S, 2P; k = 0.3, 2.5; 1e-8)": true,
+  "(3d) middle L operator at large lam -> R(0)^2/3 (its scattering limit, 2S; lam = 1e4)": true,
+  "(3e) TT_lam: hard + soft -> 2 x Eides tottrtr as lam -> 0 (2S, lam/m = 1e-6; 2e-6)": true,
+  "(4a) static proton, 2P: our group 2 + (4/3)K_U + (2/3)(ln2-gamma)<lap V_U> = -<lap V_SVP> of 2611.06480 Eq. (58) (1e-6 rel)": true,
+  "(4b) static proton, 2S: ours - Eq. (58) is O(m_e/m) [beyond 2611.06480]: shrinks by ~10 when Z alpha -> Z alpha/10 at fixed beta (ratio 7..12) and is < 1 % of the braces": true,
+  "(5a) our delta_VP column reproduces 2611.06480 Table LambShift implicitly: table total 2P-2S = 0.18 mueV (rounding 0.005)": true
+ },
+ "not_derived": [],
+ "discrepancies": [
+  {
+   "item": "2611.06480 Table E5recVP, delta E^(5)(muH 2S)",
+   "table": -0.000257,
+   "Eq58_as_printed": -0.000222494,
+   "resolution": "Eq. (58) confirmed independently by the frozen-split covariant calculation in the static-proton limit (2P exact, 2S up to O(m_e/m)); the table entry does not follow from Eq. (58). Lamb: 0.147 (Eq. 58) vs 0.18 (table) mueV."
+  },
+  {
+   "item": "mass dependence of delta E^(5)",
+   "note": "exact-mass result shifts the Lamb value from 0.147 to 0.100 mueV, larger than the <0.03 mueV bound quoted in 2611.06480 for higher-order recoil"
+  }
+ ],
+ "inputs": {
+  "alpha_inv": {
+   "value": 137.035999177,
+   "source": "CODATA 2022 (also ../calc/inputs.json)"
+  },
+  "m_mu_MeV": {
+   "value": 105.6583755,
+   "source": "CODATA 2022 (also ../calc/inputs.json)"
+  },
+  "m_p_MeV": {
+   "value": 938.27208943,
+   "source": "CODATA 2022, NIST SP 961 (https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf)"
+  },
+  "m_e_MeV": {
+   "value": 0.51099895069,
+   "source": "CODATA 2022 (also ../calc/inputs.json)"
+  },
+  "Z_muH": {
+   "value": 1,
+   "source": "hydrogen"
+  }
+ },
+ "literature": {
+  "eq58_m_units_2S": -1.735494714,
+  "eq58_m_units_2P": 0.01779723196,
+  "lapVP_m_units_2S": 0.4844497322,
+  "lapVP_m_units_2P": -0.009710819792,
+  "lapVP_red_2S": 0.4551298543,
+  "lapVP_red_2P": -0.008726341974,
+  "table_deltaE_2S_meV": -0.000257,
+  "table_deltaE_2P_meV": -5e-06,
+  "table_Lamb_meV": 0.00018,
+  "table_dVP_minus_E_2S_meV": 0.002661,
+  "source_SVP": "two independent evaluations, agree to 1e-11",
+  "bound_higher_recoil_2P2S_meV": 3e-05,
+  "previous_estimate_meV": 0.00014,
+  "previous_estimate_unc_meV": 0.00014,
+  "Lamb_exp_meV": 202.3706,
+  "Lamb_exp_unc_meV": 0.0023,
+  "printed_equation_numbers": "LaTeX labels deltaVPE5, 58 = printed Eqs. (67), (68); E5recVP, LambShift = Tables II, III"
+ },
+ "u_over_pi_meV": 0.056901997461130026,
+ "runtime_s": 383.9,
+ "passed": true,
+ "group1": {
+  "2S": {
+   "group1": 0.00471611861630139,
+   "deltaVP_2611": 0.0011657552095611923,
+   "lapU": 0.0010627503564319355,
+   "KU": 0.001244808153959254,
+   "group1_linear": 0.004702603549518051,
+   "deltaVP_2611_linear": 0.0011736558166338673
+  },
+  "2P": {
+   "group1": -9.989123054240934e-05,
+   "deltaVP_2611": -5.0404905045833837e-05,
+   "lapU": -2.027824377402059e-05,
+   "KU": -1.0386544655396766e-05,
+   "group1_linear": -9.986813798199222e-05,
+   "deltaVP_2611_linear": -5.040656984197043e-05
+  }
+ },
+ "static_limit_vs_eq58": {
+  "2S": {
+   "ours": -0.004716781804317755,
+   "eq58": -0.004729622717133272,
+   "ours_Za10": -0.014503326397296339,
+   "eq58_Za10": -0.014504684858372838
+  },
+  "2P": {
+   "ours": -4.1339756824644694e-05,
+   "eq58": -4.133975680548718e-05,
+   "ours_Za10": -4.1339756824644694e-05,
+   "eq58_Za10": -4.133975680548718e-05
+  }
+ },
+ "result": {
+  "2S": {
+   "group1_meV": 0.0002675875352353772,
+   "group2_meV": -0.00037450003253488646,
+   "total_meV": -0.00010691249729950924,
+   "total_finite_group1_meV": -0.00010614346300371668,
+   "deltaVP_2611_meV": 6.633379997475006e-05,
+   "deltaVP_2611_linear_meV": 6.67833602983408e-05,
+   "group2_pieces_u_over_pi": {
+    "CC": -0.003154083764002501,
+    "TTh": -0.007131378535605697,
+    "CLh": -0.0026461466992392813,
+    "TTs": 0.0013006194929007892,
+    "CTT": 0.0009920291626756485,
+    "CTL": 0.004057468493345933
+   },
+   "eq58_meV": -0.000222494,
+   "ppp_formula_total_meV": -0.00015616020002524994,
+   "ppp_formula_linear_meV": -0.0001557106397016592,
+   "ppp_table_total_meV": -0.00019066620002524995
+  },
+  "2P": {
+   "group1_meV": -5.682696533899104e-06,
+   "group2_meV": -1.2182933584594617e-06,
+   "total_meV": -6.900989892358566e-06,
+   "total_finite_group1_meV": -6.902303905172792e-06,
+   "deltaVP_2611_meV": -2.868139778946537e-06,
+   "deltaVP_2611_linear_meV": -2.868234509172075e-06,
+   "group2_pieces_u_over_pi": {
+    "CC": 0.0,
+    "TTh": 0.0,
+    "CLh": 0.0,
+    "TTs": -1.4029228847910754e-05,
+    "CTT": -1.2273910996812903e-05,
+    "CTL": 4.892760370933085e-06
+   },
+   "eq58_meV": -6.21e-06,
+   "ppp_formula_total_meV": -9.078139778946537e-06,
+   "ppp_formula_linear_meV": -9.078234509172074e-06,
+   "ppp_table_total_meV": -7.868139778946538e-06
+  }
+ },
+ "lamb_2P_minus_2S": {
+  "total_meV": 0.00010001150740715067,
+  "total_finite_group1_meV": 9.924115909854389e-05,
+  "ppp_formula_total_meV": 0.0001470820602463034,
+  "ppp_formula_linear_meV": 0.00014663240519248712,
+  "ppp_table_total_meV": 0.0001827980602463034,
+  "group1_meV": -0.0002732702317692763,
+  "group2_meV": 0.000373281739176427
+ }
+}

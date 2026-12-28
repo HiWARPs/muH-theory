@@ -1,0 +1,877 @@
+{
+ "script": "calc/muH_evp_cross.py",
+ "inputs": {
+  "alpha_inv": 137.035999177,
+  "m_e_MeV": 0.51099895069,
+  "m_mu_MeV": 105.6583755,
+  "m_p_MeV": 938.27208943,
+  "r_p_fm": 0.84075,
+  "r_M_p_fm": 0.851,
+  "mu_p": 2.79284734463,
+  "mu_n": -1.91304276,
+  "alpha_E_p_fm3": 0.00112,
+  "beta_M_p_fm3": 0.00025,
+  "E_L_pol_forward_meV": 0.0085,
+  "m_pi0_MeV": 134.9766,
+  "F_pi_MeV": 92.21,
+  "g_A": 1.2723,
+  "gamma_M1E2_fit_fm4": 0.00016386,
+  "gamma_pi_fit_fm4": 0.00089974,
+  "alpha_E_p_fit_fm3": 0.0011004,
+  "beta_M_p_fit_fm3": 0.00030242,
+  "gamma_M1E2_chpt_fm4": 0.00011,
+  "gamma_M1E2_DR_fm4": 0.0002,
+  "ReA_pi0_ee": 10.11,
+  "a_mu": 0.00116592062,
+  "Z_muH": 1,
+  "h_Js": 6.62607015e-34,
+  "e_C": 1.602176634e-19,
+  "c_m_s": 299792458,
+  "r_Z_fm": 1.054,
+  "hfs_recoil_2gamma_ppm": 837.6,
+  "hfs_pol_2gamma_ppm": 200.6,
+  "hfs_hvp_ppm": 11.8,
+  "hfs_weak_per_mass_ratio": 5.8e-08,
+  "hfs_H_constraint_ppm": 133,
+  "hfs_2S_muH_exp_meV": 22.8089,
+  "nu_s_muH_exp_GHz": 54611.16,
+  "a_e": 0.00115965218046,
+  "hfs_H_exp_kHz": 1420405.751768,
+  "hfs_H_recoil_2gamma_ppm": 5.269,
+  "hfs_3photon_inelastic_ppm": 2.94,
+  "hfs_H_hvp_ppm": 0.061,
+  "hfs_Mu_exp_Hz": 4463302776.0,
+  "hfs_Mu_th_Hz": 4463302873.0,
+  "m_mu_over_m_e_indep": 206.768277,
+  "r_p_H_fm": 0.8406,
+  "r_p_H_unc_QED_fm": 0.0005,
+  "r_p_H_unc_exp_fm": 0.0014,
+  "E_L_muH_exp_meV": 202.3706,
+  "E_L_QED_PLHKPAH_meV": 206.0344,
+  "E_L_r2_PLHKPAH_meV_fm2": -5.2259,
+  "E_L_NS_PLHKPAH_meV": 0.0289,
+  "D21_H_exp_Hz": 48959.2,
+  "D21_H_th_Hz": 48954.1,
+  "lit_hfs_1S_review_meV": 182.636,
+  "lit_hfs_2S_review_meV": 22.8134,
+  "lit_hfs_1S_PP_meV": 182.623,
+  "lit_hfs_2S_PP_meV": 22.8123,
+  "lit_hfs_1S_Tomalak_meV": 182.625,
+  "lit_hfs_2S_Tomalak_meV": 22.8132,
+  "lit_Tomalak_TPE_H_kHz": -46.14,
+  "lit_Tomalak_TPE_muH_microeV": -1127.6,
+  "lit_Tomalak_pol_remainder_ppm": 9.4,
+  "lit_hfs_1S_Maron_meV": 182.626,
+  "lit_hfs_1S_HLP_meV": 182.64,
+  "lit_hfs_1S_Ruth_meV": 182.636,
+  "lit_c4pol_PP": 0.25,
+  "lit_Maron_SE_recoil_ppm": 16.48,
+  "lit_Maron_eVP_recoil_ppm": 25.24,
+  "lit_PP_c4_H": -48.69,
+  "lit_PP_c4_difference": 3.68,
+  "lit_PP_TPE_1S_meV": -1.161,
+  "lit_Maron_recoil_difference_ppm": 578,
+  "lit_Maron_pol_difference_ppm": -25,
+  "lit_HLP_r_Z_fm": 1.01,
+  "lit_HLP_pol_H_ppm": 0.13,
+  "lit_HLP_pol_muH_ppm": 38,
+  "lit_Ruth_r_Z_fm": 1.036,
+  "lit_Ruth_pol_H_ppm": 1.09,
+  "lit_Ruth_pol_muH_ppm": 200.6,
+  "r_F3_fm3": 2.31,
+  "E_2S_sub_meV": 0.0046,
+  "E_2S_inel_meV": -0.0127,
+  "delta_R_F3_eVP_fm3": 0.053,
+  "chpt_g_A": 1.27,
+  "chpt_f_pi_MeV": 92.21,
+  "chpt_m_pi_MeV": 139.57,
+  "chpt_h_A": 2.85,
+  "chpt_M_Delta_MeV": 1232.0,
+  "chpt_g_M": 2.97,
+  "chpt_g_E": -1.0,
+  "chpt_g_C": -2.6,
+  "dipole_Lambda2_GeV2": 0.71,
+  "axial_mass_MeV": 1026.0,
+  "pion_FF_Lambda2_GeV2": 0.462,
+  "m_rho_MeV": 775.26,
+  "E_2S_Delta_exchange_unc_meV": 0.00095
+ },
+ "parameters": {
+  "beta": 0.7373836844250453,
+  "kappa": 1.3561460893723496,
+  "m_over_M": 0.1126095262667223,
+  "unit_alpha_pi_Za4_mr_meV": 0.6255152880846444,
+  "unit_alpha_pi_Za2_mr_meV": 11746.467194438157
+ },
+ "literature": {
+  "Karshenboim2012": {
+   "ref": "S. G. Karshenboim, V. G. Ivanov, E. Yu. Korzinin, \"Relativistic recoil corrections to the electron-vacuum-polarization contribution in light muonic atoms\", PRA 85 (2012) 032509, arXiv:1112.2739 (lit/arxiv/1112.2739/vp_rec_rel19.tex)",
+   "convention": "E = (alpha/pi)(Z alpha)^4 m_R [C0 + C1 m/M + C2 (m/M)^2], fixed kappa = Z alpha m_R/m_e (Eq. 4)",
+   "C0": {
+    "2s": -0.042224,
+    "2p1/2": -0.0089077,
+    "2p3/2": -0.00089011
+   },
+   "E0_Lamb_meV": 0.020843,
+   "C1_C1eVP": {
+    "2s": 0.038089,
+    "2p1/2": 0.00090127,
+    "2p3/2": 0.00090127
+   },
+   "C2_C1eVP": {
+    "2s": -0.07618,
+    "2p1/2": 0.003542,
+    "2p3/2": -0.004475
+   },
+   "C1_C2eVP_static": {
+    "2s": 0.063585,
+    "2p1/2": 0.0028496
+   },
+   "C2_C2eVP_static": {
+    "2s": -0.1271,
+    "2p1/2": -0.0003444,
+    "2p3/2": -0.008362
+   },
+   "C1_twophoton": {
+    "2s": -0.025483,
+    "2p1/2": -0.0019484
+   },
+   "C2_retardation": {
+    "2s": 0.02548,
+    "2p1/2": 0.001948
+   },
+   "C2_twophoton": {
+    "2s": 0.02548,
+    "2p1/2": 0.001948
+   },
+   "static_C2eVP_Grotch_ErelminusE0_Lamb_meV": -0.0042785,
+   "Lamb_meV": 0.018759,
+   "FS_2p3_2p1_meV": 0.0049638,
+   "old_values_meV": {
+    "Veitia-Pachucki 2004": 0.0169,
+    "Borie 2011 (Grotch, C2eVP static)": 0.0169
+   },
+   "operators": "Eq. (breit1): C1eVP Breit Hamiltonian; Eq. (addition): C2eVP - C1eVP static = +alpha Z alpha/(Mm) Int rho_e lam^2 (p_i^2-p_f^2)^2/(k^2(k^2+lam^2)^2); Eq. (retard): retardation 1/M^2 x same; Eq. (twopho): two-photon -1/(M m_R) x same; Eq. (cancel): sum of the three = 0"
+  },
+  "Jentschura2011": {
+   "ref": "U. D. Jentschura, \"Relativistic reduced-mass and recoil corrections to vacuum polarization in muonic hydrogen, muonic deuterium and muonic helium ions\", PRA 84 (2011) 012505, arXiv:1107.1737 (lit/arxiv/1107.1737/pra.tex)",
+   "convention": "Table I; dE1_i = K[<dw_i>] (Eqs. dvvp, EE1), dE2_j = 2 K[<dH_j|dpsi>] (Eqs. EE2, wfcorr); dH_1 = p^4, dH_2 = Darwin (with proton Darwin-Foldy, delta_I = 1), dH_3 = orbit-orbit, dH_4 = s.o.",
+   "table": {
+    "2P1/2": {
+     "d1_1": -0.000558,
+     "d1_2": 6.4e-05,
+     "d1_3": -0.00029,
+     "d1_4": -0.002026,
+     "d1": -0.002811,
+     "d2_1": -0.001124,
+     "d2_2": 0.0,
+     "d2_3": -0.000269,
+     "d2_4": -0.001283,
+     "d2": -0.002676,
+     "tot": -0.005486
+    },
+    "2S1/2": {
+     "d1_1": 0.029112,
+     "d1_2": -0.001928,
+     "d1_3": -0.00228,
+     "d1_4": 0.0,
+     "d1": 0.024904,
+     "d2_1": -0.084996,
+     "d2_2": 0.044911,
+     "d2_3": -0.009064,
+     "d2_4": 0.0,
+     "d2": -0.049149,
+     "tot": -0.024245
+    }
+   },
+   "Lamb_meV": 0.018759,
+   "beta_p": 0.7373836
+  },
+  "Antognini2013": {
+   "ref": "A. Antognini et al., Ann. Phys. 331 (2013) 127, arXiv:1208.2637, text near Table 1 (lit/arxiv/1208.2637)",
+   "item2_meV": 0.018759,
+   "item19_meV": -0.002084
+  }
+ },
+ "checks": {
+  "finite-part integrator = adaptive quadrature (lam = 1.7, termwise-divergent integrand), 1e-15": true,
+  "(2S) C2 - C1 orbit-orbit (A_ij forms) = Karshenboim Eq. (addition) via <[p^2,[p^2,G]]> = -4<G'/r^2>, all lam, symbolic": true,
+  "(2S) C1eVP orbit-orbit (our A_ij form) = Jentschura dw2 + dw3, all lam, symbolic": true,
+  "(2S) lam -> 0: Yukawa orbit-orbit (both gauges) -> Coulomb (1/2)<p(1+rr)/r p>; <oo>_Coul = 3/8 (2S), 1/8 (2P) as in results/muH_recoil.json": true,
+  "(2S) I_y(r), I_A(r), J_oo(r) vanish at r -> oo (orthogonality to the state), |.| < 1e-50 at r = 150": true,
+  "(2P) C2 - C1 orbit-orbit (A_ij forms) = Karshenboim Eq. (addition) via <[p^2,[p^2,G]]> = -4<G'/r^2>, all lam, symbolic": true,
+  "(2P) C1eVP orbit-orbit (our A_ij form) = Jentschura dw2 + dw3, all lam, symbolic": true,
+  "(2P) lam -> 0: Yukawa orbit-orbit (both gauges) -> Coulomb (1/2)<p(1+rr)/r p>; <oo>_Coul = 3/8 (2S), 1/8 (2P) as in results/muH_recoil.json": true,
+  "(2P) I_y(r), I_A(r), J_oo(r) vanish at r -> oo (orthogonality to the state), |.| < 1e-50 at r = 150": true,
+  "(b) replacement rule: first order of the eVP Coulomb propagator in (u.q)^2, with (u.q)^2 -> -(p'^2-p^2)^2/(4 mM), = the time-ordered kernel": true,
+  "(b) algebra: static part of the Coulomb-gauge eVP exchange = Uehling; both time orderings give (p'^2-p^2)^2; kernel = -R0 (p'^2-p^2)^2/(4 mM omega^2) = (lam^2/4mM) G(q) (p'^2-p^2)^2 = -(C2 - C1 static), G = 4pi/(q^2(q^2+lam^2)^2)": true,
+  "NR leading eVP, <u>_2P - <u>_2S, reproduces results/muH_evp.json E_NR (1e-9 relative)": true,
+  "Dalgarno-Lewis quadrature converged: rules (40, 24) and (28, 16) nodes per panel agree to 1e-10 relative": true,
+  "(2S) DL: 2<p^2 G' u> = 2<r u'> (scaling of the Coulomb problem), 1e-10 relative": true,
+  "(2S) second order 2<P2 G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2S) second order 2<P4c G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2S) second order 2<D G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2S) second order 2<OO G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2S) second order 2<P4 G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2S) first order <u>: d E/d lam (Numerov) = closed form, 1e-6 relative": true,
+  "(2P) DL: 2<p^2 G' u> = 2<r u'> (scaling of the Coulomb problem), 1e-10 relative": true,
+  "(2P) second order 2<P2 G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2P) second order 2<P4c G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2P) second order 2<SO G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2P) second order 2<OO G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2P) second order 2<P4 G' u>: Dalgarno-Lewis = Hellmann-Feynman (Numerov), 1e-6 relative": true,
+  "(2P) first order <u>: d E/d lam (Numerov) = closed form, 1e-6 relative": true,
+  "first-order frozen eVP (Lamb) reproduces results/muH_evp.json E_frozen and E_NR (1e-9 relative)": true,
+  "(d) W-independence of H0 + H1: |e0' + e1'| = O((Z alpha)^4) << F0' - 1 = c (Z alpha/2)^2": true,
+  "(c_p2) + (d) cancel the frozen-minus-NR difference of the first order: E_frozen + c_p2 + d - E_NR = O(alpha (Z alpha)^6) (< 1e-8 meV)": true,
+  "total relativistic eVP correction to E(2P1/2) - E(2S1/2) = 0.018759 meV (Jentschura Table I; Karshenboim Table III), |diff| < 1e-6 meV": true,
+  "frozen-split total = Breit-type total (zeroth order p^2/2m_r + V), |diff| < 1e-8 meV": true,
+  "cross-term sum (a)+(b)+(c)+(d) = 0.018759 - (E_frozen - E_NR) = 0.020263 meV (prediction of muH_evp), |diff| < 1e-6 meV": true,
+  "fine structure E(2P3/2) - E(2P1/2), relativistic eVP = 0.0049638 meV (Karshenboim Table III), |diff| < 1e-7 meV": true,
+  "(2S1/2) all 15 entries of Jentschura Table I (first-order dw_1..4, second-order dH_1..4, sums), |diff| <= 0.6e-6 meV": true,
+  "(2P1/2) all 15 entries of Jentschura Table I (first-order dw_1..4, second-order dH_1..4, sums), |diff| <= 0.6e-6 meV": true,
+  "M -> oo at fixed m_r: C0 of the Breit-type sum = (Z alpha)^4 coefficient of the exact Dirac-Uehling energy (reduced mass, Richardson in Z alpha at fixed beta), all three levels, 1e-8 relative": true,
+  "benchmark Karshenboim Eq.(5) C0(2s): differs, explained": true,
+  "benchmark Karshenboim Eq.(5) C0(2p1/2): agrees": true,
+  "benchmark Karshenboim Eq.(5) C0(2p3/2): agrees": true,
+  "benchmark Karshenboim Eq.(6) E0(2p1/2-2s1/2) = M -> oo limit [meV]: differs, explained": true,
+  "benchmark Karshenboim Eq.(breit1c1) C1(2s), C1eVP: differs, explained": true,
+  "benchmark Karshenboim Eq.(grotch1c1) C1(2s), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(breit1c1) C1(2p1/2), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(grotch1c1) C1(2p1/2), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(breit1c1) C1(2p3/2), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(grotch1c1) C1(2p3/2), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(breit1c2) C2(2s), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(breit1c2) C2(2p1/2), C1eVP: agrees": true,
+  "benchmark Karshenboim Eq.(breit1c2) C2(2p3/2), C1eVP: agrees": true,
+  "benchmark Karshenboim Table I two-photon C1(2s) = -a: agrees": true,
+  "benchmark Karshenboim Table II retardation C2(2s) = +a: agrees": true,
+  "benchmark Karshenboim Table I two-photon C1(2p1/2) = -a: agrees": true,
+  "benchmark Karshenboim Table II retardation C2(2p1/2) = +a: agrees": true,
+  "benchmark Karshenboim Eq.(breit2c1) Breit static C2eVP C1(2s): agrees": true,
+  "benchmark Karshenboim Table I / Eq.(grotch2c1) Grotch static C2eVP C1(2s): differs, explained": true,
+  "benchmark Karshenboim Eq.(breit2c1) Breit static C2eVP C1(2p1/2): differs, explained": true,
+  "benchmark Karshenboim Table I / Eq.(grotch2c1) Grotch static C2eVP C1(2p1/2): agrees": true,
+  "benchmark Karshenboim Table II / Eq.(breit2c2) static C2eVP C2(2s): agrees": true,
+  "benchmark Karshenboim Table II / Eq.(breit2c2) static C2eVP C2(2p1/2): differs, explained": true,
+  "benchmark Karshenboim Table II / Eq.(breit2c2) static C2eVP C2(2p3/2): differs, explained": true,
+  "benchmark Karshenboim Table I total C1(2s): differs, explained": true,
+  "benchmark Karshenboim Table I total C1(2p1/2): agrees": true,
+  "benchmark Karshenboim Table II total C2(2s): agrees": true,
+  "benchmark Karshenboim Table II total C2(2p1/2): differs, explained": true,
+  "benchmark Karshenboim Table II total C2(2p3/2): differs, explained": true,
+  "benchmark Karshenboim (C1eVP, Breit) Lamb 0.0187589 meV: agrees": true,
+  "benchmark control: frozen split without (b), O(m/M): E_rel - E^(0) = -0.0042785 meV (Karshenboim, static C2eVP, Grotch): differs, explained": true,
+  "control: dropping (b) moves the result from 0.018759 toward the old 0.0169 meV of the static C2eVP calculations (O(m/M): within 5e-4 of 0.0169; all orders: within 1e-3), i.e. the old value lacks (b)": true
+ },
+ "closed_forms_per_yukawa": {
+  "2S": {
+   "ybar": "(2*lam**2 + 1)/(4*(lam + 1)**4)",
+   "darwin": "-(8*lam**3 + 11*lam**2 + 8*lam + 2)/(4*(lam + 1)**4)",
+   "so": "0",
+   "ooC2": "-(23*lam**2 + 37*lam + 16)/(16*lam*(lam + 1)**3) + log(lam + 1)/lam**2",
+   "ooC1": "(4*lam + 3)/(16*(lam + 1)**2)",
+   "add": "-(2*lam**3 + 15*lam**2 + 20*lam + 8)/(8*lam*(lam + 1)**3) + log(lam + 1)/lam**2",
+   "jw2": "lam**2*(4*lam**2 - lam + 1)/(16*(lam + 1)**5)",
+   "jw3": "(16*lam**3 + 20*lam**2 + 13*lam + 3)/(16*(lam + 1)**5)"
+  },
+  "2P": {
+   "ybar": "1/(4*(lam + 1)**4)",
+   "darwin": "lam**2/(4*(lam + 1)**4)",
+   "so": "-(3*lam + 1)/(24*(lam + 1)**3)",
+   "ooC2": "(lam + 3)/(48*(lam + 1)**3)",
+   "ooC1": "1/(16*(lam + 1)**2)",
+   "add": "-lam/(24*(lam + 1)**3)",
+   "jw2": "-lam**2*(lam - 1)/(16*(lam + 1)**5)",
+   "jw3": "(2*lam**3 + 2*lam**2 + 3*lam + 1)/(16*(lam + 1)**5)"
+  }
+ },
+ "frozen_split": {
+  "first_order_meV": {
+   "2S1/2": {
+    "E_NR": -219.58396437303279,
+    "E_frozen": -219.582293078073
+   },
+   "2P1/2": {
+    "E_NR": -14.57658491341886,
+    "E_frozen": -14.576417566915236
+   },
+   "2P3/2": {
+    "E_NR": -14.57658491341886,
+    "E_frozen": -14.576417566915236
+   }
+  },
+  "first_order_Lamb_meV": {
+   "E_NR": 205.00737945961393,
+   "E_frozen": 205.00587551115777
+  },
+  "pieces": {
+   "a_darwin_mu": {
+    "operator": "(1/8m^2) lap(dV)",
+    "origin": "(a) dK = dV uslash x uslash with G_R: Pi_+ block (spinor normalization) and one-flip blocks (K_C G_R K_C G_R K_C with one K_C -> dK), muon line",
+    "meV": {
+     "2S1/2": 0.02874734344581919,
+     "2P1/2": -0.000551181486742621,
+     "2P3/2": -0.000551181486742621
+    },
+    "Lamb_meV": -0.029298524932561812,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "a_darwin_p": {
+    "operator": "(1/8M^2) lap(dV)",
+    "origin": "(a) as above, proton line: eVP companion of the Darwin-Foldy term",
+    "meV": {
+     "2S1/2": 0.00036454234291067623,
+     "2P1/2": -6.989480294930229e-06,
+     "2P3/2": -6.989480294930229e-06
+    },
+    "Lamb_meV": -0.00037153182320560647,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "a_so_self": {
+    "operator": "(1/4m^2)(dV'/r) s_mu.L",
+    "origin": "(a) dK with the one-flip blocks of G_R",
+    "meV": {
+     "2S1/2": 0.0,
+     "2P1/2": -0.0016538769099929233,
+     "2P3/2": 0.0008269384549964617
+    },
+    "Lamb_meV": -0.0016538769099929233,
+    "FS_2P3_2P1_meV": 0.002480815364989385
+   },
+   "a_so_cross": {
+    "operator": "(1/2mM)(dV'/r) s_mu.L",
+    "origin": "(a) static eVP transverse photon of K_R with the one-flip blocks of G_R",
+    "meV": {
+     "2S1/2": 0.0,
+     "2P1/2": -0.00037248459067554723,
+     "2P3/2": 0.00018624229533777362
+    },
+    "Lamb_meV": -0.00037248459067554723,
+    "FS_2P3_2P1_meV": 0.0005587268860133208
+   },
+   "a_oo_C2": {
+    "operator": "(1/mM) p_i A_ij p_j, A_ij = FT[dV(q)(delta_ij - qhat_i qhat_j)]",
+    "origin": "(a) static eVP transverse photon of K_R, Coulomb gauge w.r.t. u",
+    "meV": {
+     "2S1/2": -0.0027582324777564774,
+     "2P1/2": -0.00011525317988418414,
+     "2P3/2": -0.00011525317988418414
+    },
+    "Lamb_meV": 0.002642979297872293,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "b_ret_2gamma": {
+    "operator": "-(alpha Z alpha/mM) Int dv rho_e lam^2 (p'^2 - p^2)^2/(q^2 (q^2+lam^2)^2)",
+    "origin": "(b) q0 = u.q dependence of Pi(q^2) in the Coulomb exchange (K_R), iterated with the Coulomb ladder through G_R and in the crossed box (K_R); = Karshenboim retardation (1/M^2) + two-photon (-1/(M m_R))",
+    "meV": {
+     "2S1/2": -0.0014500455998609977,
+     "2P1/2": -0.00011086842653228418,
+     "2P3/2": -0.00011086842653228418
+    },
+    "Lamb_meV": 0.0013391771733287136,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "c_p4": {
+    "operator": "2<dV G' [-(1/8)(1/m^3+1/M^3) p^4]>",
+    "origin": "(c) G_R, Pi_+ block (energy denominators)",
+    "meV": {
+     "2S1/2": -0.0849956275015914,
+     "2P1/2": -0.0011242302363315758,
+     "2P3/2": -0.0011242302363315758
+    },
+    "Lamb_meV": 0.08387139726525983,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "c_darwin": {
+    "operator": "2<dV G' (pi Z alpha/2)(1/m^2+1/M^2) delta^3(r)>",
+    "origin": "(c) Darwin terms of H_B (both particles)",
+    "meV": {
+     "2S1/2": 0.044910546360374295,
+     "2P1/2": 0.0,
+     "2P3/2": 0.0
+    },
+    "Lamb_meV": -0.044910546360374295,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "c_so": {
+    "operator": "2<dV G' (Z alpha/r^3)(1/4m^2+1/2mM) s.L>",
+    "origin": "(c) self + cross spin-orbit of H_B",
+    "meV": {
+     "2S1/2": 0.0,
+     "2P1/2": -0.0012828242340099342,
+     "2P3/2": 0.0006414121170049671
+    },
+    "Lamb_meV": -0.0012828242340099342,
+    "FS_2P3_2P1_meV": 0.0019242363510149011
+   },
+   "c_oo": {
+    "operator": "2<dV G' [-(Z alpha/2mM) p(1+rhat rhat)/r p]>",
+    "origin": "(c) orbit-orbit of H_B",
+    "meV": {
+     "2S1/2": -0.009063827870837203,
+     "2P1/2": -0.0002686939877033714,
+     "2P3/2": -0.0002686939877033714
+    },
+    "Lamb_meV": 0.008795133883133832,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "c_p2": {
+    "operator": "2<dV G' [1/2m_r - 1/2m_C(W_n)] p^2>",
+    "origin": "(c) l-independent p^2 term of H1 (G_R, energy dependence of m_C)",
+    "meV": {
+     "2S1/2": -0.001139925591737301,
+     "2P1/2": -0.00013207333971148685,
+     "2P3/2": -0.00013207333971148685
+    },
+    "Lamb_meV": 0.0010078522520258143,
+    "FS_2P3_2P1_meV": 0.0
+   },
+   "d": {
+    "operator": "<dV>_{m_C(W_n)} (1 - 1/F0'(W_n))",
+    "origin": "(d) W-dependence of the zeroth order: d/dW of the eigenvalue of H0(W) + H1(W) vanishes at (Z alpha)^4, so the 1/F0' of the first-order formula is removed",
+    "meV": {
+     "2S1/2": -0.0005313734558610718,
+     "2P1/2": -3.5273888745901044e-05,
+     "2P3/2": -3.5273888745901044e-05
+    },
+    "Lamb_meV": 0.0004960995671151708,
+    "FS_2P3_2P1_meV": 0.0
+   }
+  },
+  "groups_Lamb_meV": {
+   "a": -0.029053438958563594,
+   "b": 0.0013391771733287136,
+   "c_Breit": 0.04647316055400942,
+   "c_p2": 0.0010078522520258143,
+   "d": 0.0004960995671151708
+  },
+  "cross_sum_Lamb_meV": 0.020262850587915528,
+  "prediction_meV": 0.02026294845617391,
+  "relativistic_eVP_Lamb_meV": 0.01875890213174162,
+  "breit_type_Lamb_meV": 0.018758898768774544,
+  "FS_2P3_2P1_meV": 0.004963778602017607,
+  "static_without_b_Lamb_meV": {
+   "all_orders": 0.017419724958412906,
+   "O_m_over_M": 0.01656349289099703
+  },
+  "W2_minus_threshold_meV": -632121.8109055726,
+  "mC_over_mr_minus1": -2.4199213926990266e-06,
+  "F0prime_minus1": 2.419928530722378e-06,
+  "one_minus_e0p_minus_e1p_minus1": -1.1712073640595611e-11
+ },
+ "equivalence": "Frozen: E_frozen + (a)+(b)+(c)+(d). Breit-type: <dV>_{m_r} + <H1^eVP>_{C1eVP} + 2<dV G' H_B>. (c_p2) + (d) = <dV>_{m_r} - E_frozen + O(alpha (Z alpha)^6) [W-independence of H0 + H1, and the p^2 term turns m_C into m_r]; (a)_oo,C2 + (b) = <oo>_{C1eVP} identically (symbolic, all lam); the rest coincide operator by operator.",
+ "derivation_b": "Covariant Coulomb gauge w.r.t. u, eVP-dressed: J0^2/(q_perp^2 (1+Pi(q^2))) + transverse. Per spectral mass lam (omega^2 = q^2 + lam^2, a.u.): Coulomb-eVP exchange = g/q^2 - g lam^2/(q^2 (omega^2 - q0^2)). Its value at u.q = 0 is the Uehling potential (K_C); the q0 dependence is K_R. With instantaneous Coulomb photons the iterations are time ordered: per ordering R0 (omega/2) <psi| e^{iq.r_b} [omega + H - E]^{-1} e^{-iq.r_a} |psi>, R0 = static part, H the full Coulomb two-body Hamiltonian (Coulomb exchanges during the flight = crossed graphs). Expanding in (H - E)/omega: O(1) = static potential; O(1/omega^2) vanishes since <e^{-iq.r}(q^2 - 2q.p)> = 0; O(1/omega^3): <[e_b, H][H, e_a]> = -(p'^2 - p^2)^2/(4mM) for both orderings. Result: -R0 (p'^2-p^2)^2/(4 mM omega^2) = -(alpha Z alpha/mM) Int dv rho_e lam^2 (p'^2-p^2)^2/(q^2(q^2+lam^2)^2). Only 1/(mM) survives; the ladder-only and crossed-only parts separately contain alpha (Z alpha)^3 m and non-recoil alpha (Z alpha)^4 terms that cancel.",
+ "benchmarks": {
+  "Karshenboim Eq.(5) C0(2s)": {
+   "ours": -0.042225272949204966,
+   "theirs": -0.042224,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "exact Dirac (Z alpha)^4 coefficient -0.0422252729 = ours; Eq. (5) is off by 1.3e-06",
+   "explained": true
+  },
+  "Karshenboim Eq.(5) C0(2p1/2)": {
+   "ours": -0.008907754457724057,
+   "theirs": -0.0089077,
+   "tol": 1e-07,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(5) C0(2p3/2)": {
+   "ours": -0.0008901194723104454,
+   "theirs": -0.00089011,
+   "tol": 1e-08,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(6) E0(2p1/2-2s1/2) = M -> oo limit [meV]": {
+   "ours": 0.020840617177464146,
+   "theirs": 0.020843,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "Eq. (6) is inconsistent with Eq. (5) x prefactor = 0.0208399 meV by 3.1e-06 meV; ours = Dirac (Z alpha)^4 term; exact Dirac to all orders in Z alpha gives 0.0208420 meV",
+   "explained": true
+  },
+  "Karshenboim Eq.(breit1c1) C1(2s), C1eVP": {
+   "ours": 0.03808745859604014,
+   "theirs": 0.038089,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "their Breit 0.038089 and Grotch 0.038087 evaluations differ by 2e-06; ours agrees with Grotch",
+   "explained": true
+  },
+  "Karshenboim Eq.(grotch1c1) C1(2s), C1eVP": {
+   "ours": 0.03808745859604014,
+   "theirs": 0.038087,
+   "tol": 1e-06,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(breit1c1) C1(2p1/2), C1eVP": {
+   "ours": 0.0009012740414064582,
+   "theirs": 0.00090127,
+   "tol": 1e-08,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(grotch1c1) C1(2p1/2), C1eVP": {
+   "ours": 0.0009012740414064582,
+   "theirs": 0.00090127,
+   "tol": 1e-08,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(breit1c1) C1(2p3/2), C1eVP": {
+   "ours": 0.0009012740414064582,
+   "theirs": 0.00090127,
+   "tol": 1e-08,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(grotch1c1) C1(2p3/2), C1eVP": {
+   "ours": 0.0009012740414064582,
+   "theirs": 0.00090127,
+   "tol": 1e-08,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(breit1c2) C2(2s), C1eVP": {
+   "ours": -0.07617491719208028,
+   "theirs": -0.07618,
+   "tol": 1e-05,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(breit1c2) C2(2p1/2), C1eVP": {
+   "ours": 0.0035425419074628247,
+   "theirs": 0.003542,
+   "tol": 1e-06,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(breit1c2) C2(2p3/2), C1eVP": {
+   "ours": -0.004475093077950787,
+   "theirs": -0.004475,
+   "tol": 1e-06,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table I two-photon C1(2s) = -a": {
+   "ours": -0.025483210863582243,
+   "theirs": -0.025483,
+   "tol": 1e-06,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table II retardation C2(2s) = +a": {
+   "ours": 0.025483210863582243,
+   "theirs": 0.02548,
+   "tol": 1e-05,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table I two-photon C1(2p1/2) = -a": {
+   "ours": -0.0019484100994524637,
+   "theirs": -0.0019484,
+   "tol": 1e-07,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table II retardation C2(2p1/2) = +a": {
+   "ours": 0.0019484100994524637,
+   "theirs": 0.001948,
+   "tol": 1e-06,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Eq.(breit2c1) Breit static C2eVP C1(2s)": {
+   "ours": 0.06357066945962238,
+   "theirs": 0.06357,
+   "tol": 1e-05,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table I / Eq.(grotch2c1) Grotch static C2eVP C1(2s)": {
+   "ours": 0.06357066945962238,
+   "theirs": 0.063585,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "their value violates their identity C1_static = C1_C1eVP + a = 0.06357 by 1.5e-05; ours satisfies it",
+   "explained": true
+  },
+  "Karshenboim Eq.(breit2c1) Breit static C2eVP C1(2p1/2)": {
+   "ours": 0.0028496841408589216,
+   "theirs": 0.002845,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "their value violates their identity C1_static = C1_C1eVP + a = 0.00284967 by 4.7e-06; ours satisfies it",
+   "explained": true
+  },
+  "Karshenboim Table I / Eq.(grotch2c1) Grotch static C2eVP C1(2p1/2)": {
+   "ours": 0.0028496841408589216,
+   "theirs": 0.0028496,
+   "tol": 1e-07,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table II / Eq.(breit2c2) static C2eVP C2(2s)": {
+   "ours": -0.12714133891924476,
+   "theirs": -0.1271,
+   "tol": 0.0001,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table II / Eq.(breit2c2) static C2eVP C2(2p1/2)": {
+   "ours": -0.00035427829144210263,
+   "theirs": -0.0003444,
+   "tol": 1e-07,
+   "agree": false,
+   "explanation": "their value violates their identity C2_static = C2_C1eVP - 2a = -0.0003548 by 1.0e-05; ours satisfies it",
+   "explained": true
+  },
+  "Karshenboim Table II / Eq.(breit2c2) static C2eVP C2(2p3/2)": {
+   "ours": -0.008371913276855714,
+   "theirs": -0.008362,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "their value violates their identity C2_static = C2_C1eVP - 2a = -0.0083718 by 9.8e-06; ours satisfies it",
+   "explained": true
+  },
+  "Karshenboim Table I total C1(2s)": {
+   "ours": 0.03808745859604014,
+   "theirs": 0.038102,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "Table total = their static entry + retardation + two-photon and inherits the static entry's violation of the identity; their equation value(s) [0.038089, 0.038087] differ from the table and agree with ours",
+   "explained": true
+  },
+  "Karshenboim Table I total C1(2p1/2)": {
+   "ours": 0.0009012740414064582,
+   "theirs": 0.0009012,
+   "tol": 1e-07,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table II total C2(2s)": {
+   "ours": -0.07617491719208028,
+   "theirs": -0.07618,
+   "tol": 1e-05,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "Karshenboim Table II total C2(2p1/2)": {
+   "ours": 0.0035425419074628247,
+   "theirs": 0.003552,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "Table total = their static entry + retardation + two-photon and inherits the static entry's violation of the identity; their equation value(s) [0.003542] differ from the table and agree with ours",
+   "explained": true
+  },
+  "Karshenboim Table II total C2(2p3/2)": {
+   "ours": -0.004475093077950787,
+   "theirs": -0.004465,
+   "tol": 1e-06,
+   "agree": false,
+   "explanation": "Table total = their static entry + retardation + two-photon and inherits the static entry's violation of the identity; their equation value(s) [-0.004475] differ from the table and agree with ours",
+   "explained": true
+  },
+  "Karshenboim (C1eVP, Breit) Lamb 0.0187589 meV": {
+   "ours": 0.01875890213174162,
+   "theirs": 0.0187589,
+   "tol": 1e-07,
+   "agree": true,
+   "explanation": null,
+   "explained": false
+  },
+  "control: frozen split without (b), O(m/M): E_rel - E^(0) = -0.0042785 meV (Karshenboim, static C2eVP, Grotch)": {
+   "ours": -0.004277124286467119,
+   "theirs": -0.0042785,
+   "tol": 1e-07,
+   "agree": false,
+   "explanation": "their number uses the Grotch static C1(2s) = 0.063585, which violates C1_static = C1_C1eVP + a; with their identity-consistent values it is -0.0042771 meV",
+   "explained": true
+  }
+ },
+ "dirac_check": {
+  "C0_dirac": {
+   "2S1/2": -0.042225272949204126,
+   "2P1/2": -0.008907754457723736,
+   "2P3/2": -0.0008901194723104443
+  },
+  "E0_Lamb_Za4_meV": 0.020840617177464146,
+  "E0_Lamb_dirac_all_orders_meV": 0.020842023029713722
+ },
+ "karshenboim_C": {
+  "2S1/2": {
+   "total": [
+    -0.042225272949204966,
+    0.03808745859604014,
+    -0.07617491719208028
+   ],
+   "static_C2eVP": [
+    -0.042225272949204966,
+    0.06357066945962238,
+    -0.12714133891924476
+   ],
+   "a_retard_twophoton": 0.025483210863582243
+  },
+  "2P1/2": {
+   "total": [
+    -0.008907754457724057,
+    0.0009012740414064582,
+    0.0035425419074628247
+   ],
+   "static_C2eVP": [
+    -0.008907754457724057,
+    0.0028496841408589216,
+    -0.00035427829144210263
+   ],
+   "a_retard_twophoton": 0.0019484100994524637
+  },
+  "2P3/2": {
+   "total": [
+    -0.0008901194723104454,
+    0.0009012740414064582,
+    -0.004475093077950787
+   ],
+   "static_C2eVP": [
+    -0.0008901194723104454,
+    0.0028496841408589216,
+    -0.008371913276855714
+   ],
+   "a_retard_twophoton": 0.0019484100994524637
+  }
+ },
+ "jentschura_table_ours_meV": {
+  "2S1/2": {
+   "d1_1": 0.029111885788729867,
+   "d1_2": -0.0019278057774153533,
+   "d1_3": -0.002280472300202122,
+   "d1_4": 0.0,
+   "d2_1": -0.0849956275015914,
+   "d2_2": 0.044910546360374295,
+   "d2_3": -0.009063827870837203,
+   "d2_4": 0.0,
+   "d1": 0.02490360771111239,
+   "d2": -0.049148909012054307,
+   "tot": -0.024245301300941914
+  },
+  "2P1/2": {
+   "d1_1": -0.0005581709670375512,
+   "d1_2": 6.402582948337365e-05,
+   "d1_3": -0.000290147435899842,
+   "d1_4": -0.0020263615006684706,
+   "d2_1": -0.0011242302363315758,
+   "d2_2": 0.0,
+   "d2_3": -0.0002686939877033714,
+   "d2_4": -0.0012828242340099342,
+   "d1": -0.00281065407412249,
+   "d2": -0.0026757484580448815,
+   "tot": -0.005486402532167371
+  }
+ },
+ "second_order_DL": {
+  "2S": {
+   "P2": 0.0802041645935272,
+   "P4c": 0.1265606654743725,
+   "D": 0.05587318900888956,
+   "OO": 0.3185767908069919,
+   "P4": 1.495055238403422
+  },
+  "2P": {
+   "P2": 0.00929256431596815,
+   "P4c": 0.002760842105993195,
+   "SO": 0.0041441076580465835,
+   "OO": 0.009444096857475603,
+   "P4": 0.01977497376518068
+  }
+ },
+ "second_order_HF": {
+  "2S_N60001": {
+   "E": -0.018693617380030732,
+   "P2": 0.08020416412160189,
+   "P4c": 0.12656066556087642,
+   "P4": 1.4950551323036656,
+   "OO": 0.3185767887054235,
+   "D": 0.055873189733715606
+  },
+  "2P_N60001": {
+   "E": -0.0012409334875424529,
+   "P2": 0.009292563924931385,
+   "P4c": 0.002760842040292645,
+   "P4": 0.019774973527408753,
+   "OO": 0.009444096610551681,
+   "SO": 0.004144107591157794
+  },
+  "2S_N120001": {
+   "E": -0.018693617983333556,
+   "P2": 0.08020416928007079,
+   "P4c": 0.12656067400721993,
+   "P4": 1.4950551643035461,
+   "OO": 0.31857680780615466,
+   "D": 0.05587319197697301
+  },
+  "2P_N120001": {
+   "E": -0.0012409330791117563,
+   "P2": 0.009292562488581273,
+   "P4c": 0.002760841695640271,
+   "P4": 0.019774972559680193,
+   "OO": 0.009444095397589832,
+   "SO": 0.004144107166994283
+  }
+ },
+ "first_order_per_unit_u": {
+  "2S": {
+   "ybar": -0.018693617471387803,
+   "darwin": 0.4551298543179366,
+   "ry": 0.040102082296763604,
+   "yE": -0.12593827424716497,
+   "ooC2": -0.04847338583571933,
+   "ooC1": -0.07395659669930157,
+   "add": 0.025483210863582243,
+   "jw2": -0.03387940429915918,
+   "jw3": -0.04007719240014239,
+   "so": 0.0
+  },
+  "2P": {
+   "ybar": -0.00124093352257611,
+   "darwin": -0.008726341974405846,
+   "so": 0.006546072322504899,
+   "ry": 0.004646282157984076,
+   "yE": -0.0012465673579730014,
+   "ooC2": -0.002025468085947493,
+   "ooC1": -0.003973878185399957,
+   "add": 0.0019484100994524637,
+   "jw2": 0.0011251947618729898,
+   "jw3": -0.005099072947272946
+  }
+ },
+ "units": "pieces in meV; first_order_per_unit_u and second_order_* in a.u. of m_r (u = Uehling/((alpha/pi)(Z alpha)^2 m_r)); karshenboim_C in (alpha/pi)(Z alpha)^4 m_r, expansion in m/M at fixed m_r and beta",
+ "not_computed": [
+  "hyperfine-dependent pieces (spin-spin with eVP, proton self spin-orbit): traceless at the centroid",
+  "alpha (Z alpha)^5 and higher: transverse eVP retardation, seagull/two-photon log terms (Jentschura Eq. radrec, ~0.0003 meV), finite proton size in the eVP-Breit terms",
+  "the ladder/crossed split of (b) inside the frozen split (only their sum is order alpha (Z alpha)^4 clean)",
+  "M -> oo at fixed m (instead of fixed m_r): not the benchmark of Karshenboim Eq. (6)"
+ ],
+ "passed": true
+}

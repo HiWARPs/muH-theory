@@ -1,0 +1,290 @@
+{
+ "all_passed": true,
+ "checks": {
+  "Coulomb": {
+   "passed": true,
+   "r2_2S": "0.24999999999999306"
+  },
+  "one_loop": {
+   "passed": true,
+   "here": "205.00737945960086",
+   "first_order_from_series": "205.00737945962965"
+  },
+  "two_loops": {
+   "passed": true,
+   "first_order": "1.5079497362514291",
+   "iterated": "0.150896595279622",
+   "sum": "1.658846331531051"
+  },
+  "origin_identity": {
+   "passed": true
+  },
+  "eVP, one loop": {
+   "passed": true,
+   "here": "205.007379",
+   "table": "205.00738",
+   "origin": "own"
+  },
+  "eVP, two loops": {
+   "passed": true,
+   "here": "1.658846",
+   "table": "1.65885",
+   "origin": "own"
+  },
+  "eVP, three loops": {
+   "passed": true,
+   "here": "0.007522",
+   "table": "0.00752",
+   "origin": "own"
+  },
+  "light-by-light eVP": {
+   "passed": true,
+   "here": "-0.000883",
+   "table": "-0.00089",
+   "origin": "own"
+  },
+  "(Zal)^4 recoil": {
+   "passed": true,
+   "here": "0.057471",
+   "table": "0.05747",
+   "origin": "own"
+  },
+  "relativistic, one-loop eVP": {
+   "passed": true,
+   "here": "0.018759",
+   "table": "0.01876",
+   "origin": "own"
+  },
+  "relativistic, two-loop eVP": {
+   "passed": true,
+   "here": "0.000173",
+   "table": "0.00017",
+   "origin": "own"
+  },
+  "muon SE and VP, al(Zal)^4": {
+   "passed": true,
+   "here": "-0.663448",
+   "table": "-0.66345",
+   "origin": "formula"
+  },
+  "muon SE and VP, al(Zal)^5": {
+   "passed": true,
+   "here": "-0.004433",
+   "table": "-0.00443",
+   "origin": "formula"
+  },
+  "muon VP with eVP": {
+   "passed": true,
+   "here": "0.000128",
+   "table": "0.00013",
+   "origin": "own"
+  },
+  "muon SE with eVP": {
+   "passed": true,
+   "here": "-0.002715",
+   "table": "-0.00254",
+   "origin": "own",
+   "compared_with": "(-0.002715, 'Ohayon, Jentschura, 2409.18308, who correct the value in the table')"
+  },
+  "(Zal)^5 recoil": {
+   "passed": true,
+   "here": "-0.044971",
+   "table": "-0.04497",
+   "origin": "own"
+  },
+  "(Zal)^5 recoil with eVP": {
+   "passed": true,
+   "here": "0.0001",
+   "table": "0.00014",
+   "origin": "own"
+  },
+  "proton SE": {
+   "passed": true,
+   "here": "-0.00992",
+   "table": "-0.00992",
+   "origin": "formula"
+  },
+  "muon two-loop form factors, VP": {
+   "passed": true,
+   "here": "-0.001579",
+   "table": "-0.00158",
+   "origin": "formula"
+  },
+  "(Zal)^6 recoil": {
+   "passed": true,
+   "here": "8.9e-05",
+   "table": "9e-05",
+   "origin": "formula"
+  },
+  "radiative recoil": {
+   "passed": true,
+   "here": "0.000222",
+   "table": "0.00022",
+   "origin": "formula"
+  },
+  "hVP": {
+   "passed": true,
+   "here": "0.011363",
+   "table": "0.01136",
+   "origin": "formula"
+  },
+  "hVP with eVP": {
+   "passed": true,
+   "here": "8.6e-05",
+   "table": "9e-05",
+   "origin": "own"
+  },
+  "table_sums": {
+   "passed": true,
+   "sum": "206.0344"
+  },
+  "finite_size": {
+   "passed": true,
+   "leading": "-5.1974532968829",
+   "eVP_first": "-0.028153144119334193",
+   "all_orders": "-5.2259084797191715",
+   "table": "-5.2259"
+  },
+  "nuclear_structure_sum": {
+   "passed": true,
+   "here_with_polarizability_of_the_review": "0.028985395608566267",
+   "table": "0.0289",
+   "here": "0.03162214669449278"
+  },
+  "radius_of_the_review": {
+   "passed": true,
+   "here": "0.8406040259804932"
+  }
+ },
+ "budget": {
+  "eVP, one loop": {
+   "here": 205.00737945960086,
+   "table": 205.00738,
+   "origin": "own"
+  },
+  "eVP, two loops": {
+   "here": 1.658846331531051,
+   "table": 1.65885,
+   "origin": "own"
+  },
+  "eVP, three loops": {
+   "here": 0.007521833065396027,
+   "table": 0.00752,
+   "origin": "own"
+  },
+  "light-by-light eVP": {
+   "here": -0.0008826770259423465,
+   "table": -0.00089,
+   "origin": "own"
+  },
+  "(Zal)^4 recoil": {
+   "here": 0.057470628874543246,
+   "table": 0.05747,
+   "origin": "own"
+  },
+  "relativistic, one-loop eVP": {
+   "here": 0.01875890213174162,
+   "table": 0.01876,
+   "origin": "own"
+  },
+  "relativistic, two-loop eVP": {
+   "here": 0.00017337600239091498,
+   "table": 0.00017,
+   "origin": "own"
+  },
+  "muon SE and VP, al(Zal)^4": {
+   "here": -0.6634483165912018,
+   "table": -0.66345,
+   "origin": "formula"
+  },
+  "muon SE and VP, al(Zal)^5": {
+   "here": -0.004433321313181778,
+   "table": -0.00443,
+   "origin": "formula"
+  },
+  "muon VP with eVP": {
+   "here": 0.00012753234747841095,
+   "table": 0.00013,
+   "origin": "own"
+  },
+  "muon SE with eVP": {
+   "here": -0.0027146876592650648,
+   "table": -0.00254,
+   "origin": "own"
+  },
+  "(Zal)^5 recoil": {
+   "here": -0.04497052681513056,
+   "table": -0.04497,
+   "origin": "own"
+  },
+  "(Zal)^5 recoil with eVP": {
+   "here": 0.00010001150740715067,
+   "table": 0.00014,
+   "origin": "own"
+  },
+  "proton SE": {
+   "here": -0.009920452376853647,
+   "table": -0.00992,
+   "origin": "formula"
+  },
+  "muon two-loop form factors, VP": {
+   "here": -0.0015785002836745028,
+   "table": -0.00158,
+   "origin": "formula"
+  },
+  "(Zal)^6 recoil": {
+   "here": 8.850405684494943e-05,
+   "table": 9e-05,
+   "origin": "formula"
+  },
+  "radiative recoil": {
+   "here": 0.0002224964489835322,
+   "table": 0.00022,
+   "origin": "formula"
+  },
+  "hVP": {
+   "here": 0.011362593308005637,
+   "table": 0.01136,
+   "origin": "formula"
+  },
+  "hVP with eVP": {
+   "here": 8.603332160893604e-05,
+   "table": 9e-05,
+   "origin": "own"
+  }
+ },
+ "point_nucleus": 206.03418922013103,
+ "point_nucleus_table": 206.0344,
+ "C": -5.2259084797191715,
+ "C_leading": -5.1974532968829,
+ "contact_eVP": {
+  "first": 0.005416719018181202,
+  "all": 0.005474831847616102
+ },
+ "third_order": {
+  "one_loop": 7.403119480405469e-05,
+  "mixed": 0.002162116262884428
+ },
+ "structure": {
+  "two-photon exchange": 0.03186627760119081,
+  "three-photon exchange": -0.0012925465835746564,
+  "two-photon exchange with eVP": 0.0006421114853550267,
+  "two-photon exchange with muon SE, VP": 0.00040630419152159694
+ },
+ "structure_table": {
+  "two-photon exchange": 0.0292,
+  "three-photon exchange": -0.0013,
+  "two-photon exchange with eVP": 0.0006,
+  "two-photon exchange with muon SE, VP": 0.0004
+ },
+ "polarizability_meV": 0.010728178465173056,
+ "r_p_with_polarizability_of_the_review": 0.8405269378743361,
+ "off_forward_meV": -0.0005586575320743186,
+ "structure_sum": 0.03106348916241846,
+ "structure_unc": 0.003352857998620992,
+ "r_p_without_off_forward": 0.8408905924290303,
+ "E_exp_shift_microeV": -0.012781024189223444,
+ "r_p": 0.8408270255652832,
+ "r_p_unc": 0.0004636821920314958,
+ "r_p_table": 0.8406040259804932
+}

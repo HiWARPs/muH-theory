@@ -1,0 +1,351 @@
+{
+ "script": "calc/muH_recoil5.py",
+ "checks": {
+  "(1a) Eides Eq. (totrecza5lamb) = Pachucki et al. Eq. \\label{46} symbolically in m, M, n (l = 0)": true,
+  "(1b) same for l > 0 (symbolic l)": true,
+  "(1c) benchmark: Salpeter formula for muH 2P1/2-2S1/2 = -0.04497 meV (Antognini 2013 #22, rounding 5e-6)": true,
+  "(2a) 1S: <p^2> from the radial channels = 1/n^2 (atomic units)": true,
+  "(2b) 1S: k F(k) -> D = sum |p|^2 dE = 2/n^3 delta_l0 (k = 1e8)": true,
+  "(2c) 1S: two quadratures agree (< 1e-10)": true,
+  "(2d) 1S: ln k0 computed = EGS Table I (Drake-Swainson) within 1e-10": true,
+  "(2a) 2S: <p^2> from the radial channels = 1/n^2 (atomic units)": true,
+  "(2b) 2S: k F(k) -> D = sum |p|^2 dE = 2/n^3 delta_l0 (k = 1e8)": true,
+  "(2c) 2S: two quadratures agree (< 1e-10)": true,
+  "(2d) 2S: ln k0 computed = EGS Table I (Drake-Swainson) within 1e-10": true,
+  "(2a) 2P: <p^2> from the radial channels = 1/n^2 (atomic units)": true,
+  "(2b) 2P: k F(k) -> D = sum |p|^2 dE = 2/n^3 delta_l0 (k = 1e8)": true,
+  "(2c) 2P: two quadratures agree (< 1e-10)": true,
+  "(2d) 2P: ln k0 computed = EGS Table I (Drake-Swainson) within 1e-10": true,
+  "(2e) ln k0(2S) vs Pachucki et al. (2.8117698931...): within one unit of the last digit, or explained by the 15-digit Drake-Swainson value (EGS Table I) agreeing with ours to 1e-12": true,
+  "(2e) ln k0(2P) vs Pachucki et al. (-0.0300167089...): within one unit of the last digit, or explained by the 15-digit Drake-Swainson value (EGS Table I) agreeing with ours to 1e-12": true,
+  "(3a) Coulomb vertex: Lambda_+(0) Lambda_s(q) Lambda_+(0) = (E + s m)/(2E) Lambda_+(0)  [numerators n^C_s]": true,
+  "(3b) transverse vertices: (1/2)Tr Lambda_+(0) alpha^i Lambda_s(q) alpha^j = (E - s m)/(2E) delta_ij  [numerators n^T_s]": true,
+  "(3c) Coulomb-transverse: (1/2)Tr Lambda_+(0) alpha^i Lambda_s(q) = s q^i/(2E), longitudinal: killed by P_ij(q), so the spin-averaged CT box vanishes in the scattering approximation (Eides' argument)": true,
+  "(3d) K_C is block diagonal (Pi_+ K_C Pi_- K_C Pi_+ = 0: G_C^{--} never enters between Pi_+ through K_C); Pi_+ (alpha x alpha) Pi_+ = 0 and Pi_- (alpha x alpha) Pi_+ != 0 (K_T at u.q = 0 maps Pi_+ onto Pi_-)": true,
+  "(4a) box: only ++ and -- survive (G_ET); crossed box: only +- and -+ (Z graphs)": true,
+  "(4b) frozen iteration at threshold: g_C^{++} = 2 m_C/(phat^2 - q^2) -> -2 m_r/q^2; g_C^{--} drops out between Pi_+": true,
+  "(4c) box + crossed box (four sectors, exact Dirac propagators) = Eides' skeleton integrand of Eq. (skelcoul), 6 points": true,
+  "(4d) the frozen iteration removes exactly the pinch: q^-2 coefficient of g^{++} = that of g_I = -2 m_r (Eides' 4(1-mu)/k^4); G_C^{++} at threshold has no q^0 term": true,
+  "(4e) remaining IR term (Eides' -mu(1-mu)k^2/k^4, i.e. Int dk/k^2): c0 = (m_r/2)(1/m^2+1/M^2) - (m_r^2/2)(1/m^3+1/M^3) [spinor normalization (E+m)/2E ~ 1 - q^2/4m^2 and kinetic q^4/8m^3 of the Pi_+ block of G_R]": true,
+  "(4f) soft region: K_C G_R^{++} K_C is O(1) x (4 pi Z alpha/q^2)^2, i.e. (Z alpha)^4 (Breit terms of Sec. VII A, calc/muH_recoil.py); its large-q limit (q^2 >> eps) is c0: the Int dk/k^2 term of the hard integrand is the overlap, already counted at (Z alpha)^4": true,
+  "(4g) Int_0^oo dx [3 sqrt(1+x^2) + 1/sqrt(1+x^2) - 4 - x^2]/x^4 = -1/3 (sympy), hence Delta E_CC = -(4/3) P for all m/M: Eides Eq. (totcul), -4 mu/3 (Z alpha)^5 m (m_r/m)^3/(pi n^3)": true,
+  "(4h) numerical Int of our sectors (muH): Delta E_CC/P = -4/3": true,
+  "(4h) numerical Int of our sectors (mu=1/2): Delta E_CC/P = -4/3": true,
+  "(5a) frozen -- block: i G_C^{--} = -phat^2/((W+m+M)(phat^2-q^2)), weight vanishes at threshold, so the hard (scattering) TT is entirely K_T G_R K_T": true,
+  "(5b) retarded transverse box + crossed box (8 sectors, residues incl. the double photon pole) = Eides' integrand of Eq. (transtrans), 6 points": true,
+  "(5c) small q: q^3 T -> -1/(4 m M), carried entirely by the -- sectors (box and crossed) [retarded seagull x seagull]": true,
+  "(5d) instantaneous K_T iterated through G_ET would give q^4 T -> -1/(m+M) != 0 (Int dk/k^2, a spurious (Z alpha)^4 term); with retardation q^4 T -> 0": true,
+  "(5e) hard TT with lower cutoff c = lambda/m: 2 ln(2c) - 2 mu^2 ln(mu)/(1-mu^2) (+O(c)) [units of P, x delta_l0]": true,
+  "(5f) soft matching constant c_s (2D quadrature) = (7/3) ln 2 - 4/3 (identified to 1e-12)": true,
+  "(5g) coordinate cutoff r0: Int_{r>r0} d^3r e^{-iQr}/r^3 = 4 pi [-ln(Q r0) + 1 - gamma] (sympy)": true,
+  "(5h) A_n = -ln(2/n) - H_n + 1/(2n) + 1/2 - gamma (regularized <1/r^3>, n = 1..4)": true,
+  "(5i) TT (l = 0): hard + soft is independent of lambda and r0 and equals Eides Eq. (tottrtr), symbolic in m, M, Z alpha, n = 1..4": true,
+  "(5j) TT (l > 0): <C/r^3> = -P/(l(l+1)(2l+1)) [<r^-3> checked for (n,l) = (2,1),(3,1),(3,2),(4,1),(4,3)] = Eides (tottrtr)": true,
+  "(5k) soft kernel: i Int dq0/2pi 1/((q0^2-a^2+i0)(q0^2-b^2+i0)) = -1/(2ab(a+b)); spin-averaged P_ij(q)P_ij(q') = 1 + (qhat.q'hat)^2": true,
+  "(6a) spin-averaged current between exact spinors = (k+k')/2m + O(k^3); between frozen spinors it vanishes": true,
+  "(6b) a^2/(2 m_r) + 1/(2 M_t) = 1/(2m) and b^2/(2 m_r) + 1/(2 M_t) = 1/(2M) (exact identity, c.m. recoil + multipole phase)": true,
+  "(6c) Breit limit of the retarded operator: <H_oo>(2P) - <H_oo>(2S) = +(Z alpha)^4 m_r^3/(8 mM) = orbit-orbit term of paper Eq. (recoil) (calc/muH_recoil.py): this is what is subtracted (already in (Z alpha)^4)": true,
+  "(6d) Unsoeld (sum_m |Y_1m|^2 = 3/4pi) and Int dOmega/4pi (1 - c^2) e^{-ixc} = 2 j1(x)/x": true,
+  "(6e) J(x) = -(1/3) ln x + c1 + O(x^2), c1 = 4/9 - gamma/3 (sympy)": true,
+  "(6f) sigma-independence (symbolic): the ln sigma of Delta E^< cancels against Delta E^>, n = 1..4": true,
+  "(6g) CT (l = 0): Delta E^< + Delta E^> = Eides Eq. (ctcontr), n = 1..4": true,
+  "(6h) CT (l > 0): Delta E^> = -(4/3)/(l(l+1)(2l+1)) P [operator -(2/3pi)(Z alpha)^2/(mM r^3)], no ln sigma; total = Eides (ctcontr)": true,
+  "(6i) 2S: numerical sigma-independence (zeta = 1e-16): sum within 1e-3 of the asymptotic CT for s = 1e-3..1e-2 (Delta E^< moves by 6.14, expected (8/3) ln 10 = 6.14)": true,
+  "(6i) 2P: numerical sigma-independence (zeta = 1e-16): sum within 1e-3 of the asymptotic CT for s = 1e-3..1e-2 (Delta E^< moves by 4.0e-14, no log for l > 0)": true,
+  "(7a) angular reduction (5 + c^2 = 16/3 + (2/3)P2; (5 + c^2) c = (28/5)P1 + (2/5)P3) and Yukawa addition theorem": true,
+  "(7b) second order in K_R through G_C^{--} is nonzero at (Z alpha)^4 m_r^2/(m+M) (not beyond (Z alpha)^4 by itself)": true,
+  "(8a) CC + TT + CT (general n, l = 0) = Eides Eq. (totrecza5lamb) = Pachucki et al. \\label{46}": true,
+  "(8b) CC + TT + CT (l > 0, symbolic l) = Eides = Pachucki": true,
+  "(8c) the pieces as derived state by state (n = 1..4, cutoffs lambda, r0, sigma eliminated) sum to Eides": true,
+  "(8d) M -> oo: the recoil vanishes as m/M (M x Delta E finite and nonzero, n = 2, l = 0 and l = 1)": true,
+  "(8e) symmetry m <-> M of P x coefficient (l = 0 general n; l > 0)": true,
+  "(8f) l > 0: no delta_l0 terms (coefficient free of ln Z alpha, of n and of the masses)": true,
+  "(8g) muH: CC + TT + CT with our Bethe logs = -0.04497 meV (Antognini #22) and = benchmark formula": true
+ },
+ "not_derived": [
+  "CT: not evaluated from the 4D frozen kernels by residues. The frozen kernels were reduced to the NR retarded operator (second order in -(e_a/m_a) p_a.A, Coulomb gauge w.r.t. u, Coulomb ladder in the intermediate state) by argument, supported by checks (3c), (6a)-(6c); the operator itself was then evaluated exactly (Delta E^<, Delta E^>).",
+  "TT soft kernel w(q,Q) at Q != 0 (static seagulls, retarded photons) was derived in the NR limit by hand; only its Q = 0 limit is checked against the 4D residue computation (5c); its q0 integral is checked in (5k).",
+  "Bound-state perturbation theory (Lepage / Bodwin-Yennie-Gregorio form) and the normalization Delta E = <phi|U g U|phi> with nonrelativistic wave functions are taken over, not rederived; the \"-iK -> potential\" normalization is that of calc/muH_recoil.py.",
+  "Method of regions (hard q ~ m vs soft q ~ m_r Z alpha) used for CC and TT without a formal proof that no further region contributes at (Z alpha)^5.",
+  "Hyperfine centroid: only spin-averaged traces; spin-dependent (Z alpha)^5 terms are assumed to average out at the centroid.",
+  "Gauge independence (Feynman vs u-Coulomb) of the (Z alpha)^5 total: not done (stretch goal).",
+  "The (Z alpha)^4 value X of K_T G_C^{--} K_T uses W+m+M -> 2(m+M), kappa -> m_r Z alpha/n and G_C^full -> G_C in the Pi_- sector (Coulomb resummation there is of relative order (Z alpha)^2)."
+ ],
+ "discrepancies": [
+  {
+   "item": "ln k0(2P)",
+   "Pachucki_2212.13782_label41": "-0.0300167089",
+   "EGS_TableI_Drake_Swainson": "-0.030016708630213",
+   "ours": "-0.0300167086303291",
+   "resolution": "Pachucki et al. print -0.030 016 708 9...; the 15-digit Drake-Swainson value -0.030016708630213 (EGS Table I) and ours agree to 1e-13, so the tenth decimal printed by Pachucki et al. is off by 3e-10 (truncation of ...7086 would give ...7086). Effect on the muH Salpeter term: 8/3 x 3e-10 x P ~ 1e-12 meV, invisible."
+  },
+  {
+   "item": "Pachucki et al. equation number",
+   "detail": "the brief cites Eq. (54); the arXiv source labels the formula \\label{46} (with a_n in \\label{47}); its printed number was not verified (a count of numbered display lines in the source gives 62)."
+  },
+  {
+   "item": "Eides et al. Delta E^> (REVIEW.TEX ~l. 4905)",
+   "detail": "the factor delta_l0 is printed after the whole bracket, which would kill the -(1-delta_l0)/(2l(l+1)(2l+1)) term; the l > 0 term is meant to stand alone, as in Eq. (ctcontr). Our Delta E^> for l > 0 is -(4/3)/(l(l+1)(2l+1)) P, confirming (ctcontr)."
+  },
+  {
+   "item": "-- sector",
+   "detail": "the second-order K_R term through G_C^{--} is (Z alpha)^4 by itself; only its sum with the first-order K_T G_R K_T is beyond (Z alpha)^4, see minus_minus_sector."
+  }
+ ],
+ "inputs": {
+  "alpha_inv": {
+   "value": 137.035999177,
+   "source": "CODATA 2022 (also ../calc/inputs.json)"
+  },
+  "m_mu_MeV": {
+   "value": 105.6583755,
+   "source": "CODATA 2022 (also ../calc/inputs.json)"
+  },
+  "m_p_MeV": {
+   "value": 938.27208943,
+   "source": "CODATA 2022, NIST SP 961 (https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf)"
+  },
+  "Z_muH": {
+   "value": 1,
+   "source": "hydrogen"
+  }
+ },
+ "runtime_s": 221.8,
+ "passed": true,
+ "formulas": {
+  "units_P": "m_r^3 (Z alpha)^5/(pi n^3 m M)",
+  "Eides_totrecza5lamb_l0": "-8*lnk0/3 + 2*log(1/Zalpha)/3 + 14*log(2/n)/3 + 14*harmonic(n)/3 - 1/9 + (-2*M**2*log((M + m)/M) + 2*m**2*log((M + m)/m))/(M**2 - m**2) + 7*(2*n - 1)/(3*n)",
+  "Eides_totrecza5lamb_l_gt_0": "-8*lnk0/3 - 7/(3*l*(l + 1)*(2*l + 1))",
+  "Pachucki_eq46_l0": "-8*lnk0/3 + 2*m**2*log(M/m)/(M**2 - m**2) + 2*log(1/Zalpha)/3 + 14*log(2/n)/3 - 2*log(1 + m/M) + 14*harmonic(n)/3 + 41/9 - 7/(3*n)",
+  "Pachucki_eq46_l_gt_0": "-8*lnk0/3 - 7/(3*l*(l + 1)*(2*l + 1))",
+  "CC_l0": "-4/3",
+  "CC_l_gt_0": "0",
+  "TT_l0": "2*log(2*Zalpha/n) + 2*harmonic(n) - 8*log(2)/3 + 8/3 + (-2*M**2*log((M + m)/M) + 2*m**2*log((M + m)/m))/(M**2 - m**2) + (n - 1)/n",
+  "TT_l_gt_0": "-1/(l*(l + 1)*(2*l + 1))",
+  "CT_l0": "-8*lnk0/3 + 8*log(2/(Zalpha*n))/3 + 8*harmonic(n)/3 + 8*log(2)/3 + 20/9 - 4/(3*n)",
+  "CT_l_gt_0": "-8*lnk0/3 - 4/(3*l*(l + 1)*(2*l + 1))",
+  "total_l0": "(2*n*(M**2 - m**2)*(-12*lnk0 + log(2097152/(Zalpha**3*n**21)) + 21*harmonic(n) + 16) + 3*(M**2 - m**2)*(3*n - 7) + log((((M + m)/m)**(m**2)/((M + m)/M)**(M**2))**(18*n)))/(9*n*(M**2 - m**2))",
+  "total_l_gt_0": "(-8*l*lnk0*(l + 1)*(2*l + 1) - 7)/(3*l*(l + 1)*(2*l + 1))"
+ },
+ "literature": {
+  "lnk0_2S_Pachucki": {
+   "value": "2.8117698931",
+   "source": "Pachucki et al. arXiv:2212.13782, \\label{40}"
+  },
+  "lnk0_2P_Pachucki": {
+   "value": "-0.0300167089",
+   "source": "Pachucki et al. arXiv:2212.13782, \\label{41}"
+  },
+  "lnk0_EGS_TableI": {
+   "value": {
+    "1S": "2.984128555765498",
+    "2S": "2.811769893120563",
+    "2P": "-0.030016708630213",
+    "3S": "2.767663612491822",
+    "3P": "-0.038190229385312",
+    "3D": "-0.005232148140883"
+   },
+   "source": "Eides-Grotch-Shelyuto hep-ph/0002158 Table I (from Drake-Swainson)"
+  },
+  "Antognini2013_item22": {
+   "value": "-0.04497 meV",
+   "source": "Antognini et al. arXiv:1208.2637, Table 1, item #22 \"Rel. RC (Z alpha)^5\" (attributed there to Indelicato 2012 Eq. (88) and Eides et al.)"
+  }
+ },
+ "muH_benchmark_meV": -0.044970526810415516,
+ "bethe_logs": {
+  "1S": {
+   "computed": "2.98412855576558",
+   "EGS_TableI": "2.984128555765498"
+  },
+  "2S": {
+   "computed": "2.81176989312108",
+   "EGS_TableI": "2.811769893120563"
+  },
+  "2P": {
+   "computed": "-0.0300167086303291",
+   "EGS_TableI": "-0.030016708630213"
+  }
+ },
+ "muH_with_own_bethe_logs_meV": -0.04497052681513057,
+ "CC": {
+  "coefficient_of_P_l0": "-4/3",
+  "coefficient_of_P_l_gt_0": "0",
+  "sector_shares_of_P": {
+   "muH": {
+    "++ - I - c0": -12.617940378596979,
+    "--": -0.03919682792343892,
+    "X+-": 0.07413414638288422,
+    "X-+": 11.2496697268042,
+    "total": -1.3333333333333333
+   },
+   "mu=1/2": {
+    "++ - I - c0": -3.9133756437328566,
+    "--": -0.08662435626714343,
+    "X+-": 0.4374305124086017,
+    "X-+": 2.2292361542580648,
+    "total": -1.3333333333333333
+   }
+  },
+  "g_box_pp": "(M + sqrt(M**2 + q**2))*(m + sqrt(m**2 + q**2))/(4*sqrt(M**2 + q**2)*sqrt(m**2 + q**2)*(M + m - sqrt(M**2 + q**2) - sqrt(m**2 + q**2)))",
+  "g_box_mm": "-(M - sqrt(M**2 + q**2))*(m - sqrt(m**2 + q**2))/(4*sqrt(M**2 + q**2)*sqrt(m**2 + q**2)*(M + m + sqrt(M**2 + q**2) + sqrt(m**2 + q**2)))",
+  "g_X_pm": "-(M - sqrt(M**2 + q**2))*(m + sqrt(m**2 + q**2))/(4*sqrt(M**2 + q**2)*sqrt(m**2 + q**2)*(M - m + sqrt(M**2 + q**2) + sqrt(m**2 + q**2)))",
+  "g_X_mp": "-(M + sqrt(M**2 + q**2))*(m - sqrt(m**2 + q**2))/(4*sqrt(M**2 + q**2)*sqrt(m**2 + q**2)*(-M + m + sqrt(M**2 + q**2) + sqrt(m**2 + q**2)))",
+  "g_I_threshold": "-2*M*m/(q**2*(M + m))",
+  "c0_low_momentum_KC_GR_KC": "-M**2*m**2*(m**(-3) + M**(-3))/(2*(M + m)**2) + M*m*(m**(-2) + M**(-2))/(2*(M + m))",
+  "origin": "K_C G_R K_C (Pi_+ and -- blocks of G_ET minus G_C^{++}) + K_C G_X K_C (crossed box, in K_R); G_C^{--} does not enter (K_C block diagonal)"
+ },
+ "TT": {
+  "coefficient_of_P_l0": "2*log(2*Zalpha/n) + 2*harmonic(n) - 8*log(2)/3 + 8/3 + (-2*M**2*log((M + m)/M) + 2*m**2*log((M + m)/m))/(M**2 - m**2) + (n - 1)/n",
+  "coefficient_of_P_l_gt_0": "-1/(l*(l + 1)*(2*l + 1))",
+  "c_s": "0.284010087973359613",
+  "soft_operator": "V(r) = -(Z alpha)^2/(2 pi m M r^3) (retarded seagull x seagull, -- sector)",
+  "hard_with_cutoff_lambda": "log(2**(2*mu**2 - 2)*c**(2*mu**2 - 2)*mu**(2*mu**2))/(mu**2 - 1)  (c = lambda/m)",
+  "origin": "hard: K_T G_R K_T at threshold (G_C^{--} weight vanishes); soft: -- sector of G_0 with retarded photons = K_T G_C^{--} K_T (second order, instantaneous) + [K_T G_R^{--} K_T]_soft (first order)"
+ },
+ "CT": {
+  "coefficient_of_P_l0": "-8*lnk0/3 + 8*log(2/(Zalpha*n))/3 + 8*harmonic(n)/3 + 8*log(2)/3 + 20/9 - 4/(3*n)",
+  "coefficient_of_P_l_gt_0": "-8*lnk0/3 - 4/(3*l*(l + 1)*(2*l + 1))",
+  "c1": "4/9 - EulerGamma/3",
+  "sigma_check": {
+   "2S": {
+    "1.0e-8": {
+     "rows_s_dlt_dgt_sum": [
+      [
+       0.001,
+       25.09855926929189,
+       23.97623643284114,
+       49.07479570213303
+      ],
+      [
+       0.0031622776601683794,
+       28.148198080134446,
+       20.90612417550443,
+       49.05432225563887
+      ],
+      [
+       0.01,
+       31.20671186498403,
+       17.836022717047726,
+       49.042734582031756
+      ]
+     ],
+     "asymptotic": 49.02771030593217
+    },
+    "1.0e-16": {
+     "rows_s_dlt_dgt_sum": [
+      [
+       0.001,
+       74.1732940938926,
+       23.97623643284114,
+       98.14953052673374
+      ],
+      [
+       0.0031622776601683794,
+       77.24340546347503,
+       20.90612417550443,
+       98.14952963897946
+      ],
+      [
+       0.01,
+       80.31351774677377,
+       17.836022717047726,
+       98.1495404638215
+      ]
+     ],
+     "asymptotic": 98.14952562313847
+    },
+    "residual_ratio_zeta8_vs_zeta16_s1e-3": 9602.219115713124
+   },
+   "2P": {
+    "1.0e-8": {
+     "rows_s_dlt_dgt_sum": [
+      [
+       0.001,
+       0.08004898128763362,
+       -0.22222208888898412,
+       -0.14217310760135052
+      ],
+      [
+       0.0031622776601683794,
+       0.0800459583104698,
+       -0.22222088889841263,
+       -0.14217493058794284
+      ],
+      [
+       0.01,
+       0.08004500016762582,
+       -0.22220888984119577,
+       -0.14216388967356997
+      ]
+     ],
+     "asymptotic": -0.14217766587467803
+    },
+    "1.0e-16": {
+     "rows_s_dlt_dgt_sum": [
+      [
+       0.001,
+       0.08004455634727885,
+       -0.22222208888898412,
+       -0.1421775325417053
+      ],
+      [
+       0.0031622776601683794,
+       0.08004455634724846,
+       -0.22222088889841263,
+       -0.14217633255116416
+      ],
+      [
+       0.01,
+       0.08004455634723885,
+       -0.22220888984119577,
+       -0.1421643334939569
+      ]
+     ],
+     "asymptotic": -0.14217766587467803
+    }
+   }
+  },
+  "operator_high": "Delta E^> = (4 pi Z alpha/mM) Int_{k>sigma} d^3k/((2pi)^3 2k^3) P_ij(k) 2Re<p^i e^{-ik.r}[V,p^j]>",
+  "operator_low": "Delta E^< = (4 Z alpha/(3 pi m M)) sum_m |p_mn|^2 (E_m-E_n) ln((sigma + E_m - E_n)/(E_m - E_n))",
+  "origin": "K_T (retarded, u.q != 0) in K_R; convection currents from the off-diagonal (Pi_+ <-> one flipped) blocks of G_R; Coulomb ladder in the Pi_+ block of G_C^full during the flight; Breit (u.q = 0) part subtracted (it is the orbit-orbit term of H1)"
+ },
+ "minus_minus_sector": {
+  "K_C": "K_C is block diagonal: K_C G_C^{--} K_C = 0 between Pi_+ at all orders; K_C G_ET^{--} K_C (both constituents at negative energy, O(q^4) numerator) contributes only in the hard region, at (Z alpha)^5: share of CC in units of P = -0.03919682792343892 (muH), -0.08662435626714343 (m/M = 1/2)",
+  "K_T_second_order": "K_T G_C^{--} K_T (frozen, instantaneous) = X = -(Z alpha)^4 m_r^2 Y/(8 n^2 (m+M)) != 0 at (Z alpha)^4",
+  "X_units_(Zalpha)^4_mr^2/(m+M)": {
+   "1S": "-0.3424011003",
+   "2S": "-0.02208860027",
+   "2P": "-0.02251945799"
+  },
+  "X_muH_2P_minus_2S_meV": -0.010554701000159233,
+  "cancellation": "K_T G_R K_T contains -K_T G_C^{--} K_T exactly (G_R = G_0 - G_C); the sum is the retarded box K_T G_0 K_T, whose -- sector (seagull x seagull) is (Z alpha)^5: soft V = -(Z alpha)^2/(2 pi m M r^3) and the ln Z alpha of TT; with instantaneous photons the -- sector would give a spurious (Z alpha)^4 term (5d)",
+  "CT": "one K_T maps Pi_+ to Pi_-, K_C keeps Pi_-: the CT term does not reach Pi_+ through G_C^{--}; no -- contribution at (Z alpha)^5",
+  "paper_SecVIIA_statement": "correct for the sum (first-order K_T G_R K_T + second-order K_T G_C^{--} K_T), not term by term: the second-order term alone is (Z alpha)^4. The muH_recoil.py (Z alpha)^4 total is unaffected because it contains neither term."
+ },
+ "pieces_n2": {
+  "CC": {
+   "2S_coef_of_P": "-1.33333333333",
+   "2P_coef_of_P": "0",
+   "2S_meV": -0.009483666243521668,
+   "2P_meV": 0.0,
+   "Lamb_2P_minus_2S_meV": 0.009483666243521668
+  },
+  "TT": {
+   "2S_coef_of_P": "-5.67953227388",
+   "2P_coef_of_P": "-0.166666666667",
+   "2S_meV": -0.04039709137855568,
+   "2P_meV": -0.0011854582804402085,
+   "Lamb_2P_minus_2S_meV": 0.03921163309811548
+  },
+  "CT": {
+   "2S_coef_of_P": "13.0265447461",
+   "2P_coef_of_P": "-0.142177665875",
+   "2S_meV": 0.09265455200893892,
+   "2P_meV": -0.00101127414782879,
+   "Lamb_2P_minus_2S_meV": -0.0936658261567677
+  }
+ },
+ "muH_Lamb_recoil5_meV": -0.04497052681513056,
+ "P_n2_muH_meV": 0.007112749682641251
+}

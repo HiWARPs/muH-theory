@@ -1,0 +1,39 @@
+{
+ "all_passed": true,
+ "checks": {
+  "Breit_1S": {
+   "passed": true,
+   "coefficient": "1.5008129499205491"
+  },
+  "Breit_2S": {
+   "passed": true,
+   "coefficient": "2.126350758743234"
+  },
+  "basis_0.045": {
+   "passed": true
+  },
+  "basis_0.150": {
+   "passed": true
+  },
+  "basis_0.450": {
+   "passed": true
+  },
+  "leading_term_0.045": {
+   "passed": true,
+   "remainder_1S": "0.0033930260399481892",
+   "remainder_diff": "-0.006525579097948236"
+  },
+  "leading_term_0.450": {
+   "passed": true,
+   "remainder_1S": "0.0005054695911191314",
+   "remainder_diff": "0.00044301976844785695"
+  }
+ },
+ "m_rp": 0.4501780698962559,
+ "ppm": {
+  "R1": -52.7143407173386,
+  "R2": -44.324049515482095,
+  "R1_expansion": -50.867378766595365,
+  "diff_expansion": 8.912020642203151
+ }
+}

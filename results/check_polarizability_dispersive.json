@@ -1,0 +1,171 @@
+{
+ "all_passed": true,
+ "checks": {
+  "current_conservation": {
+   "passed": true,
+   "largest": 8.762040062325254e-08
+  },
+  "sigma_T_1312_1219": {
+   "passed": true,
+   "largest_deviation": 1.1641798636219391e-12
+  },
+  "sigma_L_1312_1219": {
+   "passed": true,
+   "largest_deviation": 4.3884784695080725e-11,
+   "note": "pi+ n: lambda_pi^2 -> lambda_gamma^2 in one factor; as printed the formula does not agree"
+  },
+  "pi_N_moments_2005_09518": {
+   "passed": true,
+   "alpha_plus_beta_M14_alphaL_and_slopes": [
+    5.0978,
+    2.9525,
+    2.2156,
+    -0.7367,
+    -1.1571,
+    -1.6161
+   ],
+   "published": [
+    5.097597,
+    2.952376,
+    2.215599,
+    -0.735878,
+    -1.155842,
+    -1.618204
+   ]
+  },
+  "pi_Delta_M14_2005_09518": {
+   "passed": true,
+   "M14": 0.12516775080844017,
+   "slope": -0.019436691761469112,
+   "published": [
+    0.1251616,
+    -0.0194382
+   ]
+  },
+  "pi_N_loops_from_cross_sections": {
+   "passed": true,
+   "dispersive": [
+    -1.3205422379300142,
+    -4.129993880511533
+   ],
+   "loops": [
+    -1.3202848749349017,
+    -4.1300509195334385
+   ]
+  },
+  "pi_Delta_loops_from_cross_sections": {
+   "passed": true,
+   "meaning": "T1 up to b(Q^2) + a(Q^2) nu^2 and T2 up to c(Q^2) Q^2",
+   "largest_deviation": 0.00014775064893386483
+  },
+  "pi_Delta_high_energy_cross_section": {
+   "passed": true,
+   "meaning": "lim sigma_T/(2 pi^2 nu) = A = alpha hA^2 M/(144 pi^2 f_pi^2 MD^2), 10^-4 fm^3",
+   "numerical": 0.23297129273370792,
+   "A": 0.2329719101797011
+  },
+  "pi_Delta_pion_loop_without_cut": {
+   "passed": true,
+   "meaning": "c = A int (1-2x)^2 L, a = 2 A int x(1-x) L up to one common constant, L = ln[1 + x(1-x)Q^2/m_pi^2]",
+   "constant": -2.2037424144567876,
+   "spread": 1.747029121323962e-05,
+   "Q_MeV": [
+    60.0,
+    100.0,
+    140.0,
+    180.0,
+    300.0,
+    600.0,
+    1000.0
+   ],
+   "c": [
+    -2.2023248358829943,
+    -2.199893239784743,
+    -2.196434003637586,
+    -2.192127279284401,
+    -2.175897573956091,
+    -2.1300970541468143,
+    -2.0773564628627725
+   ],
+   "a": [
+    -2.200926454268357,
+    -2.1961762353832235,
+    -2.1895842118314413,
+    -2.1816248517839134,
+    -2.1536568694973086,
+    -2.0859180927230527,
+    -2.0190336907066166
+   ]
+  },
+  "pi_Delta_alpha_L_2005_09518": {
+   "passed": true,
+   "sum_rule": 0.07478494751499977,
+   "with_the_remainder": 0.059262110792189265,
+   "published": 0.0592594
+  },
+  "squared_pion_form_factor_on_the_whole_amplitude": {
+   "passed": true,
+   "relative_change_with_vertex_form_factors": {
+    "pi N, W < 5 GeV": [
+     -0.0014,
+     -0.0045,
+     -0.0115
+    ],
+    "pi Delta, W < 2 GeV": [
+     -0.0006,
+     -0.0038,
+     -0.0173
+    ],
+    "pi Delta, W < 3 GeV": [
+     -0.0025,
+     -0.0047,
+     -0.0175
+    ],
+    "pi Delta, W < 5 GeV": [
+     -0.0,
+     -0.0019,
+     -0.0167
+    ]
+   }
+  }
+ },
+ "inelastic_energy_microeV": {
+  "pi N": {
+   "point": -5.450536118441548,
+   "pion": -4.357854211384117,
+   "proton": -4.285328188872958
+  },
+  "pi N, W < 5 GeV": {
+   "point": -5.433767760368323,
+   "pion": -4.350341811169327,
+   "vertices, contact axial": -4.344077408008284,
+   "vertices, contact pion": -4.330926536870016,
+   "vertices, contact proton": -4.30034614632936,
+   "proton": -4.278137089250701
+  },
+  "pi Delta, W < 2 GeV": {
+   "point": -2.9810784645631356,
+   "pion": -2.181992412945391,
+   "proton": -2.1308922902557197,
+   "vertices, contact axial": -2.1807797278581624,
+   "vertices, contact pion": -2.1736239474365937,
+   "vertices, contact proton": -2.144238737216223
+  },
+  "pi Delta, W < 3 GeV": {
+   "point": -4.618213837210719,
+   "pion": -3.1554801040766294,
+   "proton": -3.0702327667644482,
+   "vertices, contact axial": -3.147735618982548,
+   "vertices, contact pion": -3.1406088840212147,
+   "vertices, contact proton": -3.1001542076233743
+  },
+  "pi Delta, W < 5 GeV": {
+   "point": -5.725517576370772,
+   "pion": -3.6983746953995587,
+   "proton": -3.590864278311707,
+   "vertices, contact axial": -3.69837238474929,
+   "vertices, contact pion": -3.6914603380516087,
+   "vertices, contact proton": -3.6367790085956253
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "all_passed": true,
+ "checks": {
+  "Euler_Heisenberg": {
+   "passed": true,
+   "ratio_extrapolated": "0.9999873949581146"
+  },
+  "gauge_invariance": {
+   "passed": true,
+   "B_at_small_k1": "6.46590550908038e-08",
+   "B": "-0.00037807675711869963"
+  },
+  "Wichmann_Kroll_limits": {
+   "passed": true,
+   "short_distance": "0.06578499472069516",
+   "exact": "0.06578502029738587",
+   "soft": "0.3111993352080992",
+   "Euler_Heisenberg": "0.3111111111111111"
+  },
+  "Wichmann_Kroll_fit": {
+   "passed": true,
+   "fit_over_exact_minus_1": "{0.1: -0.0013164189855866537, 0.5: -0.0011381565334158683, 1.0: -0.0008789299682522289}"
+  },
+  "amplitude_against_Wichmann_Kroll 2S": {
+   "passed": true,
+   "integration": "0.001235(4e-06)",
+   "exact": "0.001244500272618857"
+  },
+  "amplitude_against_Wichmann_Kroll 2P": {
+   "passed": true,
+   "integration": "0.000227(2e-06)",
+   "exact": "0.00022864736781493423"
+  },
+  "amplitude_against_Wichmann_Kroll 2P-2S": {
+   "passed": true,
+   "integration": "-0.001008(6e-06)",
+   "exact": "-0.0010158529048039226"
+  },
+  "literature 2:2 2S": {
+   "passed": true,
+   "ours": "-0.001792(7e-07)",
+   "literature": "-0.001793"
+  },
+  "literature 2:2 2P": {
+   "passed": true,
+   "ours": "-0.000643(1e-06)",
+   "literature": "-0.000642"
+  },
+  "literature 2:2 2P-2S": {
+   "passed": true,
+   "ours": "0.001149(1e-06)",
+   "literature": "0.001151"
+  },
+  "literature 1:3 2P-2S": {
+   "passed": true,
+   "ours": "-0.0010158529048039226",
+   "Karshenboim_et_al": "-0.001018(4)"
+  },
+  "total": {
+   "passed": true,
+   "ours": "-0.0008826770259423465",
+   "integration_error": "1.2366240588719975e-06",
+   "table_of_2212_13782": "-0.00089(2)"
+  }
+ },
+ "parts_meV": {
+  "1:3": -0.0010158529048039226,
+  "2:2": 0.0011490287836654987,
+  "3:1": -0.0010158529048039226
+ },
+ "levels_meV": {
+  "WK": {
+   "2S": 0.001244500272618857,
+   "2P": 0.00022864736781493423,
+   "2P-2S": -0.0010158529048039226
+  },
+  "integration": {
+   "2:2": {
+    "2P": [
+     -0.0006425673226938306,
+     1.4595433781818198e-06
+    ],
+    "2S": [
+     -0.0017915961063593292,
+     7.430866919816771e-07
+    ],
+    "2P-2S": [
+     0.0011490287836654987,
+     1.2366240588719975e-06
+    ]
+   },
+   "1:3": {
+    "2P": [
+     0.00022705508150022097,
+     1.907374863101745e-06
+    ],
+    "2S": [
+     0.0012353633746681352,
+     4.3852497463084655e-06
+    ],
+    "2P-2S": [
+     -0.0010083082931679143,
+     5.938035475756415e-06
+    ]
+   }
+  }
+ },
+ "total_meV": -0.0008826770259423465,
+ "integration_error_meV": 1.2366240588719975e-06
+}

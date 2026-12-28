@@ -1,0 +1,52 @@
+{
+ "all_passed": true,
+ "checks": {
+  "box_from_traces_equals_published_integrand": {
+   "passed": true
+  },
+  "point_Dirac_logarithm": {
+   "passed": true,
+   "integral": "-0.0017356928887035043",
+   "exact": "-0.0017356930648947343"
+  },
+  "sum_fns_rec": {
+   "passed": true
+  },
+  "fns_Zemach": {
+   "passed": true
+  },
+  "Maron_et_al_rec_dipole": {
+   "passed": true,
+   "ours": "1667.06",
+   "theirs": "1667"
+  },
+  "Maron_et_al_evp_fns": {
+   "passed": true,
+   "ours": "-149.812",
+   "theirs": "-149.81"
+  },
+  "Maron_et_al_muvp_fns": {
+   "passed": true,
+   "ours": "-25.102",
+   "theirs": "-25.1"
+  },
+  "Maron_et_al_muvp_rec": {
+   "passed": true,
+   "ours": "-1.178",
+   "theirs": "-1.18"
+  },
+  "evp_rec_30_digits": {
+   "passed": true,
+   "ours": "25.471500766362535"
+  }
+ },
+ "relative": {
+  "fns": -0.008236690874080115,
+  "rec_dipole": 0.0016670597324749087,
+  "evp_fns": -0.00014981219963665653,
+  "evp_rec": 2.5471500766362534e-05,
+  "muvp_fns": -2.5101898221905572e-05,
+  "muvp_rec": -1.1776137903056959e-06
+ },
+ "r_Z_fm": 1.054
+}

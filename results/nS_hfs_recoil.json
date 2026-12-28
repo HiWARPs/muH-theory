@@ -1,0 +1,313 @@
+{
+ "all_passed": true,
+ "checks": {
+  "soft_logarithm": {
+   "passed": true,
+   "note": "1S state and threshold state against the coefficient of ln 2 in the 2S-1S difference"
+  },
+  "soft_logarithm_finite_size": {
+   "passed": true
+  },
+  "static_point": {
+   "passed": true,
+   "c": "1.4999980569653975"
+  },
+  "two_photon_point_0.1126": {
+   "passed": true,
+   "value": "-0.23784094828495986",
+   "closed": "-0.23784100869534033"
+  },
+  "two_photon_point_0.5": {
+   "passed": true,
+   "value": "-0.4412710657599397",
+   "closed": "-0.4412712003053032"
+  },
+  "two_photon_Zemach": {
+   "passed": true,
+   "value": "-1.7498977134297773",
+   "closed": "-1.75"
+  },
+  "point_formula": {
+   "passed": true,
+   "note": "limit of equal masses and corrected series"
+  },
+  "control_variates": {
+   "passed": true,
+   "largest_pull": "3.2367033775420944",
+   "median_pull": "0.7207117102644469"
+  },
+  "point_equal_masses": {
+   "passed": true,
+   "c": "1.1357",
+   "statistical": "0.0057",
+   "extrapolation": "0.0027",
+   "reference": "1.1290"
+  },
+  "point_muon_proton_masses": {
+   "passed": true,
+   "c": "1.3541",
+   "statistical": "0.0018",
+   "extrapolation": "0.0008",
+   "reference": "1.3535"
+  },
+  "static_dipole": {
+   "passed": true,
+   "c": "1.7853",
+   "statistical": "0.0219",
+   "extrapolation": "0.0049",
+   "reference": "1.7735"
+  },
+  "static_dipole_kappa_0": {
+   "passed": true,
+   "c": "1.7851",
+   "statistical": "0.0221",
+   "extrapolation": "0.0050",
+   "reference": "1.7735"
+  },
+  "point_printed_total_excluded": {
+   "passed": true,
+   "c": "1.3541",
+   "printed_total": "1.3332",
+   "exact": "1.3535"
+  },
+  "point_0.01": {
+   "passed": true,
+   "c": "1.4813",
+   "statistical": "0.0004",
+   "extrapolation": "0.0001",
+   "reference": "1.4821"
+  },
+  "point_0.003": {
+   "passed": true,
+   "c": "1.4947",
+   "statistical": "0.0004",
+   "extrapolation": "0.0007",
+   "reference": "1.4944"
+  },
+  "point_0.001": {
+   "passed": true,
+   "c": "1.4979",
+   "statistical": "0.0001",
+   "extrapolation": "0.0003",
+   "reference": "1.4981"
+  },
+  "point_all_mass_ratios": {
+   "passed": true,
+   "constant": "0.0145",
+   "statistical": "0.0114",
+   "extrapolation": "0.0066",
+   "reference": "0"
+  },
+  "point_mass_ratio_0.3": {
+   "passed": true,
+   "c": "1.2275",
+   "statistical": "0.0092",
+   "extrapolation": "0.0066",
+   "reference": "1.2291"
+  },
+  "first_order_in_m_over_M_kappa_1.79": {
+   "passed": true,
+   "coefficient": "1.926",
+   "unc": "0.067",
+   "reference": "2.006",
+   "parts": "{'cutoff_400': '1.795', 'to_point': '0.131', 'stat': '0.021', 'tail': '0.015', 'mass_terms': '0.061', 'to_point_spread': '0.009'}"
+  },
+  "first_order_in_m_over_M_kappa_-0.50": {
+   "passed": true,
+   "coefficient": "-0.751",
+   "unc": "0.070",
+   "reference": "-0.753",
+   "parts": "{'cutoff_400': '-0.745', 'to_point': '-0.005', 'stat': '0.012', 'tail': '0.029', 'mass_terms': '-0.017', 'to_point_spread': '-0.061'}"
+  },
+  "first_order_in_m_over_M_kappa_3.00": {
+   "passed": true,
+   "coefficient": "3.067",
+   "unc": "0.163",
+   "reference": "3.280",
+   "parts": "{'cutoff_400': '2.835', 'to_point': '0.232', 'stat': '0.041', 'tail': '0.101', 'mass_terms': '0.122', 'to_point_spread': '-0.007'}"
+  },
+  "heavy_lepton_kappa_0.00": {
+   "passed": true,
+   "c": "3.5355",
+   "statistical": "0.0649",
+   "extrapolation": "0.0036",
+   "reference": "3.5397"
+  },
+  "heavy_lepton_kappa_1.79": {
+   "passed": true,
+   "c": "8.1295",
+   "statistical": "0.1888",
+   "extrapolation": "0.0204",
+   "reference": "8.1983"
+  },
+  "heavy_lepton_kappa_-0.50": {
+   "passed": true,
+   "c": "3.1867",
+   "statistical": "0.0648",
+   "extrapolation": "0.0150",
+   "reference": "3.1736"
+  },
+  "heavy_lepton_kappa_3.00": {
+   "passed": true,
+   "c": "14.2777",
+   "statistical": "0.2839",
+   "extrapolation": "0.0329",
+   "reference": "14.4057"
+  }
+ },
+ "muH": {
+  "dipole, r_Z = 1.054": {
+   "c": 1.6161931963162601,
+   "c_direct": 1.6156664094019062,
+   "stat": 0.00358914333010118,
+   "extrapolation": 0.002993729440289472,
+   "L": 0.1402127307868931,
+   "two_photon": -0.900276215708178,
+   "r_E_fm": 0.8345515393408797,
+   "r_M_fm": 0.8345515334917084,
+   "constant_ppm": 6.187445081501158,
+   "total_ppm": 42.924532066322925,
+   "unc_ppm": 0.25046184705052005
+  },
+  "dipole 0.71 GeV^2": {
+   "c": 1.5960851789209203,
+   "c_direct": 1.593791775710523,
+   "stat": 0.0029384136038727777,
+   "extrapolation": 0.0010413700478278942,
+   "L": 0.1520617796401006,
+   "two_photon": -0.8711937861560373,
+   "r_E_fm": 0.8112372988850722,
+   "r_M_fm": 0.8112372915651354,
+   "constant_ppm": 5.11666591993226,
+   "total_ppm": 44.958317917964486,
+   "unc_ppm": 0.20609322913938272
+  },
+  "dipoles, r_E and r_M": {
+   "c": 1.6289616130865068,
+   "c_direct": 1.6298309564600864,
+   "stat": 0.003710223283147117,
+   "extrapolation": 0.003061449679152728,
+   "L": 0.13700599013609682,
+   "two_photon": -0.914837511982367,
+   "r_E_fm": 0.8407499842790214,
+   "r_M_fm": 0.8509999688231902,
+   "constant_ppm": 6.867380568675321,
+   "total_ppm": 42.76427059302908,
+   "unc_ppm": 0.26030049074052697
+  },
+  "Bradford et al. 2006": {
+   "c": 1.6297839530497056,
+   "c_direct": 1.6300717419612443,
+   "stat": 0.003806270421903801,
+   "extrapolation": 0.001543754313577228,
+   "L": 0.12669152263377093,
+   "two_photon": -0.9152900377618718,
+   "r_E_fm": 0.8603844938925753,
+   "r_M_fm": 0.8523350436421455,
+   "constant_ppm": 6.911171285532503,
+   "total_ppm": 40.10557140252554,
+   "unc_ppm": 0.21926172842520036
+  },
+  "Arrington et al. 2007": {
+   "c": 1.6363653984077358,
+   "c_direct": 1.635766043113648,
+   "stat": 0.003938908029020833,
+   "extrapolation": 0.0025388552395018693,
+   "L": 0.11730402740816082,
+   "two_photon": -0.9256475114871137,
+   "r_E_fm": 0.8778727926741589,
+   "r_M_fm": 0.8578437947184425,
+   "constant_ppm": 7.26164216507413,
+   "total_ppm": 37.996428046345606,
+   "unc_ppm": 0.25158100214148477
+  },
+  "dipole, kappa = 0": {
+   "c": 1.6827219287390605,
+   "c_direct": 1.6804471370509853,
+   "stat": 0.002765710721300562,
+   "extrapolation": 0.001581103649353821,
+   "L": -0.033140833823699395,
+   "two_photon": -1.0578803752009502,
+   "r_E_fm": 0.8345515352627243,
+   "r_M_fm": 0.8345515352627243,
+   "constant_ppm": 9.73019019273412,
+   "total_ppm": 1.0469722845027951,
+   "unc_ppm": 0.20845522603527214
+  }
+ },
+ "limits": {
+  "point_equal_masses": [
+   1.1356702095566595,
+   0.005663466408278029,
+   0.002678990078789356,
+   1.128966550255046
+  ],
+  "point_muon_proton_masses": [
+   1.3540638079468508,
+   0.0018450514549744608,
+   0.0007905727817116848,
+   1.3534621743298734
+  ],
+  "static_dipole": [
+   1.7852974573741949,
+   0.021947247630869283,
+   0.004880654101955484,
+   1.7735407546474644
+  ],
+  "static_dipole_kappa_0": [
+   1.785128095298603,
+   0.022068926206973802,
+   0.00497618440707015,
+   1.7735407546474644
+  ],
+  "point_0.01": [
+   1.4812622543364735,
+   0.0003516365390991315,
+   0.00013925867978770157,
+   1.4820781846438544
+  ],
+  "point_0.003": [
+   1.4946889496005769,
+   0.0004122358176158189,
+   0.0006750958501058335,
+   1.4943810423862436
+  ],
+  "point_0.001": [
+   1.497948004415325,
+   0.0001326974437637498,
+   0.0003418096957545913,
+   1.4980930712583096
+  ],
+  "point_mass_ratio_0.3": [
+   1.2274504275282683,
+   0.009179722481436295,
+   0.006600806046471952,
+   1.2291396065156182
+  ],
+  "heavy_lepton_kappa_0.00": [
+   3.535525625492735,
+   0.06492148063471966,
+   0.003609695243324662,
+   3.539704601939727
+  ],
+  "heavy_lepton_kappa_1.79": [
+   8.129517315630277,
+   0.18878002899625815,
+   0.02044466822923141,
+   8.198272947958147
+  ],
+  "heavy_lepton_kappa_-0.50": [
+   3.1866514181485384,
+   0.06482695279386838,
+   0.014962299539250878,
+   3.173623301450842
+  ],
+  "heavy_lepton_kappa_3.00": [
+   14.27774335506709,
+   0.2838839568982345,
+   0.032850159677336066,
+   14.405729402777657
+  ]
+ },
+ "c_point_muH": 1.3534621743298734
+}
