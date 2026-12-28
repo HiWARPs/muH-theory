@@ -93,7 +93,7 @@ The sum in $\muH$ is then expressed via the one in H as follows:
 \eqlab{scaling}
 \eea
 where the radiative correction to $\tD_{\rm pol}$ is neglected.
-The first line contains the sum as measured in H, multiplied by the ratio of the reduced masses and by that of the radiative factors. The second line contains the polarizability contribution alone. The square brackets show how much the weights change with respect to each other. They vanish if
+The first line contains the sum as measured in H, multiplied by the ratio of the reduced masses and by that of the radiative factors. The second line contains the polarizability contribution alone. The square brackets show how much the weights $b$ and $c$ change with respect to each other. They vanish if
 \beq
 \frac{b_{nS}(\muH)}{b_{1S}(\rH)}=\frac{c_{nS}(\muH)}{c_{1S}(\rH)},
 \eqlab{condition}
@@ -112,14 +112,14 @@ b_{nS}(\muH)&\simeq&1+\frac{\alpha}{\pi}\,C_1(nS)+\frac{4\alpha}{3\pi}\left(\ln\
 c_{nS}(\muH)&\simeq&1+\frac{\alpha}{\pi}\,C_1(nS).
 \eqlab{bmu}
 \eea
-The corrections are, respectively, the electron vacuum polarization (eVP) in the wave function, the eVP insertion in the elastic two-photon exchange, and the self-energy and anomalous magnetic moment of the lepton in the Zemach term. The first amounts to $\NwH\times10^{-5}$ in H, and to \Nwone\ and \Nwtwo\ in the $1S$ and $2S$ levels of $\muH$. The function $C_1(nS)$ is given in Appendix~\ref{app:budget}. The other two corrections are written for dipole form factors, cf.~\cite{Karshenboim:1996ew}. The second one is \NVPin\ in both atoms, and the third $-\NSEinH$ in H and $-\NSEinmu$ in $\muH$, see \Eqref{SEmass}. In either atom, $b_{nS}$ and $c_{nS}$ differ by about \NlZH\%. The square brackets are nevertheless more than ten times smaller. To first order in the corrections, the square brackets for the $1S$ level are
+The corrections are, respectively, the electron vacuum polarization (eVP) in the wave function, the eVP insertion in the elastic two-photon exchange, and the self-energy and anomalous magnetic moment of the lepton in the Zemach term. The first amounts to $\NwH\times10^{-5}$ in H, and to \Nwone\ and \Nwtwo\ in the $1S$ and $2S$ levels of $\muH$. The function $C_1(nS)$ is given in Appendix~\ref{app:budget}. The other two corrections are written for dipole form factors, cf.\ Ref.~\cite{Karshenboim:1996ew}. The second one is \NVPin\ in both atoms, and the third $-\NSEinH$ in H and $-\NSEinmu$ in $\muH$, see \Eqref{SEmass}. In either atom, $b_{nS}$ and $c_{nS}$ differ by about \NlZH\%. The square brackets are nevertheless more than ten times smaller. To first order in the corrections, the square brackets for the $1S$ level are
 \bea
 c_{1S}(\rH)\,\frac{b_{1S}(\muH)}{b_{1S}(\rH)}-c_{1S}(\muH)&\simeq&
 \underbrace{\Nwone-\Nwone}_{\text{wave function}}\;+\;\underbrace{\NVPin-\NVPin}_{\text{eVP in the loop}}\;+\;\underbrace{\NSEinH-\NSEinmu}_{\text{self-energy}}\nn\\
 &\simeq&\Nbracket\times10^{-4},
 \eqlab{bracket}
 \eea
-and they add up to the same for the $2S$ level.\footnote{In Ref.~\cite[Eq.~45]{Antognini:2022xoo} only the leading term of the self-energy was included. It is the same in the two atoms, and the square brackets were therefore more than ten times smaller.}
+and they add up to the same for the $2S$ level.\footnote{In Ref.~\cite[Eq.~45]{Antognini:2022xoo} only the leading term of the self-energy was included. It is the same in the two atoms, and the square brackets there were therefore more than ten times smaller.}
 
 With the square brackets in \Eqref{scaling} this small, the polarizability contribution does not have to be known well. This is fortunate, because it is difficult to calculate. In chiral perturbation theory it is a small difference of large terms~\cite{Hagelstein:2018bdi,Hagelstein:2023owe}, with an uncertainty much larger than that of the prediction. But even a contribution of \Npolbig~ppm in $\muH$ would give only \Nbrbig~ppm in the second line of \Eqref{scaling}. The second line is therefore negligible, and the first one takes the measured sum over to $\muH$ as it is, no matter how it is divided between the Zemach term and the polarizability contribution. Only the remainder $\tD_{\rm pol}$ has to be calculated, and it is known much better, see \Eqref{Npol}.
 
@@ -137,7 +137,7 @@ E_{1S\text{-hfs}}(\muH)=\NEoneS~{\rm meV},\qquad
 E_{2S\text{-hfs}}(\muH)=\NEtwoS~{\rm meV}.
 \eqlab{prediction}
 \eeq
-In frequency units the $1S$ splitting is \NEoneSGHz~GHz. The uncertainty of \NUppm~ppm comes mainly from the parts of the two-photon exchange that do not follow from hydrogen. These are the remainder $\tD_{\rm pol}$, calculated in chiral perturbation theory, and the recoil, which depends on the form factors of the proton. Its largest part is due to the Zemach radius, for which the form factors and the splitting of H give different values, see Appendix~\ref{app:budget}. The estimate does not cover all combinations of the models. \Tabref{compare} and \Figref{scaled} show this result together with the other predictions obtained by scaling. The largest difference, that from Ref.~\cite{Antognini:2022xoo}, is explained below.
+In frequency units the $1S$ splitting is \NEoneSGHz~GHz. The uncertainty of \NUppm~ppm comes mainly from the parts of the two-photon exchange that do not follow from hydrogen. These are the remainder $\tD_{\rm pol}$, calculated in chiral perturbation theory, and the recoil, which depends on the form factors of the proton. The largest part of the uncertainty is due to the Zemach radius, for which the form factors and the splitting of H give different values, see Appendix~\ref{app:budget}. The estimate does not cover all combinations of the models. \Tabref{compare} and \Figref{scaled} show this result together with the other predictions obtained by scaling. The largest difference, that from Ref.~\cite{Antognini:2022xoo}, is explained below.
 
 \begin{table}[thb]
 \caption{Hyperfine splittings of $\muH$ (meV) scaled from the measured splitting of hydrogen.}
@@ -201,7 +201,7 @@ With the lepton masses, \Nmasspercent\% of the Zemach term is therefore left, or
 
 In the prediction of Maro\'n \textit{et al.}~\cite{Maron:2026wrm} the whole two-photon exchange, including the recoil, is multiplied by $m_\mu/m_e$. The Zemach term is defined there with $m$ in place of $m_r$, so that it cancels as well, and the \Nmasspercent\% by which the two definitions differ is moved to the recoil. Most of the radiative corrections to the two-photon exchange calculated in Ref.~\cite{Maron:2026wrm} cancel in our approach. In the square brackets of \Eqref{scaling} they cancel almost completely, and only the remainder $\tD_{\rm pol}$ of the polarizability contribution has to be calculated.
 
-Peset and Pineda~\cite{Peset:2016wjq} use the lepton masses as well, which in their case follows from effective field theory. At distances much shorter than the Compton wavelength of the lepton, the two-photon exchange is a contact interaction, which relative to the Fermi energy is proportional to $m$~\cite{Pineda:2002as}. They calculate the remainder in heavy-baryon chiral perturbation theory, with a larger uncertainty.
+Peset and Pineda~\cite{Peset:2016wjq} use the lepton masses as well, which in their case follows from effective field theory. At distances much shorter than the Compton wavelength of the lepton, the two-photon exchange is a contact interaction, which, relative to the Fermi energy, is proportional to $m$~\cite{Pineda:2002as}. They calculate the remainder in heavy-baryon chiral perturbation theory, with a larger uncertainty.
 
 \subsection{Without scaling}
 \label{sec:without}
@@ -220,7 +220,7 @@ Once the $1S$ transition is discovered, \Eqref{D21num} can be used in the opposi
 
 \subsection{Scaling from other measurements}
 \label{sec:other}
-\textit{Muonium} has no proton, and its splitting tests the point-particle part of the theory used for hydrogen. Theory and experiment agree~\cite{Eides:2018rph,Eides:2025veo}, at a level limited by the ratio of the muon and electron masses. The MuSEUM experiment at J-PARC~\cite{MuSEUM:2025cmo} and the Mu-MASS experiment at PSI~\cite{Crivelli:2018vfe} will improve on this. The prediction for $\muH$ would gain little, however, because the theory of H contributes only \NuH~ppm to its uncertainty of \NUppm~ppm.
+\textit{Muonium} has no proton, and its splitting tests the point-particle part of the theory used for hydrogen. Theory and experiment agree~\cite{Eides:2018rph,Eides:2025veo}, at a level limited by the knowledge of the ratio of the muon and electron masses. The MuSEUM experiment at J-PARC~\cite{MuSEUM:2025cmo} and the Mu-MASS experiment at PSI~\cite{Crivelli:2018vfe} will improve on this. The prediction for $\muH$ would gain little, however, because the theory of H contributes only \NuH~ppm to its uncertainty of \NUppm~ppm.
 
 \textit{The $1S$--$2S$ transition} in hydrogen~\cite{Parthey:2011lfa}, the most precisely measured of all, cannot constrain the Lamb shift of $\muH$ in the same way. Together with other transitions it determines the charge radius of the proton. The elastic two-photon exchange, however, grows with one more power of $m_r$ at leading order, and is negligible in H. Hydrogen carries no information on it.
 
@@ -266,7 +266,7 @@ The difference between the measured splitting and the sum of the calculated term
 This is the value of Ref.~\cite{Antognini:2022xoo}, because the changes in the individual contributions cancel. The error is smaller. In Ref.~\cite{Antognini:2022xoo} it was dominated by the recoil in the two-photon exchange, whose uncertainty is correlated between the two atoms, and is included here in the elastic part below. What remains accounts for the terms missing in the theory of H, the largest of which are the radiative recoil corrections of order $\alpha(Z\alpha)^2m/M$. In $\muH$ it corresponds to \NuH~ppm.
 
 \runin{Radiative factors.}
-The function $C_1(nS)$ in \Eqref{bmu}, defined as in Ref.~\cite{Antognini:2022xoo}, is the first-order correction to the square of the wave function at the origin due to eVP:
+The function $C_1(nS)$ in \Eqref{bmu}, defined as in Ref.~\cite{Antognini:2022xoo}, gives the first-order correction to the square of the wave function at the origin due to eVP:
 \bea
 C_1(nS)&=&\int_0^1\!dv\,\frac{v^2(1-v^2/3)}{1-v^2}\,w_{nS}\!\left(\frac{n\,m_ea_B}{\sqrt{1-v^2}}\right),\nn\\
 w_{1S}(x)&=&\frac{2}{1+x}+\frac{3+2\ln(1+x)}{(1+x)^2}-\frac{2}{(1+x)^3},\nn\\
@@ -339,7 +339,9 @@ The first term is the Breit correction for a heavy proton. The expression agrees
 \qquad r_1^2=r_E^2-\frac{3(\mu_p-1)}{2M^2},
 \eqlab{D21fs}
 \eeq
-where $r_E$ and $r_M$ are the charge and magnetic radii, and $r_1$ is the radius of the Dirac form factor. With eVP and the radiative corrections added, this gives \Eqref{D21num}, in agreement with $-124(3)$~$\mu$eV of Ref.~\cite{Peset:2016wjq}.
+where $r_E$ and $r_M$ are the charge and magnetic radii, and $r_1$ is the radius of the Dirac form factor. With eVP and the radiative corrections added, this gives \Eqref{D21num}, in agreement with the $-124(3)$~$\mu$eV of Ref.~\cite{Peset:2016wjq}.
+
+The $1S$ level itself is calculated numerically, from the elastic three-photon exchange with the form factors of the proton and the actual masses. Beyond the Breit correction, this gives \Nrecthree~ppm.
 
 
 \bibliography{refs}
