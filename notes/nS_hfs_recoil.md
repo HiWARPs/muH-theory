@@ -6,7 +6,7 @@ Scripts: `calc/nS_hfs_recoil.py` (driver, tests, result), `calc/nS_hfs_recoil_ha
 
 δ₁ = (Zα)² [c − L ln(Zα)],  L = Lp(y, μ) − (4/3) r₁²,  Lp = y(7/(4μ) − 3/2 + 7μ/4) − y²(1/(4μ) − 2 + 15μ/4).
 
-c contains the Breit correction 3/2, all the recoil and the finite size of this order. L is the logarithm of Eq. (B3) of the paper.
+c contains the Breit correction 3/2, all the recoil and the finite size of this order.
 
 **Method.** A photon mass λ regulates the infrared region both in the scattering amplitude at threshold and in the effective theory.
 
