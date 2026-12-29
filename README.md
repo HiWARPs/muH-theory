@@ -1,8 +1,8 @@
 # μH-theory
 
-Theory of the spectrum of muonic hydrogen: the hyperfine splittings and their relation to ordinary hydrogen, the Lamb shift, and the 2P fine and hyperfine structure. Code, results and the paper *Scaling the hyperfine splitting of hydrogen to muonic hydrogen: a ground-state prediction* (V. Pascalutsa, draft of December 2026).
+Theory of the spectrum of muonic hydrogen: the hyperfine splittings and their relation to ordinary hydrogen, the Lamb shift, and the 2P fine and hyperfine structure. Code, results and the paper *Scaling the hyperfine splitting of hydrogen to muonic hydrogen: a ground-state prediction* (V. Pascalutsa, [arXiv:2612.45212](https://arxiv.org/abs/2612.45212)).
 
-Status: public, with the paper in preparation for submission.
+Status: public; `paper/main.tex` is the text of arXiv v1.
 
 ## Results
 
